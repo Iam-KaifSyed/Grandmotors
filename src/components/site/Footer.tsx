@@ -1,5 +1,6 @@
 import { SERVICES } from './servicesData';
 import { PinIcon, PhoneIcon, WhatsAppIcon } from './Icons';
+import { DeveloperWatermark } from './DeveloperWatermark';
 
 const PHONE_DISPLAY = '+91 86239 48898';
 const PHONE_TEL = '+918623948898';
@@ -130,11 +131,14 @@ export function Footer({ services }: FooterProps = {}) {
           </div>
         </div>
 
-        <div className="mt-8 pt-5 border-t border-[var(--gm-border-subtle)] flex flex-col sm:flex-row items-center justify-between gap-3">
-          <p className="text-[12px] tracking-[0.08em] text-[var(--gm-text-muted)]">
+        <div className="mt-8 pt-5 border-t border-[var(--gm-border-subtle)] flex flex-col md:flex-row items-center justify-between gap-4">
+          <p className="text-[12px] tracking-[0.08em] text-[var(--gm-text-muted)] text-center md:text-left md:flex-1">
             © {new Date().getFullYear()} Grand Motors, Hyderabad. All rights reserved.
           </p>
-          <p className="text-[11px] tracking-[0.2em] uppercase text-[var(--gm-text-muted)]">
+          <div className="flex justify-center shrink-0">
+            <DeveloperWatermark />
+          </div>
+          <p className="text-[11px] tracking-[0.2em] uppercase text-[var(--gm-text-muted)] text-center md:text-right md:flex-1">
             Engineered for the drive
           </p>
         </div>

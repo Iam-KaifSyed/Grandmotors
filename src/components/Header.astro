@@ -1,6 +1,7 @@
 ---
 import { NavBar } from './ui/tubelight-navbar';
 import { ThemeControls, ThemeModeToggle, MobileThemeControls } from './ui/ThemeControls';
+import { DeveloperWatermark } from './site/DeveloperWatermark';
 
 const pathname = new URL(Astro.request.url).pathname;
 const navItems = [
@@ -152,6 +153,11 @@ const links = [
             <span>WhatsApp</span>
           </a>
         </div>
+      </div>
+
+      <!-- Developer Watermark -->
+      <div class="pt-3.5 border-t border-[var(--gm-border-subtle)] flex justify-center">
+        <DeveloperWatermark />
       </div>
     </div>
   </div>

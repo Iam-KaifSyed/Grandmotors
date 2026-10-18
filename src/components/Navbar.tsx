@@ -6,6 +6,7 @@ import { CHAPTER_DATA } from '../lib/chapterTransitions';
 import { Home, Wrench, Calendar, Info, Phone } from 'lucide-react';
 import { NavBar, type NavItem } from './ui/tubelight-navbar';
 import { ThemeControls, ThemeModeToggle, MobileThemeControls } from './ui/ThemeControls';
+import { DeveloperWatermark } from './site/DeveloperWatermark';
 
 const navItems: NavItem[] = [
   { name: 'Home', url: '/', icon: Home },
@@ -232,6 +233,11 @@ export function Navbar({ heroComplete = false, isScrolled = false }: NavbarProps
                   <span>WhatsApp</span>
                 </a>
               </div>
+            </div>
+
+            {/* Developer Watermark */}
+            <div className="pt-3.5 border-t border-[var(--gm-border-subtle)] flex justify-center">
+              <DeveloperWatermark />
             </div>
           </div>
         </div>
