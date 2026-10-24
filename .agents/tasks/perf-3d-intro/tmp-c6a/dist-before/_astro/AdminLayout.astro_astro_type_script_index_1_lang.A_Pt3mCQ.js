@@ -1,0 +1,1 @@
+import{o as e}from"./theme.D9iYNZHz.js";e(),document.addEventListener(`astro:page-load`,e),document.addEventListener(`astro:after-swap`,e);

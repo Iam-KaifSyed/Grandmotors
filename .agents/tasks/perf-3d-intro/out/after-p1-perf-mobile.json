@@ -1,0 +1,1324 @@
+[
+ {
+  "vp": "mobile",
+  "cpu": 1,
+  "readyAtMs": 838,
+  "nav": {
+   "dcl": 246,
+   "load": 434,
+   "res": [
+    {
+     "n": "ExperienceRoot.C4nYAMid.js",
+     "start": 191,
+     "end": 198,
+     "kb": 364
+    },
+    {
+     "n": "bay-environment.glb",
+     "start": 295,
+     "end": 356,
+     "kb": 9903
+    },
+    {
+     "n": "transparency_mercedes_amg_one.glb",
+     "start": 296,
+     "end": 411,
+     "kb": 18474
+    },
+    {
+     "n": "empty_warehouse_01_1k.hdr",
+     "start": 493,
+     "end": 799,
+     "kb": 0
+    }
+   ]
+  },
+  "scenarios": [
+   {
+    "label": "idle-ch1-5s",
+    "wallMs": 5003,
+    "frameMs": {
+     "n": 900,
+     "mean": 5.56,
+     "p50": 5.6,
+     "p95": 5.7,
+     "p99": 5.7,
+     "max": 5.8,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 898,
+     "mean": 0,
+     "p50": 0,
+     "p95": 0,
+     "p99": 0,
+     "max": 3.02,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "longTasks": {
+     "n": 0,
+     "totalMs": 0,
+     "max": 0
+    },
+    "loaf": {
+     "n": 0,
+     "blockingMs": 0,
+     "maxMs": 0,
+     "topScripts": []
+    },
+    "heapMB": 88,
+    "cdp": {
+     "ScriptDuration": 0.068,
+     "TaskDuration": 0.21,
+     "LayoutCount": 0,
+     "RecalcStyleCount": 901,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.024,
+     "JSHeapUsedMB": 21.5
+    },
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 20,
+     "frame": 125
+    }
+   },
+   {
+    "label": "slow-scroll-full (400px/s)",
+    "wallMs": 13854,
+    "frameMs": {
+     "n": 2494,
+     "mean": 5.56,
+     "p50": 5.6,
+     "p95": 5.7,
+     "p99": 5.7,
+     "max": 5.8,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 2492,
+     "mean": 0,
+     "p50": 0,
+     "p95": 0,
+     "p99": 0,
+     "max": 4.41,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "longTasks": {
+     "n": 0,
+     "totalMs": 0,
+     "max": 0
+    },
+    "loaf": {
+     "n": 0,
+     "blockingMs": 0,
+     "maxMs": 0,
+     "topScripts": []
+    },
+    "heapMB": 77,
+    "cdp": {
+     "ScriptDuration": 0.199,
+     "TaskDuration": 0.757,
+     "LayoutCount": 0,
+     "RecalcStyleCount": 2494,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.061,
+     "JSHeapUsedMB": 15.6
+    },
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 20,
+     "frame": 149
+    }
+   },
+   {
+    "label": "fast-scroll-full (3000px/s)",
+    "wallMs": 1948,
+    "frameMs": {
+     "n": 351,
+     "mean": 5.56,
+     "p50": 5.6,
+     "p95": 5.7,
+     "p99": 5.8,
+     "max": 5.8,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 350,
+     "mean": 0.01,
+     "p50": 0,
+     "p95": 0,
+     "p99": 0,
+     "max": 4.26,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "longTasks": {
+     "n": 0,
+     "totalMs": 0,
+     "max": 0
+    },
+    "loaf": {
+     "n": 0,
+     "blockingMs": 0,
+     "maxMs": 0,
+     "topScripts": []
+    },
+    "heapMB": 77,
+    "cdp": {
+     "ScriptDuration": 0.031,
+     "TaskDuration": 0.119,
+     "LayoutCount": 0,
+     "RecalcStyleCount": 351,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.008,
+     "JSHeapUsedMB": 15
+    },
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 20,
+     "frame": 173
+    }
+   },
+   {
+    "label": "repeat-full-scroll x3 (down/up 2500px/s)",
+    "wallMs": 13893,
+    "frameMs": {
+     "n": 2501,
+     "mean": 5.56,
+     "p50": 5.6,
+     "p95": 5.7,
+     "p99": 5.8,
+     "max": 5.9,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 2500,
+     "mean": 0.01,
+     "p50": 0,
+     "p95": 0,
+     "p99": 0,
+     "max": 5.05,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "longTasks": {
+     "n": 0,
+     "totalMs": 0,
+     "max": 0
+    },
+    "loaf": {
+     "n": 0,
+     "blockingMs": 0,
+     "maxMs": 0,
+     "topScripts": []
+    },
+    "heapMB": 78,
+    "cdp": {
+     "ScriptDuration": 0.184,
+     "TaskDuration": 0.7,
+     "LayoutCount": 0,
+     "RecalcStyleCount": 2501,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.049,
+     "JSHeapUsedMB": 16.6
+    },
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 20,
+     "frame": 317
+    }
+   },
+   {
+    "label": "idle-ch7-5s",
+    "wallMs": 5012,
+    "frameMs": {
+     "n": 902,
+     "mean": 5.56,
+     "p50": 5.6,
+     "p95": 5.7,
+     "p99": 5.7,
+     "max": 5.8,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 901,
+     "mean": 0.09,
+     "p50": 0,
+     "p95": 0,
+     "p99": 3.01,
+     "max": 4.01,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "longTasks": {
+     "n": 0,
+     "totalMs": 0,
+     "max": 0
+    },
+    "loaf": {
+     "n": 0,
+     "blockingMs": 0,
+     "maxMs": 0,
+     "topScripts": []
+    },
+    "heapMB": 81,
+    "cdp": {
+     "ScriptDuration": 0.108,
+     "TaskDuration": 0.235,
+     "LayoutCount": 0,
+     "RecalcStyleCount": 902,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.02,
+     "JSHeapUsedMB": 19.6
+    },
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 20,
+     "frame": 11429
+    }
+   },
+   {
+    "label": "idle-site-content-below-hero-5s",
+    "wallMs": 5005,
+    "frameMs": {
+     "n": 901,
+     "mean": 5.56,
+     "p50": 5.6,
+     "p95": 5.7,
+     "p99": 5.7,
+     "max": 5.8,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 899,
+     "mean": 0.06,
+     "p50": 0,
+     "p95": 0,
+     "p99": 1.9,
+     "max": 2.89,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "longTasks": {
+     "n": 0,
+     "totalMs": 0,
+     "max": 0
+    },
+    "loaf": {
+     "n": 0,
+     "blockingMs": 0,
+     "maxMs": 0,
+     "topScripts": []
+    },
+    "heapMB": 79,
+    "cdp": {
+     "ScriptDuration": 0.117,
+     "TaskDuration": 0.24,
+     "LayoutCount": 0,
+     "RecalcStyleCount": 902,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.024,
+     "JSHeapUsedMB": 17.7
+    },
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 20,
+     "frame": 22853
+    }
+   }
+  ],
+  "sceneStats": {
+   "nodes": 654,
+   "meshes": 165,
+   "transparentMeshes": 67,
+   "castShadowMeshes": 0,
+   "receiveShadowMeshes": 6,
+   "lights": 12,
+   "shadowLights": [
+    {
+     "type": "PointLight",
+     "mapSize": [
+      2048,
+      2048
+     ],
+     "map": [
+      2048,
+      2048,
+      true
+     ]
+    },
+    {
+     "type": "SpotLight",
+     "mapSize": [
+      1024,
+      1024
+     ],
+     "map": [
+      1024,
+      1024,
+      false
+     ]
+    },
+    {
+     "type": "PointLight",
+     "mapSize": [
+      1024,
+      1024
+     ],
+     "map": [
+      1024,
+      1024,
+      true
+     ]
+    }
+   ],
+   "materials": 58,
+   "shadowMapType": 1,
+   "shadowAutoUpdate": false,
+   "pixelRatio": 1,
+   "drawingBuffer": [
+    393,
+    851
+   ],
+   "antialias": true,
+   "toneMapping": 0,
+   "exposure": 1,
+   "outputColorSpace": "srgb",
+   "environment": true,
+   "envIntensity": 1,
+   "maxSamples": 8
+  }
+ },
+ {
+  "vp": "mobile",
+  "cpu": 4,
+  "readyAtMs": 2418,
+  "nav": {
+   "dcl": 452,
+   "load": 1676,
+   "res": [
+    {
+     "n": "ExperienceRoot.C4nYAMid.js",
+     "start": 196,
+     "end": 202,
+     "kb": 364
+    },
+    {
+     "n": "bay-environment.glb",
+     "start": 668,
+     "end": 825,
+     "kb": 9903
+    },
+    {
+     "n": "transparency_mercedes_amg_one.glb",
+     "start": 669,
+     "end": 940,
+     "kb": 18474
+    },
+    {
+     "n": "empty_warehouse_01_1k.hdr",
+     "start": 1446,
+     "end": 1778,
+     "kb": 0
+    }
+   ]
+  },
+  "scenarios": [
+   {
+    "label": "idle-ch1-5s",
+    "wallMs": 5003,
+    "frameMs": {
+     "n": 901,
+     "mean": 5.56,
+     "p50": 5.6,
+     "p95": 5.7,
+     "p99": 5.7,
+     "max": 6.2,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 900,
+     "mean": 0,
+     "p50": 0,
+     "p95": 0,
+     "p99": 0,
+     "max": 0.73,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "longTasks": {
+     "n": 0,
+     "totalMs": 0,
+     "max": 0
+    },
+    "loaf": {
+     "n": 0,
+     "blockingMs": 0,
+     "maxMs": 0,
+     "topScripts": []
+    },
+    "heapMB": 89,
+    "cdp": {
+     "ScriptDuration": 0.251,
+     "TaskDuration": 0.793,
+     "LayoutCount": 0,
+     "RecalcStyleCount": 901,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.102,
+     "JSHeapUsedMB": 21.8
+    },
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 20,
+     "frame": 108
+    }
+   },
+   {
+    "label": "slow-scroll-full (400px/s)",
+    "wallMs": 13845,
+    "frameMs": {
+     "n": 2489,
+     "mean": 5.56,
+     "p50": 5.6,
+     "p95": 5.7,
+     "p99": 5.7,
+     "max": 22.2,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 2489,
+     "mean": 0.01,
+     "p50": 0,
+     "p95": 0,
+     "p99": 0,
+     "max": 9.36,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "longTasks": {
+     "n": 0,
+     "totalMs": 0,
+     "max": 0
+    },
+    "loaf": {
+     "n": 0,
+     "blockingMs": 0,
+     "maxMs": 0,
+     "topScripts": []
+    },
+    "heapMB": 77,
+    "cdp": {
+     "ScriptDuration": 0.66,
+     "TaskDuration": 2.612,
+     "LayoutCount": 0,
+     "RecalcStyleCount": 2489,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.227,
+     "JSHeapUsedMB": 15.6
+    },
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 20,
+     "frame": 132
+    }
+   },
+   {
+    "label": "fast-scroll-full (3000px/s)",
+    "wallMs": 1953,
+    "frameMs": {
+     "n": 348,
+     "mean": 5.62,
+     "p50": 5.6,
+     "p95": 5.7,
+     "p99": 5.7,
+     "max": 22.2,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 346,
+     "mean": 0.06,
+     "p50": 0,
+     "p95": 0,
+     "p99": 0,
+     "max": 20.27,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "longTasks": {
+     "n": 0,
+     "totalMs": 0,
+     "max": 0
+    },
+    "loaf": {
+     "n": 0,
+     "blockingMs": 0,
+     "maxMs": 0,
+     "topScripts": []
+    },
+    "heapMB": 77,
+    "cdp": {
+     "ScriptDuration": 0.118,
+     "TaskDuration": 0.392,
+     "LayoutCount": 0,
+     "RecalcStyleCount": 348,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.027,
+     "JSHeapUsedMB": 15.5
+    },
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 20,
+     "frame": 156
+    }
+   },
+   {
+    "label": "repeat-full-scroll x3 (down/up 2500px/s)",
+    "wallMs": 13929,
+    "frameMs": {
+     "n": 2495,
+     "mean": 5.58,
+     "p50": 5.6,
+     "p95": 5.7,
+     "p99": 5.7,
+     "max": 22.2,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 2493,
+     "mean": 0.03,
+     "p50": 0,
+     "p95": 0,
+     "p99": 0,
+     "max": 19,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "longTasks": {
+     "n": 0,
+     "totalMs": 0,
+     "max": 0
+    },
+    "loaf": {
+     "n": 0,
+     "blockingMs": 0,
+     "maxMs": 0,
+     "topScripts": []
+    },
+    "heapMB": 78,
+    "cdp": {
+     "ScriptDuration": 0.808,
+     "TaskDuration": 2.8,
+     "LayoutCount": 0,
+     "RecalcStyleCount": 2495,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.239,
+     "JSHeapUsedMB": 16.4
+    },
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 20,
+     "frame": 300
+    }
+   },
+   {
+    "label": "idle-ch7-5s",
+    "wallMs": 5009,
+    "frameMs": {
+     "n": 894,
+     "mean": 5.61,
+     "p50": 5.6,
+     "p95": 5.7,
+     "p99": 11.1,
+     "max": 11.2,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 893,
+     "mean": 0.17,
+     "p50": 0,
+     "p95": 0,
+     "p99": 7.41,
+     "max": 8.19,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "longTasks": {
+     "n": 0,
+     "totalMs": 0,
+     "max": 0
+    },
+    "loaf": {
+     "n": 0,
+     "blockingMs": 0,
+     "maxMs": 0,
+     "topScripts": []
+    },
+    "heapMB": 80,
+    "cdp": {
+     "ScriptDuration": 0.393,
+     "TaskDuration": 0.905,
+     "LayoutCount": 0,
+     "RecalcStyleCount": 895,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.104,
+     "JSHeapUsedMB": 18.3
+    },
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 7356
+    }
+   },
+   {
+    "label": "idle-site-content-below-hero-5s",
+    "wallMs": 5014,
+    "frameMs": {
+     "n": 892,
+     "mean": 5.64,
+     "p50": 5.6,
+     "p95": 5.7,
+     "p99": 11.1,
+     "max": 11.2,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 890,
+     "mean": 0.16,
+     "p50": 0,
+     "p95": 0,
+     "p99": 7.37,
+     "max": 9.83,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "longTasks": {
+     "n": 0,
+     "totalMs": 0,
+     "max": 0
+    },
+    "loaf": {
+     "n": 0,
+     "blockingMs": 0,
+     "maxMs": 0,
+     "topScripts": []
+    },
+    "heapMB": 83,
+    "cdp": {
+     "ScriptDuration": 0.38,
+     "TaskDuration": 0.78,
+     "LayoutCount": 0,
+     "RecalcStyleCount": 893,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.096,
+     "JSHeapUsedMB": 20.9
+    },
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 13572
+    }
+   }
+  ],
+  "sceneStats": {
+   "nodes": 654,
+   "meshes": 165,
+   "transparentMeshes": 67,
+   "castShadowMeshes": 0,
+   "receiveShadowMeshes": 6,
+   "lights": 12,
+   "shadowLights": [
+    {
+     "type": "PointLight",
+     "mapSize": [
+      2048,
+      2048
+     ],
+     "map": [
+      2048,
+      2048,
+      true
+     ]
+    },
+    {
+     "type": "SpotLight",
+     "mapSize": [
+      1024,
+      1024
+     ],
+     "map": [
+      1024,
+      1024,
+      false
+     ]
+    },
+    {
+     "type": "PointLight",
+     "mapSize": [
+      1024,
+      1024
+     ],
+     "map": [
+      1024,
+      1024,
+      true
+     ]
+    }
+   ],
+   "materials": 58,
+   "shadowMapType": 1,
+   "shadowAutoUpdate": false,
+   "pixelRatio": 1,
+   "drawingBuffer": [
+    393,
+    851
+   ],
+   "antialias": true,
+   "toneMapping": 0,
+   "exposure": 1,
+   "outputColorSpace": "srgb",
+   "environment": true,
+   "envIntensity": 1,
+   "maxSamples": 8
+  }
+ },
+ {
+  "vp": "mobile",
+  "cpu": 6,
+  "readyAtMs": 3811,
+  "nav": {
+   "dcl": 811,
+   "load": 1861,
+   "res": [
+    {
+     "n": "ExperienceRoot.C4nYAMid.js",
+     "start": 214,
+     "end": 221,
+     "kb": 364
+    },
+    {
+     "n": "bay-environment.glb",
+     "start": 1192,
+     "end": 1281,
+     "kb": 9903
+    },
+    {
+     "n": "transparency_mercedes_amg_one.glb",
+     "start": 1194,
+     "end": 1362,
+     "kb": 18474
+    },
+    {
+     "n": "empty_warehouse_01_1k.hdr",
+     "start": 2475,
+     "end": 2978,
+     "kb": 0
+    }
+   ]
+  },
+  "scenarios": [
+   {
+    "label": "idle-ch1-5s",
+    "wallMs": 5003,
+    "frameMs": {
+     "n": 901,
+     "mean": 5.56,
+     "p50": 5.6,
+     "p95": 5.7,
+     "p99": 5.7,
+     "max": 5.8,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 900,
+     "mean": 0,
+     "p50": 0,
+     "p95": 0,
+     "p99": 0,
+     "max": 1.05,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "longTasks": {
+     "n": 0,
+     "totalMs": 0,
+     "max": 0
+    },
+    "loaf": {
+     "n": 0,
+     "blockingMs": 0,
+     "maxMs": 0,
+     "topScripts": []
+    },
+    "heapMB": 80,
+    "cdp": {
+     "ScriptDuration": 0.421,
+     "TaskDuration": 1.268,
+     "LayoutCount": 0,
+     "RecalcStyleCount": 901,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.146,
+     "JSHeapUsedMB": 15.4
+    },
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 20,
+     "frame": 173
+    }
+   },
+   {
+    "label": "slow-scroll-full (400px/s)",
+    "wallMs": 13855,
+    "frameMs": {
+     "n": 2487,
+     "mean": 5.57,
+     "p50": 5.6,
+     "p95": 5.7,
+     "p99": 5.7,
+     "max": 44.4,
+     "over16_7": 1,
+     "over33": 1,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 2486,
+     "mean": 0.02,
+     "p50": 0,
+     "p95": 0,
+     "p99": 0,
+     "max": 35.33,
+     "over16_7": 1,
+     "over33": 1,
+     "over50": 0
+    },
+    "longTasks": {
+     "n": 0,
+     "totalMs": 0,
+     "max": 0
+    },
+    "loaf": {
+     "n": 1,
+     "blockingMs": 0,
+     "maxMs": 50,
+     "topScripts": [
+      "38ms FrameRequestCallback ny ExperienceRoot.C4nYAMid.js:905464"
+     ]
+    },
+    "heapMB": 78,
+    "cdp": {
+     "ScriptDuration": 1.262,
+     "TaskDuration": 4.28,
+     "LayoutCount": 0,
+     "RecalcStyleCount": 2488,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.393,
+     "JSHeapUsedMB": 16.1
+    },
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 20,
+     "frame": 197
+    }
+   },
+   {
+    "label": "fast-scroll-full (3000px/s)",
+    "wallMs": 1948,
+    "frameMs": {
+     "n": 344,
+     "mean": 5.67,
+     "p50": 5.6,
+     "p95": 5.7,
+     "p99": 5.7,
+     "max": 44.5,
+     "over16_7": 1,
+     "over33": 1,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 343,
+     "mean": 0.12,
+     "p50": 0,
+     "p95": 0,
+     "p99": 0,
+     "max": 38.52,
+     "over16_7": 1,
+     "over33": 1,
+     "over50": 0
+    },
+    "longTasks": {
+     "n": 0,
+     "totalMs": 0,
+     "max": 0
+    },
+    "loaf": {
+     "n": 0,
+     "blockingMs": 0,
+     "maxMs": 0,
+     "topScripts": []
+    },
+    "heapMB": 78,
+    "cdp": {
+     "ScriptDuration": 0.214,
+     "TaskDuration": 0.611,
+     "LayoutCount": 0,
+     "RecalcStyleCount": 344,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.052,
+     "JSHeapUsedMB": 15.9
+    },
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 20,
+     "frame": 221
+    }
+   },
+   {
+    "label": "repeat-full-scroll x3 (down/up 2500px/s)",
+    "wallMs": 13924,
+    "frameMs": {
+     "n": 2478,
+     "mean": 5.62,
+     "p50": 5.6,
+     "p95": 5.7,
+     "p99": 5.7,
+     "max": 33.3,
+     "over16_7": 5,
+     "over33": 0,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 2476,
+     "mean": 0.06,
+     "p50": 0,
+     "p95": 0,
+     "p99": 0,
+     "max": 27.73,
+     "over16_7": 2,
+     "over33": 0,
+     "over50": 0
+    },
+    "longTasks": {
+     "n": 0,
+     "totalMs": 0,
+     "max": 0
+    },
+    "loaf": {
+     "n": 0,
+     "blockingMs": 0,
+     "maxMs": 0,
+     "topScripts": []
+    },
+    "heapMB": 78,
+    "cdp": {
+     "ScriptDuration": 1.312,
+     "TaskDuration": 4.295,
+     "LayoutCount": 0,
+     "RecalcStyleCount": 2478,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.376,
+     "JSHeapUsedMB": 16.3
+    },
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 20,
+     "frame": 365
+    }
+   },
+   {
+    "label": "idle-ch7-5s",
+    "wallMs": 5011,
+    "frameMs": {
+     "n": 881,
+     "mean": 5.71,
+     "p50": 5.6,
+     "p95": 5.7,
+     "p99": 16.6,
+     "max": 16.7,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 880,
+     "mean": 0.21,
+     "p50": 0,
+     "p95": 0,
+     "p99": 11.69,
+     "max": 17.96,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "longTasks": {
+     "n": 0,
+     "totalMs": 0,
+     "max": 0
+    },
+    "loaf": {
+     "n": 0,
+     "blockingMs": 0,
+     "maxMs": 0,
+     "topScripts": []
+    },
+    "heapMB": 80,
+    "cdp": {
+     "ScriptDuration": 0.602,
+     "TaskDuration": 1.381,
+     "LayoutCount": 0,
+     "RecalcStyleCount": 882,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.146,
+     "JSHeapUsedMB": 18.3
+    },
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 20,
+     "frame": 4397
+    }
+   },
+   {
+    "label": "idle-site-content-below-hero-5s",
+    "wallMs": 5011,
+    "frameMs": {
+     "n": 875,
+     "mean": 5.75,
+     "p50": 5.6,
+     "p95": 5.7,
+     "p99": 16.6,
+     "max": 27.8,
+     "over16_7": 2,
+     "over33": 0,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 874,
+     "mean": 0.2,
+     "p50": 0,
+     "p95": 0,
+     "p99": 9.18,
+     "max": 16.91,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "longTasks": {
+     "n": 0,
+     "totalMs": 0,
+     "max": 0
+    },
+    "loaf": {
+     "n": 0,
+     "blockingMs": 0,
+     "maxMs": 0,
+     "topScripts": []
+    },
+    "heapMB": 81,
+    "cdp": {
+     "ScriptDuration": 0.605,
+     "TaskDuration": 1.249,
+     "LayoutCount": 0,
+     "RecalcStyleCount": 876,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.143,
+     "JSHeapUsedMB": 19.2
+    },
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 20,
+     "frame": 7805
+    }
+   }
+  ],
+  "sceneStats": {
+   "nodes": 654,
+   "meshes": 165,
+   "transparentMeshes": 67,
+   "castShadowMeshes": 0,
+   "receiveShadowMeshes": 6,
+   "lights": 12,
+   "shadowLights": [
+    {
+     "type": "PointLight",
+     "mapSize": [
+      2048,
+      2048
+     ],
+     "map": [
+      2048,
+      2048,
+      true
+     ]
+    },
+    {
+     "type": "SpotLight",
+     "mapSize": [
+      1024,
+      1024
+     ],
+     "map": [
+      1024,
+      1024,
+      false
+     ]
+    },
+    {
+     "type": "PointLight",
+     "mapSize": [
+      1024,
+      1024
+     ],
+     "map": [
+      1024,
+      1024,
+      true
+     ]
+    }
+   ],
+   "materials": 58,
+   "shadowMapType": 1,
+   "shadowAutoUpdate": false,
+   "pixelRatio": 1,
+   "drawingBuffer": [
+    393,
+    851
+   ],
+   "antialias": true,
+   "toneMapping": 0,
+   "exposure": 1,
+   "outputColorSpace": "srgb",
+   "environment": true,
+   "envIntensity": 1,
+   "maxSamples": 8
+  }
+ }
+]

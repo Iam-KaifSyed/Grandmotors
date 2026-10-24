@@ -3,6 +3,7 @@ import { useEffect, useMemo, useRef } from 'react';
 import * as THREE from 'three';
 import { Environment as DreiEnvironment, useGLTF, MeshReflectorMaterial } from '@react-three/drei';
 import { getFrame } from '../../lib/directorState';
+import { getTier } from '../../lib/DeviceTier';
 import { Effects } from './Effects';
 
 /**
@@ -125,6 +126,9 @@ function BayShell() {
   // which the chapters hold at 0 for ignition and ~1.0 everywhere else.
   const stripMatRefs = useRef<Array<THREE.MeshStandardMaterial | null>>([]);
   const stripLightRefs = useRef<Array<THREE.PointLight | null>>([]);
+
+  const isLowTier = getTier() === 'low';
+  const reflectorResolution = isLowTier ? 512 : 2048;
   useFrame(() => {
     const frame = getFrame();
     const level = frame ? frame.values['light.key'] ?? 0 : 0;
@@ -141,7 +145,7 @@ function BayShell() {
           map={floorMaps.map}
           normalMap={floorMaps.normalMap}
           roughnessMap={floorMaps.roughnessMap}
-          resolution={2048}
+          resolution={reflectorResolution}
           blur={[300, 100]}
           mixBlur={2.0}
           mixStrength={1.4}

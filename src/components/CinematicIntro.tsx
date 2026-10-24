@@ -1,5 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import gsap from 'gsap';
+import { sceneReady } from '../lib/sceneReady';
+import { planIntro, selectIntroTiming } from '../lib/introGate';
+import { getIsMobile } from '../lib/DeviceTier';
 
 interface CinematicIntroProps {
   onComplete: () => void;
@@ -31,12 +34,39 @@ export function CinematicIntro({ onComplete }: CinematicIntroProps) {
     // 1.3s – 2.2s : HOLD fully visible title. No movement.
     // 2.2s – 3.0s : Transition title and dark background fading out (opacity->0) to reveal hero.
     // -------------------------------------------------------------
-    const introTl = gsap.timeline({
-      onComplete: () => {
-        setIsFinished(true);
-        onCompleteRef.current();
-      },
-    });
+    // Intro gating (see lib/introGate.ts): if the 3D scene is not warm by the
+    // fade point, hold at the end of the hold phase until it is (or until the
+    // hard timeout). When it is warm in time, nothing below changes timing.
+    // Picked once; mobile bounds the hold at 3.0 s, desktop is unchanged (7 s).
+    // getIsMobile() is set by getSyncTier() in ExperienceRoot's state initializer,
+    // which runs before this (child) effect.
+    const timing = selectIntroTiming(getIsMobile());
+    const mountedAt = performance.now();
+    const elapsed = () => (performance.now() - mountedAt) / 1000;
+    let finished = false;
+    let released = sceneReady.isWarm();
+    let holding = false;
+    let backupTimer: ReturnType<typeof setTimeout> | undefined;
+    let hardTimer: ReturnType<typeof setTimeout> | undefined;
+    let unsubscribeWarm = () => {};
+
+    const finish = () => {
+      if (finished) return;
+      finished = true;
+      clearTimeout(backupTimer);
+      clearTimeout(hardTimer);
+      unsubscribeWarm();
+      setIsFinished(true);
+      onCompleteRef.current();
+    };
+
+    // Backup completion (no fade) in case the GSAP ticker does not advance.
+    const scheduleBackup = (atSeconds: number) => {
+      clearTimeout(backupTimer);
+      backupTimer = setTimeout(finish, Math.max(0, Math.round(atSeconds * 1000) - (performance.now() - mountedAt)));
+    };
+
+    const introTl = gsap.timeline({ onComplete: finish });
 
     // We start title at opacity:0, scale:0.94, y: 10px, filter blur 12px via inline CSS for stability
     introTl.fromTo(
@@ -64,16 +94,44 @@ export function CinematicIntro({ onComplete }: CinematicIntroProps) {
         duration: 0.8,
         ease: 'power2.inOut',
       },
-      2.2 // Starts at 2.2s
+      2.2 // Starts at 2.2s (must equal timing.fadeAt, which is 2.2 for both timings)
     );
 
-    const timeoutBackup = setTimeout(() => {
-      setIsFinished(true);
-      onCompleteRef.current();
-    }, 3200);
+    if (released) {
+      // Scene already warm: exactly the original timeline and 3.2 s backup.
+      scheduleBackup(planIntro(0, timing).backup);
+    } else {
+      // Pause exactly at the fade point (timing.fadeAt === 2.2, the tween position
+      // above); removed again if warm arrives earlier.
+      introTl.addPause(timing.fadeAt, () => {
+        holding = true;
+      });
+      scheduleBackup(planIntro(null, timing).backup);
+
+      const release = (warmAt: number | null) => {
+        if (released || finished) return;
+        released = true;
+        clearTimeout(hardTimer);
+        unsubscribeWarm();
+        introTl.removePause(timing.fadeAt);
+        if (holding) {
+          // Held at the end of the hold phase: fade now.
+          holding = false;
+          introTl.play();
+        }
+        scheduleBackup(planIntro(warmAt, timing).backup);
+      };
+
+      unsubscribeWarm = sceneReady.onWarm(() => release(elapsed()));
+      if (!released) {
+        hardTimer = setTimeout(() => release(null), timing.hardTimeout * 1000);
+      }
+    }
 
     return () => {
-      clearTimeout(timeoutBackup);
+      clearTimeout(backupTimer);
+      clearTimeout(hardTimer);
+      unsubscribeWarm();
       introTl.kill();
     };
   }, []);

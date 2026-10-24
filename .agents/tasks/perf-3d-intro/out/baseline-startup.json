@@ -1,0 +1,314 @@
+[
+ {
+  "vp": "mobile",
+  "cpu": 1,
+  "dprTimeline": [
+   [
+    537,
+    "2 786x1702 aa=true programs=0 tex=0"
+   ],
+   [
+    2995,
+    "2 786x1702 aa=true programs=14 tex=38"
+   ],
+   [
+    3279,
+    "2 786x1702 aa=true programs=19 tex=55"
+   ],
+   [
+    3406,
+    "1 393x851 aa=true programs=19 tex=55"
+   ]
+  ],
+  "longTasks": [
+   [
+    237,
+    56
+   ],
+   [
+    802,
+    2183
+   ],
+   [
+    3038,
+    240
+   ]
+  ],
+  "totalLongTaskMs": 2479,
+  "resources": [
+   [
+    "ExperienceRoot.De1W-VEN.js",
+    236,
+    242
+   ],
+   [
+    "bay-environment.glb",
+    347,
+    412
+   ],
+   [
+    "transparency_mercedes_amg_one.glb",
+    347,
+    502
+   ],
+   [
+    "empty_warehouse_01_1k.hdr",
+    495,
+    773
+   ]
+  ]
+ },
+ {
+  "vp": "mobile",
+  "cpu": 4,
+  "dprTimeline": [
+   [
+    1867,
+    "2 786x1702 aa=true programs=0 tex=0"
+   ],
+   [
+    4752,
+    "2 786x1702 aa=true programs=14 tex=38"
+   ],
+   [
+    5047,
+    "1 393x851 aa=true programs=19 tex=55"
+   ]
+  ],
+  "longTasks": [
+   [
+    234,
+    208
+   ],
+   [
+    452,
+    59
+   ],
+   [
+    582,
+    282
+   ],
+   [
+    1029,
+    55
+   ],
+   [
+    1084,
+    120
+   ],
+   [
+    1539,
+    127
+   ],
+   [
+    1674,
+    95
+   ],
+   [
+    1789,
+    65
+   ],
+   [
+    2139,
+    82
+   ],
+   [
+    2263,
+    2443
+   ],
+   [
+    4768,
+    262
+   ]
+  ],
+  "totalLongTaskMs": 3798,
+  "resources": [
+   [
+    "ExperienceRoot.De1W-VEN.js",
+    228,
+    234
+   ],
+   [
+    "bay-environment.glb",
+    752,
+    934
+   ],
+   [
+    "transparency_mercedes_amg_one.glb",
+    753,
+    974
+   ],
+   [
+    "empty_warehouse_01_1k.hdr",
+    1843,
+    2132
+   ]
+  ]
+ },
+ {
+  "vp": "desktop",
+  "cpu": 1,
+  "dprTimeline": [
+   [
+    544,
+    "1 1440x900 aa=true programs=0 tex=0"
+   ],
+   [
+    2907,
+    "1 1440x900 aa=true programs=13 tex=38"
+   ],
+   [
+    3170,
+    "1 1440x900 aa=true programs=18 tex=55"
+   ]
+  ],
+  "longTasks": [
+   [
+    227,
+    55
+   ],
+   [
+    810,
+    2087
+   ],
+   [
+    2914,
+    256
+   ]
+  ],
+  "totalLongTaskMs": 2398,
+  "resources": [
+   [
+    "ExperienceRoot.De1W-VEN.js",
+    224,
+    232
+   ],
+   [
+    "bay-environment.glb",
+    337,
+    401
+   ],
+   [
+    "transparency_mercedes_amg_one.glb",
+    337,
+    469
+   ],
+   [
+    "detect-gpu.esm.Bj-Kifyj.js",
+    385,
+    387
+   ],
+   [
+    "d-nvidia.json",
+    456,
+    565
+   ],
+   [
+    "empty_warehouse_01_1k.hdr",
+    499,
+    779
+   ]
+  ]
+ },
+ {
+  "vp": "desktop",
+  "cpu": 4,
+  "dprTimeline": [
+   [
+    1960,
+    "1 1440x900 aa=true programs=0 tex=0"
+   ],
+   [
+    5078,
+    "1 1440x900 aa=true programs=13 tex=38"
+   ],
+   [
+    5413,
+    "1 1440x900 aa=true programs=18 tex=55"
+   ]
+  ],
+  "longTasks": [
+   [
+    231,
+    289
+   ],
+   [
+    541,
+    53
+   ],
+   [
+    614,
+    313
+   ],
+   [
+    1157,
+    126
+   ],
+   [
+    1392,
+    58
+   ],
+   [
+    1602,
+    124
+   ],
+   [
+    1773,
+    97
+   ],
+   [
+    1887,
+    56
+   ],
+   [
+    2587,
+    86
+   ],
+   [
+    2704,
+    2305
+   ],
+   [
+    5094,
+    269
+   ],
+   [
+    6837,
+    52
+   ]
+  ],
+  "totalLongTaskMs": 3828,
+  "resources": [
+   [
+    "ExperienceRoot.De1W-VEN.js",
+    223,
+    230
+   ],
+   [
+    "bay-environment.glb",
+    793,
+    1003
+   ],
+   [
+    "transparency_mercedes_amg_one.glb",
+    794,
+    1044
+   ],
+   [
+    "detect-gpu.esm.Bj-Kifyj.js",
+    1499,
+    1500
+   ],
+   [
+    "d-nvidia.json",
+    1744,
+    1850
+   ],
+   [
+    "empty_warehouse_01_1k.hdr",
+    1934,
+    2580
+   ]
+  ]
+ }
+]

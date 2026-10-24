@@ -1,0 +1,1 @@
+var e=new IntersectionObserver(t=>{t.forEach(t=>{t.isIntersecting&&(t.target.classList.add(`is-visible`),e.unobserve(t.target))})},{threshold:.1,rootMargin:`0px 0px -50px 0px`});document.querySelectorAll(`.gm-reveal-astro`).forEach(t=>{e.observe(t)});

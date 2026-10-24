@@ -1,0 +1,129 @@
+{
+ "vp": "mobile",
+ "cpu": 1,
+ "longTasks": [
+  [
+   226,
+   53
+  ],
+  [
+   918,
+   336
+  ],
+  [
+   1526,
+   127
+  ]
+ ],
+ "warm": {
+  "t": 1525,
+  "reason": "compiled"
+ },
+ "firstReal": {
+  "t": 1527,
+  "dur": 71,
+  "programsBefore": 14
+ },
+ "runs": [
+  {
+   "startMs": 882,
+   "durMs": 371,
+   "topSelf": [
+    "304ms C ExperienceRoot.DSPrvavH.js:4162:292",
+    "10ms o ExperienceRoot.DSPrvavH.js:4316:1249",
+    "5ms i ExperienceRoot.DSPrvavH.js:4316:366",
+    "4ms n ExperienceRoot.DSPrvavH.js:4072:2019",
+    "3ms toHalfFloat ExperienceRoot.DSPrvavH.js:1:91704",
+    "3ms Km ExperienceRoot.DSPrvavH.js:4118:9749",
+    "3ms Se ExperienceRoot.DSPrvavH.js:4196:13875",
+    "2ms RegExp: ^[ \\t]*#include +<([\\w\\d./]+)> :0:0",
+    "2ms ch ExperienceRoot.DSPrvavH.js:4128:344",
+    "2ms h ExperienceRoot.DSPrvavH.js:4169:2275",
+    "2ms (garbage collector) :0:0",
+    "1ms il ExperienceRoot.DSPrvavH.js:1:236091"
+   ],
+   "topInclusive": [
+    "371ms (root) :0:0",
+    "335ms XP ExperienceRoot.DSPrvavH.js:4718:18695",
+    "330ms traverse ExperienceRoot.DSPrvavH.js:1:62550",
+    "330ms compile ExperienceRoot.DSPrvavH.js:4220:31123",
+    "330ms compileAsync ExperienceRoot.DSPrvavH.js:4220:31967",
+    "328ms gt ExperienceRoot.DSPrvavH.js:4220:38305",
+    "328ms it ExperienceRoot.DSPrvavH.js:4220:30870",
+    "315ms h ExperienceRoot.DSPrvavH.js:4169:2275",
+    "313ms _fromTexture ExperienceRoot.DSPrvavH.js:3823:21024",
+    "313ms fromEquirectangular ExperienceRoot.DSPrvavH.js:3823:19915",
+    "313ms o ExperienceRoot.DSPrvavH.js:4072:922",
+    "313ms i ExperienceRoot.DSPrvavH.js:4072:557",
+    "311ms render ExperienceRoot.DSPrvavH.js:4220:32598",
+    "311ms r.render :12:25",
+    "311ms r.render :205:25",
+    "309ms ht ExperienceRoot.DSPrvavH.js:4220:37805",
+    "309ms mt ExperienceRoot.DSPrvavH.js:4220:37573",
+    "309ms ft ExperienceRoot.DSPrvavH.js:4220:35723",
+    "309ms bt ExperienceRoot.DSPrvavH.js:4220:41290",
+    "309ms renderBufferDirect ExperienceRoot.DSPrvavH.js:4220:29369",
+    "304ms C ExperienceRoot.DSPrvavH.js:4162:292",
+    "304ms Dh.getUniforms ExperienceRoot.DSPrvavH.js:4169:281",
+    "300ms _applyGGXFilter ExperienceRoot.DSPrvavH.js:3823:23667",
+    "300ms _applyPMREM ExperienceRoot.DSPrvavH.js:3823:23505",
+    "21ms parse ExperienceRoot.DSPrvavH.js:4312:44513",
+    "15ms o ExperienceRoot.DSPrvavH.js:4316:1249",
+    "12ms _textureToCubeUV ExperienceRoot.DSPrvavH.js:3823:23030",
+    "11ms b ExperienceRoot.DSPrvavH.js:4169:12107",
+    "11ms la ExperienceRoot.DSPrvavH.js:4227:87910",
+    "11ms Me ExperienceRoot.DSPrvavH.js:4227:6315"
+   ]
+  },
+  {
+   "startMs": 1525,
+   "durMs": 158,
+   "topSelf": [
+    "61ms C ExperienceRoot.DSPrvavH.js:4162:292",
+    "40ms Se ExperienceRoot.DSPrvavH.js:4196:13875",
+    "4ms n ExperienceRoot.DSPrvavH.js:5:148317",
+    "4ms renderBufferDirect ExperienceRoot.DSPrvavH.js:4220:29369",
+    "3ms ut ExperienceRoot.DSPrvavH.js:4220:34645",
+    "3ms ht ExperienceRoot.DSPrvavH.js:4220:37805",
+    "2ms a ExperienceRoot.DSPrvavH.js:4220:10210",
+    "2ms Gm ExperienceRoot.DSPrvavH.js:4118:9015",
+    "2ms s ExperienceRoot.DSPrvavH.js:3823:10928",
+    "2ms upload ExperienceRoot.DSPrvavH.js:4118:9517",
+    "1ms tm ExperienceRoot.DSPrvavH.js:4118:2352",
+    "1ms Ph ExperienceRoot.DSPrvavH.js:4169:12779"
+   ],
+   "topInclusive": [
+    "155ms (root) :0:0",
+    "153ms Xv ExperienceRoot.DSPrvavH.js:4231:13749",
+    "153ms ny ExperienceRoot.DSPrvavH.js:4231:14212",
+    "149ms r.render :12:25",
+    "149ms r.render :205:25",
+    "149ms render ExperienceRoot.DSPrvavH.js:4220:32598",
+    "136ms ft ExperienceRoot.DSPrvavH.js:4220:35723",
+    "136ms ht ExperienceRoot.DSPrvavH.js:4220:37805",
+    "136ms mt ExperienceRoot.DSPrvavH.js:4220:37573",
+    "133ms renderBufferDirect ExperienceRoot.DSPrvavH.js:4220:29369",
+    "119ms bt ExperienceRoot.DSPrvavH.js:4220:41290",
+    "63ms Dh.getUniforms ExperienceRoot.DSPrvavH.js:4169:281",
+    "63ms C ExperienceRoot.DSPrvavH.js:4162:292",
+    "60ms render ExperienceRoot.DSPrvavH.js:4536:10711",
+    "46ms upload ExperienceRoot.DSPrvavH.js:4118:9517",
+    "40ms ge ExperienceRoot.DSPrvavH.js:4196:27705",
+    "40ms ae ExperienceRoot.DSPrvavH.js:4196:23586",
+    "40ms mm ExperienceRoot.DSPrvavH.js:4118:4946",
+    "40ms Se ExperienceRoot.DSPrvavH.js:4196:13875",
+    "35ms render ExperienceRoot.DSPrvavH.js:4670:358",
+    "27ms update ExperienceRoot.DSPrvavH.js:4586:2284",
+    "25ms render ExperienceRoot.DSPrvavH.js:4586:4239",
+    "21ms render ExperienceRoot.DSPrvavH.js:4581:2005",
+    "9ms render ExperienceRoot.DSPrvavH.js:4373:1357",
+    "7ms ut ExperienceRoot.DSPrvavH.js:4220:34645",
+    "7ms s ExperienceRoot.DSPrvavH.js:3823:10928",
+    "6ms render ExperienceRoot.DSPrvavH.js:4565:2312",
+    "5ms o ExperienceRoot.DSPrvavH.js:5:149740",
+    "4ms n ExperienceRoot.DSPrvavH.js:5:148317",
+    "4ms i ExperienceRoot.DSPrvavH.js:4220:9448"
+   ]
+  }
+ ]
+}

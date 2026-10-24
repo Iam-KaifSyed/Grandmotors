@@ -1,0 +1,419 @@
+[
+ {
+  "case": "control-none",
+  "vp": "mobile",
+  "cpu": 1,
+  "injected": {
+   "fault": "none"
+  },
+  "overlayStuck": false,
+  "mount": 314.5,
+  "overlayRemovedMs": 3320.1,
+  "overlayRemovedRelMountS": 3.01,
+  "lenisStart": 3321.4,
+  "warm": {
+   "t": 1628,
+   "reason": "compiled",
+   "programs": 14,
+   "nRealAtWarm": 0
+  },
+  "marks": [
+   {
+    "t": 1627.9,
+    "reason": "compiled"
+   }
+  ],
+  "compile": {
+   "start": 975.9,
+   "progsBefore": 0,
+   "fault": "none",
+   "syncEnd": 1303.4,
+   "resolved": 1627.7
+  },
+  "khrSupportedByCtx": true,
+  "khrRenderer": true,
+  "scroll": {
+   "before": 0,
+   "afterGesture": 218,
+   "unlocked": true
+  },
+  "sceneRendersPerSecAtEnd": 364,
+  "rafPerSecAtEnd": 182,
+  "lastSceneRenderAtMs": 14066.5,
+  "sceneRendersBeforeWarm": 0,
+  "sceneRendersTotal": 5674,
+  "ctxLostAtEnd": false,
+  "lose": null,
+  "lostEvent": null,
+  "restoredAt": null,
+  "harnessRestoreAt": null,
+  "rendersWhileLost": 0,
+  "rendersAfterRestore": 0,
+  "maxRafGapMs": 333,
+  "maxRafGapAtMs": 970.8,
+  "overlayStillPresentAtMountPlus7_5s": null,
+  "sceneRendersAfterWarm": 5674,
+  "firstReal": {
+   "t": 1633.4,
+   "dur": 69.6,
+   "programsBefore": null,
+   "frame": 93
+  },
+  "programsFinal": 20,
+  "errorsInPage": [],
+  "ch7ScrollError": null,
+  "longTasksOver100ms": [
+   [
+    971.3,
+    332
+   ],
+   [
+    1632.8,
+    148
+   ]
+  ],
+  "scrollYAtEnd": 2900,
+  "canvasPresent": true,
+  "console": [
+   {
+    "kind": "console.warning",
+    "text": "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+   },
+   {
+    "kind": "network.failed",
+    "text": "net::ERR_ABORTED blocked=undefined"
+   },
+   {
+    "kind": "console.warning",
+    "text": "THREE.WebGLProgram: Program Info Log: (210,81-129): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,37-61): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(210,82-106): warning X4122: sum of 1 "
+   }
+  ],
+  "shot": "faults-baseline/control-none/ch7-mid.png"
+ },
+ {
+  "case": "a-compileAsync-sync-throw",
+  "vp": "mobile",
+  "cpu": 1,
+  "injected": {
+   "fault": "syncThrow"
+  },
+  "overlayStuck": false,
+  "mount": 294.9,
+  "overlayRemovedMs": 3326.6,
+  "overlayRemovedRelMountS": 3.03,
+  "lenisStart": 3332.6,
+  "warm": {
+   "t": 874.7,
+   "reason": "error",
+   "programs": 0,
+   "nRealAtWarm": 0
+  },
+  "marks": [
+   {
+    "t": 874.7,
+    "reason": "error"
+   }
+  ],
+  "compile": {
+   "start": 874.3,
+   "progsBefore": 0,
+   "fault": "syncThrow",
+   "syncEnd": 874.3
+  },
+  "khrSupportedByCtx": true,
+  "khrRenderer": true,
+  "scroll": {
+   "before": 0,
+   "afterGesture": 218,
+   "unlocked": true
+  },
+  "sceneRendersPerSecAtEnd": 366,
+  "rafPerSecAtEnd": 183,
+  "lastSceneRenderAtMs": 14078.6,
+  "sceneRendersBeforeWarm": 0,
+  "sceneRendersTotal": 5130,
+  "ctxLostAtEnd": false,
+  "lose": null,
+  "lostEvent": null,
+  "restoredAt": null,
+  "harnessRestoreAt": null,
+  "rendersWhileLost": 0,
+  "rendersAfterRestore": 0,
+  "maxRafGapMs": 2436,
+  "maxRafGapAtMs": 875.5,
+  "overlayStillPresentAtMountPlus7_5s": null,
+  "sceneRendersAfterWarm": 5130,
+  "firstReal": {
+   "t": 876.5,
+   "dur": 2158.6,
+   "programsBefore": null,
+   "frame": 81
+  },
+  "programsFinal": 19,
+  "errorsInPage": [],
+  "ch7ScrollError": null,
+  "longTasksOver100ms": [
+   [
+    875.5,
+    2435
+   ]
+  ],
+  "scrollYAtEnd": 2900,
+  "canvasPresent": true,
+  "console": [
+   {
+    "kind": "console.warning",
+    "text": "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+   },
+   {
+    "kind": "network.failed",
+    "text": "net::ERR_ABORTED blocked=undefined"
+   },
+   {
+    "kind": "console.warning",
+    "text": "[SceneWarmup] warm-up failed, rendering normally Error: injected: compileAsync sync throw\n    at r.compileAsync (<anonymous>:219:57)\n    at tF (http://127.0.0.1:4399/_astro/ExperienceRoot.BCyQxMWE.js:4718:19636)\n    at p (http://127.0.0.1:4399/_astro/ExperienceRoot.BCyQxMWE.js:4718:20883)\n    at htt"
+   },
+   {
+    "kind": "console.warning",
+    "text": "THREE.WebGLProgram: Program Info Log: (210,81-129): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,37-61): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(210,82-106): warning X4122: sum of 1 "
+   }
+  ],
+  "shot": "faults-baseline/a-compileAsync-sync-throw/ch7-mid.png"
+ },
+ {
+  "case": "c-compileAsync-hang",
+  "vp": "mobile",
+  "cpu": 1,
+  "injected": {
+   "fault": "hang"
+  },
+  "overlayStuck": false,
+  "mount": 342,
+  "overlayRemovedMs": 4161.3,
+  "overlayRemovedRelMountS": 3.82,
+  "lenisStart": 4162.5,
+  "warm": {
+   "t": 6292.9,
+   "reason": "timeout",
+   "programs": 0,
+   "nRealAtWarm": 0
+  },
+  "marks": [
+   {
+    "t": 6292.8,
+    "reason": "timeout"
+   }
+  ],
+  "compile": {
+   "start": 1289.3,
+   "progsBefore": 0,
+   "fault": "hang",
+   "syncEnd": 1289.3
+  },
+  "khrSupportedByCtx": true,
+  "khrRenderer": true,
+  "scroll": {
+   "before": 0,
+   "afterGesture": 218,
+   "unlocked": true
+  },
+  "sceneRendersPerSecAtEnd": 366,
+  "rafPerSecAtEnd": 183,
+  "lastSceneRenderAtMs": 14120.9,
+  "sceneRendersBeforeWarm": 0,
+  "sceneRendersTotal": 3266,
+  "ctxLostAtEnd": false,
+  "lose": null,
+  "lostEvent": null,
+  "restoredAt": null,
+  "harnessRestoreAt": null,
+  "rendersWhileLost": 0,
+  "rendersAfterRestore": 0,
+  "maxRafGapMs": 2360,
+  "maxRafGapAtMs": 6298.1,
+  "overlayStillPresentAtMountPlus7_5s": null,
+  "sceneRendersAfterWarm": 3266,
+  "firstReal": {
+   "t": 6299.1,
+   "dur": 2135.7,
+   "programsBefore": null,
+   "frame": 151
+  },
+  "programsFinal": 19,
+  "errorsInPage": [],
+  "ch7ScrollError": null,
+  "longTasksOver100ms": [
+   [
+    6298.1,
+    2360
+   ]
+  ],
+  "scrollYAtEnd": 2900,
+  "canvasPresent": true,
+  "console": [
+   {
+    "kind": "console.warning",
+    "text": "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+   },
+   {
+    "kind": "network.failed",
+    "text": "net::ERR_ABORTED blocked=undefined"
+   },
+   {
+    "kind": "console.warning",
+    "text": "THREE.WebGLProgram: Program Info Log: (210,81-129): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,37-61): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(210,82-106): warning X4122: sum of 1 "
+   }
+  ],
+  "shot": "faults-baseline/c-compileAsync-hang/ch7-mid.png"
+ },
+ {
+  "case": "g1-slow-warm-3s",
+  "vp": "mobile",
+  "cpu": 1,
+  "injected": {
+   "fault": "slow3"
+  },
+  "overlayStuck": false,
+  "mount": 304.8,
+  "overlayRemovedMs": 4141.7,
+  "overlayRemovedRelMountS": 3.84,
+  "lenisStart": 4143.1,
+  "warm": {
+   "t": 4401.2,
+   "reason": "compiled",
+   "programs": 14,
+   "nRealAtWarm": 0
+  },
+  "marks": [
+   {
+    "t": 4401.2,
+    "reason": "compiled"
+   }
+  ],
+  "compile": {
+   "start": 777.3,
+   "progsBefore": 0,
+   "fault": "slow3",
+   "syncEnd": 1101.8,
+   "resolved": 4400.8
+  },
+  "khrSupportedByCtx": true,
+  "khrRenderer": true,
+  "scroll": {
+   "before": 0,
+   "afterGesture": 218,
+   "unlocked": true
+  },
+  "sceneRendersPerSecAtEnd": 364,
+  "rafPerSecAtEnd": 182,
+  "lastSceneRenderAtMs": 14017.9,
+  "sceneRendersBeforeWarm": 0,
+  "sceneRendersTotal": 4682,
+  "ctxLostAtEnd": false,
+  "lose": null,
+  "lostEvent": null,
+  "restoredAt": null,
+  "harnessRestoreAt": null,
+  "rendersWhileLost": 0,
+  "rendersAfterRestore": 0,
+  "maxRafGapMs": 327,
+  "maxRafGapAtMs": 775.5,
+  "overlayStillPresentAtMountPlus7_5s": null,
+  "sceneRendersAfterWarm": 4682,
+  "firstReal": {
+   "t": 4406.8,
+   "dur": 93.2,
+   "programsBefore": null,
+   "frame": 66
+  },
+  "programsFinal": 20,
+  "errorsInPage": [],
+  "ch7ScrollError": null,
+  "longTasksOver100ms": [
+   [
+    775.9,
+    326
+   ],
+   [
+    4406.2,
+    157
+   ]
+  ],
+  "scrollYAtEnd": 2900,
+  "canvasPresent": true,
+  "console": [
+   {
+    "kind": "console.warning",
+    "text": "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+   },
+   {
+    "kind": "network.failed",
+    "text": "net::ERR_ABORTED blocked=undefined"
+   },
+   {
+    "kind": "console.warning",
+    "text": "THREE.WebGLProgram: Program Info Log: (210,81-129): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,37-61): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(210,82-106): warning X4122: sum of 1 "
+   }
+  ],
+  "shot": "faults-baseline/g1-slow-warm-3s/ch7-mid.png"
+ },
+ {
+  "case": "g4-HDR-request-hangs-suspense-never-resolves",
+  "vp": "mobile",
+  "cpu": 1,
+  "injected": {
+   "hang": [
+    "*empty_warehouse*"
+   ]
+  },
+  "overlayStuck": false,
+  "mount": 296,
+  "overlayRemovedMs": 4131.2,
+  "overlayRemovedRelMountS": 3.84,
+  "lenisStart": 4132.1,
+  "warm": null,
+  "marks": [],
+  "compile": null,
+  "khrSupportedByCtx": true,
+  "khrRenderer": true,
+  "scroll": {
+   "before": 0,
+   "afterGesture": 218,
+   "unlocked": true
+  },
+  "sceneRendersPerSecAtEnd": 0,
+  "rafPerSecAtEnd": 183,
+  "lastSceneRenderAtMs": null,
+  "sceneRendersBeforeWarm": null,
+  "sceneRendersTotal": 0,
+  "ctxLostAtEnd": false,
+  "lose": null,
+  "lostEvent": null,
+  "restoredAt": null,
+  "harnessRestoreAt": null,
+  "rendersWhileLost": 0,
+  "rendersAfterRestore": 0,
+  "maxRafGapMs": 44,
+  "maxRafGapAtMs": 334.6,
+  "overlayStillPresentAtMountPlus7_5s": null,
+  "sceneRendersAfterWarm": 0,
+  "firstReal": null,
+  "programsFinal": 0,
+  "errorsInPage": [],
+  "ch7ScrollError": null,
+  "longTasksOver100ms": [],
+  "scrollYAtEnd": 2900,
+  "canvasPresent": true,
+  "console": [
+   {
+    "kind": "console.warning",
+    "text": "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+   },
+   {
+    "kind": "network.failed",
+    "text": "net::ERR_ABORTED blocked=undefined"
+   }
+  ],
+  "shot": "faults-baseline/g4-HDR-request-hangs-suspense-never-resolves/ch7-mid.png"
+ }
+]

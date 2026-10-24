@@ -13,30 +13,17 @@ import * as THREE from 'three';
 import { useGLTF } from '@react-three/drei';
 import { ANCHOR_IDS, type AnchorId } from '../../experience/rig/anchors';
 import { getFrame } from '../../lib/directorState';
+import { applySideSplit, disposeSideSplit, tuneTransparent } from './materialSplit';
 
 export function HeroVehicle() {
   const { scene } = useGLTF('/models/transparency_mercedes_amg_one.glb');
   
-  // Clone scene so we don't mutate the cached singleton if re-mounted
-  const clonedScene = useMemo(() => scene.clone(), [scene]);
+  // Clone scene so we don't mutate the cached singleton if re-mounted.
+  // Material tuning and the side-split run here, before the first commit,
+  // so no frame can render the un-tuned / un-split state.
+  const { clonedScene, tunedMaterials, split } = useMemo(() => {
+    const clone = scene.clone();
 
-  // A map storing the rest transforms of objects we intend to animate
-  const restPoses = useRef<Record<string, { position: THREE.Vector3, rotation: THREE.Euler, scale: THREE.Vector3 }>>({});
-
-  // Map our semantic anchors to specific raw Object3D nodes in the GLTF
-  const nodeMapping: Partial<Record<AnchorId, string[]>> = {
-    doorL: ['amgprojone_door_L'],
-    doorR: ['amgprojone_door_R'],
-    wheelFL: ['amgprojone_tire_003', 'amgprojone_rim_003'],
-    wheelFR: ['amgprojone_tire_002', 'amgprojone_rim_002'],
-    wheelRL: ['amgprojone_tire_001', 'amgprojone_rim_001'],
-    wheelRR: ['amgprojone_tire', 'amgprojone_rim'],
-    powertrain: ['amgprojone_body_009_engine2_3_0'],
-    aero: ['amgprojone_spoiler'],
-    // glass, body, headlights, rearLights, cockpit mapping can be expanded later
-  };
-
-  useEffect(() => {
     // Preserve the SOURCE model's authored transparency.
     //
     // The GLB is a "Transparency / cutaway" edition of the AMG ONE. The cutaway
@@ -58,36 +45,66 @@ export function HeroVehicle() {
     // multi-layered transparent model read correctly (see internals through the
     // body): render both faces, and don't let transparent surfaces write depth
     // (which would otherwise occlude the components behind them).
-    const seen = new Set<THREE.Material>();
-    const tune = (material: THREE.Material) => {
-      if (seen.has(material)) return;
-      seen.add(material);
-
-      const m = material as THREE.MeshStandardMaterial;
+    //
+    // Transparent materials are tuned on a clone (one clone per source material,
+    // so sharing is preserved); the useGLTF cache is never mutated. Opaque
+    // materials are not touched and stay shared, exactly as before.
+    const tuned = new Map<THREE.Material, THREE.Material>();
+    const tune = (material: THREE.Material): THREE.Material => {
       // `transparent`/`opacity` come straight from the GLB's alphaMode + alpha.
       // Only touch materials the source authored as blended.
-      if (m.transparent) {
-        // Show interior-facing geometry through the panels.
-        m.side = THREE.DoubleSide;
-        // Transparent panels must not write depth, otherwise they hide the
-        // chassis/engine/cockpit sitting behind them. depthTest stays on so
-        // opaque internals still occlude each other correctly.
-        m.depthWrite = false;
-        m.depthTest = true;
-        m.needsUpdate = true;
+      if (!material.transparent) return material;
+      let t = tuned.get(material);
+      if (!t) {
+        t = material.clone();
+        tuneTransparent(t);
+        tuned.set(material, t);
       }
+      return t;
     };
 
-    clonedScene.traverse((child) => {
+    clone.traverse((child) => {
       const mesh = child as THREE.Mesh;
       if (!mesh.isMesh) return;
       // Render transparent panels after opaque internals in the sort order.
       mesh.renderOrder = 1;
       const mat = mesh.material;
-      if (Array.isArray(mat)) mat.forEach(tune);
-      else if (mat) tune(mat);
+      if (Array.isArray(mat)) mesh.material = mat.map(tune);
+      else if (mat) mesh.material = tune(mat);
     });
 
+    // Replace three's per-draw two-pass DoubleSide path (two needsUpdate per
+    // draw) with fixed [BackSide, FrontSide] clones + a grouped geometry view.
+    // Same draws, same order, same material properties.
+    const splitResult = applySideSplit(clone);
+
+    return { clonedScene: clone, tunedMaterials: [...tuned.values()], split: splitResult };
+  }, [scene]);
+
+  // Dispose only what was created above (tuned clones, side-split pairs and
+  // grouped views). Textures and source geometries/buffers are never disposed.
+  useEffect(() => () => {
+    disposeSideSplit(split);
+    tunedMaterials.forEach((m) => m.dispose());
+  }, [split, tunedMaterials]);
+
+  // A map storing the rest transforms of objects we intend to animate
+  const restPoses = useRef<Record<string, { position: THREE.Vector3, rotation: THREE.Euler, scale: THREE.Vector3 }>>({});
+
+  // Map our semantic anchors to specific raw Object3D nodes in the GLTF
+  const nodeMapping: Partial<Record<AnchorId, string[]>> = {
+    doorL: ['amgprojone_door_L'],
+    doorR: ['amgprojone_door_R'],
+    wheelFL: ['amgprojone_tire_003', 'amgprojone_rim_003'],
+    wheelFR: ['amgprojone_tire_002', 'amgprojone_rim_002'],
+    wheelRL: ['amgprojone_tire_001', 'amgprojone_rim_001'],
+    wheelRR: ['amgprojone_tire', 'amgprojone_rim'],
+    powertrain: ['amgprojone_body_009_engine2_3_0'],
+    aero: ['amgprojone_spoiler'],
+    // glass, body, headlights, rearLights, cockpit mapping can be expanded later
+  };
+
+  useEffect(() => {
     // Capture resting poses for all nodes we will animate
     for (const [, nodeNames] of Object.entries(nodeMapping)) {
       nodeNames.forEach(name => {

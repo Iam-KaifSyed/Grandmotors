@@ -1,0 +1,2063 @@
+[
+ {
+  "case": "control-none",
+  "vp": "mobile",
+  "cpu": 1,
+  "injected": {
+   "fault": "none"
+  },
+  "overlayStuck": false,
+  "mount": 316.1,
+  "overlayRemovedMs": 3321.9,
+  "overlayRemovedRelMountS": 3.01,
+  "lenisStart": 3323.1,
+  "warm": {
+   "t": 1407,
+   "reason": "compiled",
+   "programs": 14,
+   "nRealAtWarm": 0
+  },
+  "marks": [
+   {
+    "t": 1407,
+    "reason": "compiled"
+   }
+  ],
+  "compile": {
+   "start": 791.6,
+   "progsBefore": 0,
+   "fault": "none",
+   "syncEnd": 1125.4,
+   "resolved": 1406.8
+  },
+  "khrSupportedByCtx": true,
+  "khrRenderer": true,
+  "scroll": {
+   "before": 0,
+   "afterGesture": 218,
+   "unlocked": true
+  },
+  "sceneRendersPerSecAtEnd": 362,
+  "rafPerSecAtEnd": 181,
+  "lastSceneRenderAtMs": 14017.9,
+  "sceneRendersBeforeWarm": 0,
+  "sceneRendersTotal": 5758,
+  "ctxLostAtEnd": false,
+  "lose": null,
+  "lostEvent": null,
+  "restoredAt": null,
+  "harnessRestoreAt": null,
+  "rendersWhileLost": 0,
+  "rendersAfterRestore": 0,
+  "maxRafGapMs": 342,
+  "maxRafGapAtMs": 783.5,
+  "overlayStillPresentAtMountPlus7_5s": null,
+  "sceneRendersAfterWarm": 5758,
+  "firstReal": {
+   "t": 1412.3,
+   "dur": 76.4,
+   "programsBefore": null,
+   "frame": 69
+  },
+  "programsFinal": 20,
+  "errorsInPage": [],
+  "ch7ScrollError": null,
+  "longTasksOver100ms": [
+   [
+    790.3,
+    335
+   ],
+   [
+    1411.5,
+    140
+   ]
+  ],
+  "scrollYAtEnd": 2900,
+  "canvasPresent": true,
+  "console": [
+   {
+    "kind": "console.warning",
+    "text": "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+   },
+   {
+    "kind": "network.failed",
+    "text": "net::ERR_ABORTED blocked=undefined"
+   },
+   {
+    "kind": "console.warning",
+    "text": "THREE.WebGLProgram: Program Info Log: (210,81-129): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,37-61): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(210,82-106): warning X4122: sum of 1 "
+   }
+  ],
+  "shot": "faults-run1/control-none/ch7-mid.png"
+ },
+ {
+  "case": "a-compileAsync-sync-throw",
+  "vp": "mobile",
+  "cpu": 1,
+  "injected": {
+   "fault": "syncThrow"
+  },
+  "overlayStuck": false,
+  "mount": 330.7,
+  "overlayRemovedMs": 3336.8,
+  "overlayRemovedRelMountS": 3.01,
+  "lenisStart": 3338.2,
+  "warm": {
+   "t": 774.3,
+   "reason": "error",
+   "programs": 0,
+   "nRealAtWarm": 0
+  },
+  "marks": [
+   {
+    "t": 774.2,
+    "reason": "error"
+   }
+  ],
+  "compile": {
+   "start": 774,
+   "progsBefore": 0,
+   "fault": "syncThrow",
+   "syncEnd": 774
+  },
+  "khrSupportedByCtx": true,
+  "khrRenderer": true,
+  "scroll": {
+   "before": 0,
+   "afterGesture": 218,
+   "unlocked": true
+  },
+  "sceneRendersPerSecAtEnd": 362,
+  "rafPerSecAtEnd": 181,
+  "lastSceneRenderAtMs": 14088.6,
+  "sceneRendersBeforeWarm": 0,
+  "sceneRendersTotal": 5190,
+  "ctxLostAtEnd": false,
+  "lose": null,
+  "lostEvent": null,
+  "restoredAt": null,
+  "harnessRestoreAt": null,
+  "rendersWhileLost": 0,
+  "rendersAfterRestore": 0,
+  "maxRafGapMs": 2390,
+  "maxRafGapAtMs": 775,
+  "overlayStillPresentAtMountPlus7_5s": null,
+  "sceneRendersAfterWarm": 5190,
+  "firstReal": {
+   "t": 775.8,
+   "dur": 2163.9,
+   "programsBefore": null,
+   "frame": 60
+  },
+  "programsFinal": 19,
+  "errorsInPage": [],
+  "ch7ScrollError": null,
+  "longTasksOver100ms": [
+   [
+    774.9,
+    2389
+   ]
+  ],
+  "scrollYAtEnd": 2900,
+  "canvasPresent": true,
+  "console": [
+   {
+    "kind": "console.warning",
+    "text": "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+   },
+   {
+    "kind": "network.failed",
+    "text": "net::ERR_ABORTED blocked=undefined"
+   },
+   {
+    "kind": "console.warning",
+    "text": "[SceneWarmup] warm-up failed, rendering normally Error: injected: compileAsync sync throw\n    at r.compileAsync (<anonymous>:212:57)\n    at XP (http://127.0.0.1:4399/_astro/ExperienceRoot.DSPrvavH.js:4718:19108)\n    at http://127.0.0.1:4399/_astro/ExperienceRoot.DSPrvavH.js:4718:20366"
+   },
+   {
+    "kind": "console.warning",
+    "text": "THREE.WebGLProgram: Program Info Log: (210,81-129): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,37-61): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(210,82-106): warning X4122: sum of 1 "
+   }
+  ],
+  "shot": "faults-run1/a-compileAsync-sync-throw/ch7-mid.png"
+ },
+ {
+  "case": "b-compileAsync-rejected",
+  "vp": "mobile",
+  "cpu": 1,
+  "injected": {
+   "fault": "reject"
+  },
+  "overlayStuck": false,
+  "mount": 322.9,
+  "overlayRemovedMs": 3331.2,
+  "overlayRemovedRelMountS": 3.01,
+  "lenisStart": 3332.4,
+  "warm": {
+   "t": 741,
+   "reason": "error",
+   "programs": 0,
+   "nRealAtWarm": 0
+  },
+  "marks": [
+   {
+    "t": 740.9,
+    "reason": "error"
+   }
+  ],
+  "compile": {
+   "start": 740.6,
+   "progsBefore": 0,
+   "fault": "reject",
+   "syncEnd": 740.6
+  },
+  "khrSupportedByCtx": true,
+  "khrRenderer": true,
+  "scroll": {
+   "before": 0,
+   "afterGesture": 218,
+   "unlocked": true
+  },
+  "sceneRendersPerSecAtEnd": 362,
+  "rafPerSecAtEnd": 181,
+  "lastSceneRenderAtMs": 14022.3,
+  "sceneRendersBeforeWarm": 0,
+  "sceneRendersTotal": 5184,
+  "ctxLostAtEnd": false,
+  "lose": null,
+  "lostEvent": null,
+  "restoredAt": null,
+  "harnessRestoreAt": null,
+  "rendersWhileLost": 0,
+  "rendersAfterRestore": 0,
+  "maxRafGapMs": 2387,
+  "maxRafGapAtMs": 741.7,
+  "overlayStillPresentAtMountPlus7_5s": null,
+  "sceneRendersAfterWarm": 5184,
+  "firstReal": {
+   "t": 742.5,
+   "dur": 2161.4,
+   "programsBefore": null,
+   "frame": 61
+  },
+  "programsFinal": 19,
+  "errorsInPage": [],
+  "ch7ScrollError": null,
+  "longTasksOver100ms": [
+   [
+    741.7,
+    2386
+   ]
+  ],
+  "scrollYAtEnd": 2900,
+  "canvasPresent": true,
+  "console": [
+   {
+    "kind": "console.warning",
+    "text": "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+   },
+   {
+    "kind": "network.failed",
+    "text": "net::ERR_ABORTED blocked=undefined"
+   },
+   {
+    "kind": "console.warning",
+    "text": "[SceneWarmup] warm-up failed, rendering normally Error: injected: compileAsync rejected\n    at r.compileAsync (<anonymous>:214:70)\n    at XP (http://127.0.0.1:4399/_astro/ExperienceRoot.DSPrvavH.js:4718:19108)\n    at http://127.0.0.1:4399/_astro/ExperienceRoot.DSPrvavH.js:4718:20366"
+   },
+   {
+    "kind": "console.warning",
+    "text": "THREE.WebGLProgram: Program Info Log: (210,81-129): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,37-61): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(210,82-106): warning X4122: sum of 1 "
+   }
+  ],
+  "shot": "faults-run1/b-compileAsync-rejected/ch7-mid.png"
+ },
+ {
+  "case": "c-compileAsync-hang",
+  "vp": "mobile",
+  "cpu": 1,
+  "injected": {
+   "fault": "hang"
+  },
+  "overlayStuck": false,
+  "mount": 323.3,
+  "overlayRemovedMs": 8183.8,
+  "overlayRemovedRelMountS": 7.86,
+  "lenisStart": 8189.4,
+  "warm": {
+   "t": 5764.9,
+   "reason": "timeout",
+   "programs": 0,
+   "nRealAtWarm": 0
+  },
+  "marks": [
+   {
+    "t": 5764.9,
+    "reason": "timeout"
+   }
+  ],
+  "compile": {
+   "start": 761.5,
+   "progsBefore": 0,
+   "fault": "hang",
+   "syncEnd": 761.5
+  },
+  "khrSupportedByCtx": true,
+  "khrRenderer": true,
+  "scroll": {
+   "before": 0,
+   "afterGesture": 218,
+   "unlocked": true
+  },
+  "sceneRendersPerSecAtEnd": 362,
+  "rafPerSecAtEnd": 181,
+  "lastSceneRenderAtMs": 14059.6,
+  "sceneRendersBeforeWarm": 0,
+  "sceneRendersTotal": 3384,
+  "ctxLostAtEnd": false,
+  "lose": null,
+  "lostEvent": null,
+  "restoredAt": null,
+  "harnessRestoreAt": null,
+  "rendersWhileLost": 0,
+  "rendersAfterRestore": 0,
+  "maxRafGapMs": 2403,
+  "maxRafGapAtMs": 5770,
+  "overlayStillPresentAtMountPlus7_5s": [
+   8173.4,
+   1,
+   1
+  ],
+  "sceneRendersAfterWarm": 3384,
+  "firstReal": {
+   "t": 5771,
+   "dur": 2173.1,
+   "programsBefore": null,
+   "frame": 61
+  },
+  "programsFinal": 19,
+  "errorsInPage": [],
+  "ch7ScrollError": null,
+  "longTasksOver100ms": [
+   [
+    5770,
+    2403
+   ]
+  ],
+  "scrollYAtEnd": 2900,
+  "canvasPresent": true,
+  "console": [
+   {
+    "kind": "console.warning",
+    "text": "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+   },
+   {
+    "kind": "network.failed",
+    "text": "net::ERR_ABORTED blocked=undefined"
+   },
+   {
+    "kind": "console.warning",
+    "text": "THREE.WebGLProgram: Program Info Log: (210,81-129): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,37-61): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(210,82-106): warning X4122: sum of 1 "
+   }
+  ],
+  "shot": "faults-run1/c-compileAsync-hang/ch7-mid.png"
+ },
+ {
+  "case": "d-compileAsync-undefined",
+  "vp": "mobile",
+  "cpu": 1,
+  "injected": {
+   "fault": "undef"
+  },
+  "overlayStuck": false,
+  "mount": 380,
+  "overlayRemovedMs": 3387.8,
+  "overlayRemovedRelMountS": 3.01,
+  "lenisStart": 3389.2,
+  "warm": {
+   "t": 824.5,
+   "reason": "unsupported",
+   "programs": 0,
+   "nRealAtWarm": 0
+  },
+  "marks": [
+   {
+    "t": 824.5,
+    "reason": "unsupported"
+   }
+  ],
+  "compile": null,
+  "khrSupportedByCtx": true,
+  "khrRenderer": true,
+  "scroll": {
+   "before": 0,
+   "afterGesture": 218,
+   "unlocked": true
+  },
+  "sceneRendersPerSecAtEnd": 364,
+  "rafPerSecAtEnd": 182,
+  "lastSceneRenderAtMs": 14111.8,
+  "sceneRendersBeforeWarm": 0,
+  "sceneRendersTotal": 5168,
+  "ctxLostAtEnd": false,
+  "lose": null,
+  "lostEvent": null,
+  "restoredAt": null,
+  "harnessRestoreAt": null,
+  "rendersWhileLost": 0,
+  "rendersAfterRestore": 0,
+  "maxRafGapMs": 2408,
+  "maxRafGapAtMs": 825,
+  "overlayStillPresentAtMountPlus7_5s": null,
+  "sceneRendersAfterWarm": 5168,
+  "firstReal": {
+   "t": 827.2,
+   "dur": 2176.7,
+   "programsBefore": null,
+   "frame": 62
+  },
+  "programsFinal": 19,
+  "errorsInPage": [],
+  "ch7ScrollError": null,
+  "longTasksOver100ms": [
+   [
+    825,
+    2407
+   ]
+  ],
+  "scrollYAtEnd": 2900,
+  "canvasPresent": true,
+  "console": [
+   {
+    "kind": "console.warning",
+    "text": "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+   },
+   {
+    "kind": "network.failed",
+    "text": "net::ERR_ABORTED blocked=undefined"
+   },
+   {
+    "kind": "console.warning",
+    "text": "THREE.WebGLShadowMap: PCFSoftShadowMap has been removed. Using PCFShadowMap instead."
+   },
+   {
+    "kind": "console.warning",
+    "text": "THREE.WebGLProgram: Program Info Log: (210,81-129): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,37-61): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(210,82-106): warning X4122: sum of 1 "
+   }
+  ],
+  "shot": "faults-run1/d-compileAsync-undefined/ch7-mid.png"
+ },
+ {
+  "case": "e-no-KHR_parallel_shader_compile",
+  "vp": "mobile",
+  "cpu": 1,
+  "injected": {
+   "fault": "noKHR",
+   "init": "noKHR"
+  },
+  "overlayStuck": false,
+  "mount": 290.5,
+  "overlayRemovedMs": 3299.4,
+  "overlayRemovedRelMountS": 3.01,
+  "lenisStart": 3300.9,
+  "warm": {
+   "t": 1097.6,
+   "reason": "compiled",
+   "programs": 14,
+   "nRealAtWarm": 0
+  },
+  "marks": [
+   {
+    "t": 1097.6,
+    "reason": "compiled"
+   }
+  ],
+  "compile": {
+   "start": 730.9,
+   "progsBefore": 0,
+   "fault": "noKHR",
+   "syncEnd": 1061.3,
+   "resolved": 1097.2
+  },
+  "khrSupportedByCtx": false,
+  "khrRenderer": false,
+  "scroll": {
+   "before": 0,
+   "afterGesture": 218,
+   "unlocked": true
+  },
+  "sceneRendersPerSecAtEnd": 362,
+  "rafPerSecAtEnd": 181,
+  "lastSceneRenderAtMs": 14112,
+  "sceneRendersBeforeWarm": 0,
+  "sceneRendersTotal": 5756,
+  "ctxLostAtEnd": false,
+  "lose": null,
+  "lostEvent": null,
+  "restoredAt": null,
+  "harnessRestoreAt": null,
+  "rendersWhileLost": 0,
+  "rendersAfterRestore": 0,
+  "maxRafGapMs": 539,
+  "maxRafGapAtMs": 1099.2,
+  "overlayStillPresentAtMountPlus7_5s": null,
+  "sceneRendersAfterWarm": 5756,
+  "firstReal": {
+   "t": 1100.2,
+   "dur": 302.5,
+   "programsBefore": null,
+   "frame": 62
+  },
+  "programsFinal": 20,
+  "errorsInPage": [],
+  "ch7ScrollError": null,
+  "longTasksOver100ms": [
+   [
+    729.1,
+    332
+   ],
+   [
+    1099.1,
+    538
+   ]
+  ],
+  "scrollYAtEnd": 2900,
+  "canvasPresent": true,
+  "console": [
+   {
+    "kind": "console.warning",
+    "text": "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+   },
+   {
+    "kind": "network.failed",
+    "text": "net::ERR_ABORTED blocked=undefined"
+   },
+   {
+    "kind": "console.warning",
+    "text": "THREE.WebGLProgram: Program Info Log: (210,81-129): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,37-61): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(210,82-106): warning X4122: sum of 1 "
+   },
+   {
+    "kind": "console.warning",
+    "text": "THREE.WebGLRenderer: KHR_parallel_shader_compile extension not supported."
+   }
+  ],
+  "shot": "faults-run1/e-no-KHR_parallel_shader_compile/ch7-mid.png"
+ },
+ {
+  "case": "f1-ctx-lost-before-compile-restored-1.5s",
+  "vp": "mobile",
+  "cpu": 1,
+  "injected": {
+   "lose": "pre",
+   "restoreMs": 1500
+  },
+  "overlayStuck": false,
+  "mount": 311,
+  "overlayRemovedMs": 4757.8,
+  "overlayRemovedRelMountS": 4.45,
+  "lenisStart": 4762.5,
+  "warm": {
+   "t": 787.9,
+   "reason": "compiled",
+   "programs": 14,
+   "nRealAtWarm": 0
+  },
+  "marks": [
+   {
+    "t": 787.9,
+    "reason": "compiled"
+   }
+  ],
+  "compile": {
+   "start": 769.9,
+   "progsBefore": 0,
+   "fault": "none",
+   "syncEnd": 787.5,
+   "resolved": 787.7
+  },
+  "khrSupportedByCtx": true,
+  "khrRenderer": true,
+  "scroll": {
+   "before": 0,
+   "afterGesture": 218,
+   "unlocked": true
+  },
+  "sceneRendersPerSecAtEnd": 362,
+  "rafPerSecAtEnd": 181,
+  "lastSceneRenderAtMs": 14100.4,
+  "sceneRendersBeforeWarm": 0,
+  "sceneRendersTotal": 5168,
+  "ctxLostAtEnd": false,
+  "lose": {
+   "t": 769.9,
+   "when": "before compileAsync"
+  },
+  "lostEvent": 799.8,
+  "restoredAt": 2305.3,
+  "harnessRestoreAt": 2305.300000000745,
+  "rendersWhileLost": 6357,
+  "rendersAfterRestore": 55701,
+  "maxRafGapMs": 2446,
+  "maxRafGapAtMs": 2305.4,
+  "overlayStillPresentAtMountPlus7_5s": null,
+  "sceneRendersAfterWarm": 5168,
+  "firstReal": {
+   "t": 789.5,
+   "dur": 4.3,
+   "programsBefore": null,
+   "frame": 70
+  },
+  "programsFinal": 19,
+  "errorsInPage": [],
+  "ch7ScrollError": null,
+  "longTasksOver100ms": [
+   [
+    2305.4,
+    2443
+   ]
+  ],
+  "scrollYAtEnd": 2900,
+  "canvasPresent": true,
+  "console": [
+   {
+    "kind": "console.warning",
+    "text": "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+   },
+   {
+    "kind": "network.failed",
+    "text": "net::ERR_ABORTED blocked=undefined"
+   },
+   {
+    "kind": "console.warning",
+    "text": "THREE.WebGLProgram: Program Info Log: (210,81-129): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,37-61): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(210,82-106): warning X4122: sum of 1 "
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   },
+   {
+    "kind": "log.warning",
+    "text": "[.WebGL-0x685c00b1aa00] GL_INVALID_OPERATION: glDrawElements: Mismatch between texture format and sampler type (signed/unsigned/float/shadow). http://127.0.0.1:4399/"
+   }
+  ],
+  "shot": "faults-run1/f1-ctx-lost-before-compile-restored-1.5s/ch7-mid.png"
+ },
+ {
+  "case": "f2-ctx-lost-after-compile-start-restored-1.5s",
+  "vp": "mobile",
+  "cpu": 1,
+  "injected": {
+   "lose": "post",
+   "restoreMs": 1500
+  },
+  "overlayStuck": false,
+  "mount": 338.7,
+  "overlayRemovedMs": 3718.2,
+  "overlayRemovedRelMountS": 3.38,
+  "lenisStart": 3723.7,
+  "warm": {
+   "t": 1374.5,
+   "reason": "contextLost",
+   "programs": 14,
+   "nRealAtWarm": 0
+  },
+  "marks": [
+   {
+    "t": 1374.4,
+    "reason": "contextLost"
+   }
+  ],
+  "compile": {
+   "start": 775.8,
+   "progsBefore": 0,
+   "fault": "none",
+   "syncEnd": 1107.6,
+   "resolved": 1375.5
+  },
+  "khrSupportedByCtx": true,
+  "khrRenderer": true,
+  "scroll": {
+   "before": 0,
+   "afterGesture": 218,
+   "unlocked": true
+  },
+  "sceneRendersPerSecAtEnd": 362,
+  "rafPerSecAtEnd": 181,
+  "lastSceneRenderAtMs": 14095.7,
+  "sceneRendersBeforeWarm": 0,
+  "sceneRendersTotal": 5536,
+  "ctxLostAtEnd": false,
+  "lose": {
+   "t": 1107.6,
+   "when": "after compileAsync sync part"
+  },
+  "lostEvent": 1374.2,
+  "restoredAt": 2878.4,
+  "harnessRestoreAt": 2878.4000000003725,
+  "rendersWhileLost": 6312,
+  "rendersAfterRestore": 60141,
+  "maxRafGapMs": 832,
+  "maxRafGapAtMs": 2878.6,
+  "overlayStillPresentAtMountPlus7_5s": null,
+  "sceneRendersAfterWarm": 5536,
+  "firstReal": {
+   "t": 1377.5,
+   "dur": 0,
+   "programsBefore": null,
+   "frame": 59
+  },
+  "programsFinal": 19,
+  "errorsInPage": [],
+  "ch7ScrollError": null,
+  "longTasksOver100ms": [
+   [
+    774.5,
+    598
+   ],
+   [
+    2878.6,
+    831
+   ]
+  ],
+  "scrollYAtEnd": 2900,
+  "canvasPresent": true,
+  "console": [
+   {
+    "kind": "console.warning",
+    "text": "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+   },
+   {
+    "kind": "network.failed",
+    "text": "net::ERR_ABORTED blocked=undefined"
+   },
+   {
+    "kind": "console.warning",
+    "text": "THREE.WebGLProgram: Program Info Log: (210,81-129): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,37-61): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(210,82-106): warning X4122: sum of 1 "
+   }
+  ],
+  "shot": "faults-run1/f2-ctx-lost-after-compile-start-restored-1.5s/ch7-mid.png"
+ },
+ {
+  "case": "f3-ctx-lost-before-compile-never-restored",
+  "vp": "mobile",
+  "cpu": 1,
+  "injected": {
+   "lose": "pre",
+   "restoreMs": null
+  },
+  "overlayStuck": false,
+  "mount": 353.2,
+  "overlayRemovedMs": 3355.7,
+  "overlayRemovedRelMountS": 3,
+  "lenisStart": 3357,
+  "warm": {
+   "t": 807.3,
+   "reason": "compiled",
+   "programs": 14,
+   "nRealAtWarm": 0
+  },
+  "marks": [
+   {
+    "t": 807.2,
+    "reason": "compiled"
+   }
+  ],
+  "compile": {
+   "start": 789.8,
+   "progsBefore": 0,
+   "fault": "none",
+   "syncEnd": 806.8,
+   "resolved": 807
+  },
+  "khrSupportedByCtx": true,
+  "khrRenderer": true,
+  "scroll": {
+   "before": 0,
+   "afterGesture": 218,
+   "unlocked": true
+  },
+  "sceneRendersPerSecAtEnd": 362,
+  "rafPerSecAtEnd": 181,
+  "lastSceneRenderAtMs": 14020.1,
+  "sceneRendersBeforeWarm": 0,
+  "sceneRendersTotal": 6014,
+  "ctxLostAtEnd": true,
+  "lose": {
+   "t": 789.8,
+   "when": "before compileAsync"
+  },
+  "lostEvent": 819.5,
+  "restoredAt": null,
+  "harnessRestoreAt": null,
+  "rendersWhileLost": 72189,
+  "rendersAfterRestore": 0,
+  "maxRafGapMs": 64,
+  "maxRafGapAtMs": 275.8,
+  "overlayStillPresentAtMountPlus7_5s": null,
+  "sceneRendersAfterWarm": 6014,
+  "firstReal": {
+   "t": 808.8,
+   "dur": 5.2,
+   "programsBefore": null,
+   "frame": 60
+  },
+  "programsFinal": 20,
+  "errorsInPage": [],
+  "ch7ScrollError": null,
+  "longTasksOver100ms": [],
+  "scrollYAtEnd": 2900,
+  "canvasPresent": true,
+  "console": [
+   {
+    "kind": "console.warning",
+    "text": "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+   },
+   {
+    "kind": "network.failed",
+    "text": "net::ERR_ABORTED blocked=undefined"
+   }
+  ],
+  "shot": "faults-run1/f3-ctx-lost-before-compile-never-restored/ch7-mid.png"
+ },
+ {
+  "case": "f4-ctx-lost-after-compile-start-never-restored",
+  "vp": "mobile",
+  "cpu": 1,
+  "injected": {
+   "lose": "post",
+   "restoreMs": null
+  },
+  "overlayStuck": false,
+  "mount": 333.9,
+  "overlayRemovedMs": 3340.2,
+  "overlayRemovedRelMountS": 3.01,
+  "lenisStart": 3341.4,
+  "warm": {
+   "t": 1372.7,
+   "reason": "contextLost",
+   "programs": 14,
+   "nRealAtWarm": 0
+  },
+  "marks": [
+   {
+    "t": 1372.6,
+    "reason": "contextLost"
+   }
+  ],
+  "compile": {
+   "start": 773.6,
+   "progsBefore": 0,
+   "fault": "none",
+   "syncEnd": 1102.9,
+   "resolved": 1375.3
+  },
+  "khrSupportedByCtx": true,
+  "khrRenderer": true,
+  "scroll": {
+   "before": 0,
+   "afterGesture": 218,
+   "unlocked": true
+  },
+  "sceneRendersPerSecAtEnd": 362,
+  "rafPerSecAtEnd": 181,
+  "lastSceneRenderAtMs": 14037.8,
+  "sceneRendersBeforeWarm": 0,
+  "sceneRendersTotal": 5806,
+  "ctxLostAtEnd": true,
+  "lose": {
+   "t": 1102.9,
+   "when": "after compileAsync sync part"
+  },
+  "lostEvent": 1372.4,
+  "restoredAt": null,
+  "harnessRestoreAt": null,
+  "rendersWhileLost": 69672,
+  "rendersAfterRestore": 0,
+  "maxRafGapMs": 606,
+  "maxRafGapAtMs": 765.5,
+  "overlayStillPresentAtMountPlus7_5s": null,
+  "sceneRendersAfterWarm": 5806,
+  "firstReal": {
+   "t": 1373.9,
+   "dur": 0,
+   "programsBefore": null,
+   "frame": 63
+  },
+  "programsFinal": 14,
+  "errorsInPage": [],
+  "ch7ScrollError": null,
+  "longTasksOver100ms": [
+   [
+    772.3,
+    598
+   ]
+  ],
+  "scrollYAtEnd": 2900,
+  "canvasPresent": true,
+  "console": [
+   {
+    "kind": "console.warning",
+    "text": "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+   },
+   {
+    "kind": "network.failed",
+    "text": "net::ERR_ABORTED blocked=undefined"
+   },
+   {
+    "kind": "console.warning",
+    "text": "THREE.WebGLProgram: Program Info Log: (210,81-129): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,37-61): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(210,82-106): warning X4122: sum of 1 "
+   }
+  ],
+  "shot": "faults-run1/f4-ctx-lost-after-compile-start-never-restored/ch7-mid.png"
+ },
+ {
+  "case": "g1-slow-warm-3s",
+  "vp": "mobile",
+  "cpu": 1,
+  "injected": {
+   "fault": "slow3"
+  },
+  "overlayStuck": false,
+  "mount": 327.8,
+  "overlayRemovedMs": 5347.1,
+  "overlayRemovedRelMountS": 5.02,
+  "lenisStart": 5348.4,
+  "warm": {
+   "t": 4543.9,
+   "reason": "compiled",
+   "programs": 14,
+   "nRealAtWarm": 0
+  },
+  "marks": [
+   {
+    "t": 4543.9,
+    "reason": "compiled"
+   }
+  ],
+  "compile": {
+   "start": 939.2,
+   "progsBefore": 0,
+   "fault": "slow3",
+   "syncEnd": 1268.4,
+   "resolved": 4543.6
+  },
+  "khrSupportedByCtx": true,
+  "khrRenderer": true,
+  "scroll": {
+   "before": 0,
+   "afterGesture": 218,
+   "unlocked": true
+  },
+  "sceneRendersPerSecAtEnd": 362,
+  "rafPerSecAtEnd": 181,
+  "lastSceneRenderAtMs": 14005,
+  "sceneRendersBeforeWarm": 0,
+  "sceneRendersTotal": 4622,
+  "ctxLostAtEnd": false,
+  "lose": null,
+  "lostEvent": null,
+  "restoredAt": null,
+  "harnessRestoreAt": null,
+  "rendersWhileLost": 0,
+  "rendersAfterRestore": 0,
+  "maxRafGapMs": 335,
+  "maxRafGapAtMs": 934.2,
+  "overlayStillPresentAtMountPlus7_5s": null,
+  "sceneRendersAfterWarm": 4622,
+  "firstReal": {
+   "t": 4549.4,
+   "dur": 79,
+   "programsBefore": null,
+   "frame": 89
+  },
+  "programsFinal": 20,
+  "errorsInPage": [],
+  "ch7ScrollError": null,
+  "longTasksOver100ms": [
+   [
+    934.7,
+    334
+   ],
+   [
+    4548.7,
+    146
+   ]
+  ],
+  "scrollYAtEnd": 2900,
+  "canvasPresent": true,
+  "console": [
+   {
+    "kind": "console.warning",
+    "text": "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+   },
+   {
+    "kind": "network.failed",
+    "text": "net::ERR_ABORTED blocked=undefined"
+   },
+   {
+    "kind": "console.warning",
+    "text": "THREE.WebGLProgram: Program Info Log: (210,81-129): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,37-61): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(210,82-106): warning X4122: sum of 1 "
+   }
+  ],
+  "shot": "faults-run1/g1-slow-warm-3s/ch7-mid.png"
+ },
+ {
+  "case": "g2-slow-warm-9s",
+  "vp": "mobile",
+  "cpu": 1,
+  "injected": {
+   "fault": "slow9"
+  },
+  "overlayStuck": false,
+  "mount": 283.2,
+  "overlayRemovedMs": 6913.1,
+  "overlayRemovedRelMountS": 6.63,
+  "lenisStart": 6914.2,
+  "warm": {
+   "t": 6109.8,
+   "reason": "timeout",
+   "programs": 14,
+   "nRealAtWarm": 0
+  },
+  "marks": [
+   {
+    "t": 6109.7,
+    "reason": "timeout"
+   }
+  ],
+  "compile": {
+   "start": 761.7,
+   "progsBefore": 0,
+   "fault": "slow9",
+   "syncEnd": 1105.6,
+   "resolved": 10399.3
+  },
+  "khrSupportedByCtx": true,
+  "khrRenderer": true,
+  "scroll": {
+   "before": 0,
+   "afterGesture": 218,
+   "unlocked": true
+  },
+  "sceneRendersPerSecAtEnd": 362,
+  "rafPerSecAtEnd": 181,
+  "lastSceneRenderAtMs": 14015.4,
+  "sceneRendersBeforeWarm": 0,
+  "sceneRendersTotal": 4058,
+  "ctxLostAtEnd": false,
+  "lose": null,
+  "lostEvent": null,
+  "restoredAt": null,
+  "harnessRestoreAt": null,
+  "rendersWhileLost": 0,
+  "rendersAfterRestore": 0,
+  "maxRafGapMs": 353,
+  "maxRafGapAtMs": 753.3,
+  "overlayStillPresentAtMountPlus7_5s": null,
+  "sceneRendersAfterWarm": 4058,
+  "firstReal": {
+   "t": 6115.7,
+   "dur": 82.5,
+   "programsBefore": null,
+   "frame": 69
+  },
+  "programsFinal": 20,
+  "errorsInPage": [],
+  "ch7ScrollError": null,
+  "longTasksOver100ms": [
+   [
+    760.3,
+    345
+   ],
+   [
+    6114.6,
+    146
+   ]
+  ],
+  "scrollYAtEnd": 2900,
+  "canvasPresent": true,
+  "console": [
+   {
+    "kind": "console.warning",
+    "text": "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+   },
+   {
+    "kind": "network.failed",
+    "text": "net::ERR_ABORTED blocked=undefined"
+   },
+   {
+    "kind": "console.warning",
+    "text": "THREE.WebGLProgram: Program Info Log: (210,81-129): warning X4122: sum of 0.996094 and -2.98545e-017 cannot be represented accurately in double precision\n(209,37-61): warning X4122: sum of 1 and -1.49272e-017 cannot be represented accurately in double precision\n(210,82-106): warning X4122: sum of 1 "
+   }
+  ],
+  "shot": "faults-run1/g2-slow-warm-9s/ch7-mid.png"
+ },
+ {
+  "case": "g3-HDR-blocked-suspense-never-resolves",
+  "vp": "mobile",
+  "cpu": 1,
+  "injected": {
+   "block": [
+    "*empty_warehouse*"
+   ]
+  },
+  "overlayStuck": false,
+  "mount": 318.3,
+  "overlayRemovedMs": 752.2,
+  "overlayRemovedRelMountS": 0.43,
+  "lenisStart": 753.7,
+  "warm": null,
+  "marks": [],
+  "compile": null,
+  "khrSupportedByCtx": true,
+  "khrRenderer": true,
+  "scroll": {
+   "before": 0,
+   "afterGesture": 600,
+   "unlocked": true
+  },
+  "sceneRendersPerSecAtEnd": 0,
+  "rafPerSecAtEnd": 181,
+  "lastSceneRenderAtMs": null,
+  "sceneRendersBeforeWarm": null,
+  "sceneRendersTotal": 0,
+  "ctxLostAtEnd": true,
+  "lose": null,
+  "lostEvent": 753.1,
+  "restoredAt": null,
+  "harnessRestoreAt": null,
+  "rendersWhileLost": 0,
+  "rendersAfterRestore": 0,
+  "maxRafGapMs": 43,
+  "maxRafGapAtMs": 262.7,
+  "overlayStillPresentAtMountPlus7_5s": null,
+  "sceneRendersAfterWarm": 0,
+  "firstReal": null,
+  "programsFinal": 0,
+  "errorsInPage": [
+   "error: Uncaught Error: Could not load empty_warehouse_01_1k.hdr: Failed to fetch",
+   "error: Uncaught Error: Could not load empty_warehouse_01_1k.hdr: Failed to fetch"
+  ],
+  "ch7ScrollError": "TypeError: Cannot read properties of null (reading 'offsetHeight')\n    at <anonymous>:1:81\n    at <anonymous>:1:201",
+  "longTasksOver100ms": [],
+  "scrollYAtEnd": 600,
+  "canvasPresent": false,
+  "console": [
+   {
+    "kind": "console.warning",
+    "text": "THREE.Clock: This module has been deprecated. Please use THREE.Timer instead."
+   },
+   {
+    "kind": "network.failed",
+    "text": " blocked=inspector"
+   },
+   {
+    "kind": "network.failed",
+    "text": "net::ERR_ABORTED blocked=undefined"
+   },
+   {
+    "kind": "exception",
+    "text": "Error: Could not load empty_warehouse_01_1k.hdr: Failed to fetch\n    at Object.onError (http://127.0.0.1:4399/_astro/ExperienceRoot.DSPrvavH.js:4220:77362)\n    at http://127.0.0.1:4399/_astro/ExperienceRoot.DSPrvavH.js:5:35551"
+   },
+   {
+    "kind": "exception",
+    "text": "Error: Could not load empty_warehouse_01_1k.hdr: Failed to fetch\n    at Object.onError (http://127.0.0.1:4399/_astro/ExperienceRoot.DSPrvavH.js:4220:77362)\n    at http://127.0.0.1:4399/_astro/ExperienceRoot.DSPrvavH.js:5:35551"
+   }
+  ],
+  "shot": "faults-run1/g3-HDR-blocked-suspense-never-resolves/ch7-mid.png"
+ }
+]

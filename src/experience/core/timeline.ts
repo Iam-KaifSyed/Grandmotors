@@ -118,6 +118,21 @@ export function compileTimeline(chapters: readonly Chapter[]): Timeline {
     }
   }
 
+  // Precompute track list with precomputed key times to avoid per-frame allocations
+  interface CompiledTrack {
+    channel: Channel;
+    keys: GlobalTrackKey[];
+    times: number[];
+  }
+  const trackList: CompiledTrack[] = [];
+  for (const [channel, keys] of tracks) {
+    trackList.push({
+      channel,
+      keys,
+      times: keys.map((k) => k.t),
+    });
+  }
+
   // ---- sampling -----------------------------------------------------------
   const sample = (progress: number): Frame => {
     const p = clamp01(progress);
@@ -146,7 +161,10 @@ export function compileTimeline(chapters: readonly Chapter[]): Timeline {
 
     // channels
     const values: Partial<Record<Channel, number>> = {};
-    for (const [channel, keys] of tracks) {
+    for (let i = 0; i < trackList.length; i++) {
+      const tr = trackList[i]!;
+      const channel = tr.channel;
+      const keys = tr.keys;
       const first = keys[0]!;
       const last = keys[keys.length - 1]!;
       if (p <= first.t) {
@@ -154,8 +172,7 @@ export function compileTimeline(chapters: readonly Chapter[]): Timeline {
       } else if (p >= last.t) {
         values[channel] = last.v;
       } else {
-        const times = keys.map((k) => k.t);
-        const s = findSegment(times, p);
+        const s = findSegment(tr.times, p);
         const a = keys[s]!;
         const b = keys[s + 1]!;
         const span = b.t - a.t;

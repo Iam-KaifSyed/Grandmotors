@@ -1,0 +1,42 @@
+{
+ "vp": "mobile",
+ "cpu": 1,
+ "shots": [
+  {
+   "at": 1000,
+   "requestedMs": 1002,
+   "returnedMs": 3424
+  },
+  {
+   "at": 2000,
+   "requestedMs": 3424,
+   "returnedMs": 3501
+  }
+ ],
+ "introTimeline": [
+  [
+   256,
+   "gone canvas=false"
+  ],
+  [
+   379,
+   "0.00 ov=1.00 canvas=true"
+  ],
+  [
+   3050,
+   "1.00 ov=0.30 canvas=true"
+  ],
+  [
+   3351,
+   "1.00 ov=0.28 canvas=true"
+  ],
+  [
+   3370,
+   "1.00 ov=0.00 canvas=true"
+  ],
+  [
+   3387,
+   "gone canvas=true"
+  ]
+ ]
+}

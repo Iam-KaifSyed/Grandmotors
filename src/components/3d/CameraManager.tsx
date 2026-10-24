@@ -1,3 +1,4 @@
+import { useRef } from 'react';
 import { useFrame, useThree } from '@react-three/fiber';
 import { getFrame } from '../../lib/directorState';
 import * as THREE from 'three';
@@ -11,6 +12,8 @@ const BASELINE_ASPECT = 16 / 9; // Reference desktop aspect ratio
  */
 export function CameraManager() {
   const { camera, size } = useThree();
+  const lastFovRef = useRef<number>(-1);
+  const lastAspectRef = useRef<number>(-1);
 
   useFrame(() => {
     const frame = getFrame();
@@ -33,8 +36,12 @@ export function CameraManager() {
         targetFov = (adjustedRadFov * 180) / Math.PI;
       }
 
-      camera.fov = targetFov;
-      camera.updateProjectionMatrix();
+      if (targetFov !== lastFovRef.current || currentAspect !== lastAspectRef.current) {
+        lastFovRef.current = targetFov;
+        lastAspectRef.current = currentAspect;
+        camera.fov = targetFov;
+        camera.updateProjectionMatrix();
+      }
     }
   });
 

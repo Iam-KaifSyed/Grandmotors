@@ -1,0 +1,192 @@
+{
+  "pbtResults": {
+    "5.2 Write property test for side-split": {
+      "status": "passed",
+      "lastRunTimestamp": 1792691437766
+    }
+  },
+  "executionHistory": {
+    "5.1 Implement side-split materials (3a)": [
+      {
+        "executionId": "1c092a0f-cc3b-4274-8328-992dffbd334e",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792690925973
+      },
+      {
+        "executionId": "1c092a0f-cc3b-4274-8328-992dffbd334e",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792691174792
+      }
+    ],
+    "5.2 Write property test for side-split": [
+      {
+        "executionId": "1c092a0f-cc3b-4274-8328-992dffbd334e",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792691175283
+      },
+      {
+        "executionId": "1c092a0f-cc3b-4274-8328-992dffbd334e",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792691559632
+      }
+    ],
+    "5.3 Verify 3a": [
+      {
+        "executionId": "1c092a0f-cc3b-4274-8328-992dffbd334e",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792691560574
+      }
+    ],
+    "3.1 Add synchronous mobile tier and pure canvas config": [
+      {
+        "executionId": "a22663be-8fd7-4966-9819-479c3a05fa95",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792692749960
+      },
+      {
+        "executionId": "a22663be-8fd7-4966-9819-479c3a05fa95",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792692919892
+      }
+    ],
+    "3.2 Unit tests for DeviceTier": [
+      {
+        "executionId": "a22663be-8fd7-4966-9819-479c3a05fa95",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792692920195
+      },
+      {
+        "executionId": "a22663be-8fd7-4966-9819-479c3a05fa95",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792693048521
+      }
+    ],
+    "3.3 Verify Change 1": [
+      {
+        "executionId": "a22663be-8fd7-4966-9819-479c3a05fa95",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792693049211
+      },
+      {
+        "executionId": "a22663be-8fd7-4966-9819-479c3a05fa95",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792694001763
+      }
+    ],
+    "3. Change 1: Fix tier/DPR race (diagnosis step 1)": [
+      {
+        "executionId": "a22663be-8fd7-4966-9819-479c3a05fa95",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792694001805
+      }
+    ],
+    "8.1 Implement the shadow freeze with its own re-arm": [
+      {
+        "executionId": "fcd834db-98f1-449a-941f-7c71ecdec0c8",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792694077682
+      },
+      {
+        "executionId": "fcd834db-98f1-449a-941f-7c71ecdec0c8",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792695356445
+      }
+    ],
+    "8.2 Verify Change 7": [
+      {
+        "executionId": "fcd834db-98f1-449a-941f-7c71ecdec0c8",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792695356744
+      },
+      {
+        "executionId": "fcd834db-98f1-449a-941f-7c71ecdec0c8",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792696785527
+      }
+    ],
+    "8. Change 7: Freeze shadow maps (diagnosis step 7)": [
+      {
+        "executionId": "fcd834db-98f1-449a-941f-7c71ecdec0c8",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792696785580
+      }
+    ],
+    "7.1 Shader precompile bound to a render target (6a)": [
+      {
+        "executionId": "6ea43d8a-955f-4062-bcdc-b5324a7f9d34",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792696969058
+      },
+      {
+        "executionId": "6ea43d8a-955f-4062-bcdc-b5324a7f9d34",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792698703922
+      }
+    ],
+    "7.2 Verify 6a": [
+      {
+        "executionId": "6ea43d8a-955f-4062-bcdc-b5324a7f9d34",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792698703954
+      },
+      {
+        "executionId": "bd8b62ec-ba84-45a1-b5b8-b6e9e2877a13",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792699303465
+      },
+      {
+        "executionId": "8a5f95fe-a1c2-4228-a6ad-d0177d42e33b",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792700144318
+      },
+      {
+        "executionId": "8a5f95fe-a1c2-4228-a6ad-d0177d42e33b",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792702164304
+      }
+    ],
+    "7.5 Step 4b-A: Start HDR environment-map processing before the title tween (investigate, then implement only if safe)": [
+      {
+        "executionId": "4240861c-484a-4cda-aa40-c7fb5c2fd775",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792702325147
+      }
+    ],
+    "7.8 Prepare isolated production build for physical-phone testing (no source changes)": [
+      {
+        "executionId": "b233e1f1-a654-429b-a679-c5d0a2a239ef",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792702967720
+      },
+      {
+        "executionId": "ee6bf36b-45ca-4b8c-8b53-d8e1c3b8b3a3",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792739664108
+      },
+      {
+        "executionId": "ee6bf36b-45ca-4b8c-8b53-d8e1c3b8b3a3",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792740612272
+      }
+    ],
+    "7.9 Step 4c: Bounded mobile intro hold and quiet-wait before late warm-up (implement)": [
+      {
+        "executionId": "2458285b-c252-4dfe-ae50-ae5b291c2ae3",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792755054089
+      },
+      {
+        "executionId": "2458285b-c252-4dfe-ae50-ae5b291c2ae3",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792755455079
+      }
+    ],
+    "7.10 Verify Step 4c (unit tests, npm checks, 33-shot suite, scenarios, desktop timing)": [
+      {
+        "executionId": "2458285b-c252-4dfe-ae50-ae5b291c2ae3",
+        "chatSessionId": "sess_4f1bde7f-701b-4657-a496-d4409cc4e88e",
+        "timestamp": 1792755496561
+      }
+    ]
+  }
+}

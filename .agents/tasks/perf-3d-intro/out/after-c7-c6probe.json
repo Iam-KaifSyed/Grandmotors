@@ -1,0 +1,654 @@
+{
+ "mobile": {
+  "segments": {
+   "settle-ch1": {
+    "frames": 272,
+    "framesWithPass": 0,
+    "passesMain": 0,
+    "passesRefl": 0,
+    "quiet": {
+     "30/21": 272
+    },
+    "withPass": {}
+   },
+   "idle-ch1-3s": {
+    "frames": 543,
+    "framesWithPass": 0,
+    "passesMain": 0,
+    "passesRefl": 0,
+    "quiet": {
+     "30/21": 543
+    },
+    "withPass": {}
+   },
+   "slow-scroll-400": {
+    "frames": 2496,
+    "framesWithPass": 0,
+    "passesMain": 0,
+    "passesRefl": 0,
+    "quiet": {
+     "30/21": 2496
+    },
+    "withPass": {}
+   },
+   "settle-ch7": {
+    "frames": 431,
+    "framesWithPass": 0,
+    "passesMain": 0,
+    "passesRefl": 0,
+    "quiet": {
+     "30/21": 431
+    },
+    "withPass": {}
+   },
+   "idle-ch7-3s": {
+    "frames": 541,
+    "framesWithPass": 0,
+    "passesMain": 0,
+    "passesRefl": 0,
+    "quiet": {
+     "30/21": 541
+    },
+    "withPass": {}
+   },
+   "resize-swap": {
+    "frames": 265,
+    "framesWithPass": 1,
+    "passesMain": 1,
+    "passesRefl": 0,
+    "quiet": {
+     "30/21": 264
+    },
+    "withPass": {
+     "82/34": 1
+    }
+   },
+   "resize-back": {
+    "frames": 272,
+    "framesWithPass": 1,
+    "passesMain": 1,
+    "passesRefl": 0,
+    "quiet": {
+     "30/21": 271
+    },
+    "withPass": {
+     "82/34": 1
+    }
+   },
+   "idle-after-resize-2s": {
+    "frames": 361,
+    "framesWithPass": 0,
+    "passesMain": 0,
+    "passesRefl": 0,
+    "quiet": {
+     "30/21": 361
+    },
+    "withPass": {}
+   },
+   "ctx-lost": {
+    "frames": 273,
+    "framesWithPass": 0,
+    "passesMain": 0,
+    "passesRefl": 0,
+    "quiet": {
+     "30/21": 2,
+     "25/2": 271
+    },
+    "withPass": {}
+   },
+   "ctx-restored": {
+    "frames": 581,
+    "framesWithPass": 1,
+    "passesMain": 1,
+    "passesRefl": 0,
+    "quiet": {
+     "25/2": 1,
+     "30/21": 579
+    },
+    "withPass": {
+     "162/34": 1
+    }
+   },
+   "idle-after-restore-2s": {
+    "frames": 362,
+    "framesWithPass": 0,
+    "passesMain": 0,
+    "passesRefl": 0,
+    "quiet": {
+     "30/21": 362
+    },
+    "withPass": {}
+   },
+   "end": {
+    "frames": 37,
+    "framesWithPass": 0,
+    "passesMain": 0,
+    "passesRefl": 0,
+    "quiet": {
+     "30/21": 37
+    },
+    "withPass": {}
+   }
+  },
+  "states": [
+   {
+    "enabled": true,
+    "type": 1,
+    "autoUpdate": false,
+    "needsUpdate": false,
+    "lost": false,
+    "shadowLights": [
+     {
+      "type": "PointLight",
+      "mapSize": [
+       2048,
+       2048
+      ],
+      "map": [
+       2048,
+       2048,
+       true
+      ]
+     },
+     {
+      "type": "SpotLight",
+      "mapSize": [
+       1024,
+       1024
+      ],
+      "map": [
+       1024,
+       1024,
+       false
+      ]
+     },
+     {
+      "type": "PointLight",
+      "mapSize": [
+       1024,
+       1024
+      ],
+      "map": [
+       1024,
+       1024,
+       true
+      ]
+     }
+    ],
+    "castShadowMeshes": 0,
+    "receiveShadowMeshes": 6,
+    "tag": "ch1"
+   },
+   {
+    "enabled": true,
+    "type": 1,
+    "autoUpdate": false,
+    "needsUpdate": false,
+    "lost": false,
+    "shadowLights": [
+     {
+      "type": "PointLight",
+      "mapSize": [
+       2048,
+       2048
+      ],
+      "map": [
+       2048,
+       2048,
+       true
+      ]
+     },
+     {
+      "type": "SpotLight",
+      "mapSize": [
+       1024,
+       1024
+      ],
+      "map": [
+       1024,
+       1024,
+       false
+      ]
+     },
+     {
+      "type": "PointLight",
+      "mapSize": [
+       1024,
+       1024
+      ],
+      "map": [
+       1024,
+       1024,
+       true
+      ]
+     }
+    ],
+    "castShadowMeshes": 0,
+    "receiveShadowMeshes": 6,
+    "tag": "ch7"
+   },
+   {
+    "enabled": true,
+    "type": 1,
+    "autoUpdate": false,
+    "needsUpdate": false,
+    "lost": false,
+    "shadowLights": [
+     {
+      "type": "PointLight",
+      "mapSize": [
+       2048,
+       2048
+      ],
+      "map": [
+       2048,
+       2048,
+       true
+      ]
+     },
+     {
+      "type": "SpotLight",
+      "mapSize": [
+       1024,
+       1024
+      ],
+      "map": [
+       1024,
+       1024,
+       false
+      ]
+     },
+     {
+      "type": "PointLight",
+      "mapSize": [
+       1024,
+       1024
+      ],
+      "map": [
+       1024,
+       1024,
+       true
+      ]
+     }
+    ],
+    "castShadowMeshes": 0,
+    "receiveShadowMeshes": 6,
+    "tag": "after-resize"
+   },
+   {
+    "enabled": true,
+    "type": 1,
+    "autoUpdate": false,
+    "needsUpdate": false,
+    "lost": false,
+    "shadowLights": [
+     {
+      "type": "PointLight",
+      "mapSize": [
+       2048,
+       2048
+      ],
+      "map": [
+       2048,
+       2048,
+       true
+      ]
+     },
+     {
+      "type": "SpotLight",
+      "mapSize": [
+       1024,
+       1024
+      ],
+      "map": [
+       1024,
+       1024,
+       false
+      ]
+     },
+     {
+      "type": "PointLight",
+      "mapSize": [
+       1024,
+       1024
+      ],
+      "map": [
+       1024,
+       1024,
+       true
+      ]
+     }
+    ],
+    "castShadowMeshes": 0,
+    "receiveShadowMeshes": 6,
+    "tag": "after-restore"
+   }
+  ]
+ },
+ "desktop": {
+  "segments": {
+   "settle-ch1": {
+    "frames": 271,
+    "framesWithPass": 0,
+    "passesMain": 0,
+    "passesRefl": 0,
+    "quiet": {
+     "30/21": 271
+    },
+    "withPass": {}
+   },
+   "idle-ch1-3s": {
+    "frames": 541,
+    "framesWithPass": 0,
+    "passesMain": 0,
+    "passesRefl": 0,
+    "quiet": {
+     "30/21": 541
+    },
+    "withPass": {}
+   },
+   "slow-scroll-400": {
+    "frames": 2567,
+    "framesWithPass": 0,
+    "passesMain": 0,
+    "passesRefl": 0,
+    "quiet": {
+     "30/21": 2567
+    },
+    "withPass": {}
+   },
+   "settle-ch7": {
+    "frames": 451,
+    "framesWithPass": 0,
+    "passesMain": 0,
+    "passesRefl": 0,
+    "quiet": {
+     "30/21": 451
+    },
+    "withPass": {}
+   },
+   "idle-ch7-3s": {
+    "frames": 541,
+    "framesWithPass": 0,
+    "passesMain": 0,
+    "passesRefl": 0,
+    "quiet": {
+     "30/21": 541
+    },
+    "withPass": {}
+   },
+   "resize-swap": {
+    "frames": 271,
+    "framesWithPass": 1,
+    "passesMain": 1,
+    "passesRefl": 0,
+    "quiet": {
+     "30/21": 270
+    },
+    "withPass": {
+     "82/34": 1
+    }
+   },
+   "resize-back": {
+    "frames": 273,
+    "framesWithPass": 1,
+    "passesMain": 1,
+    "passesRefl": 0,
+    "quiet": {
+     "30/21": 272
+    },
+    "withPass": {
+     "82/34": 1
+    }
+   },
+   "idle-after-resize-2s": {
+    "frames": 361,
+    "framesWithPass": 0,
+    "passesMain": 0,
+    "passesRefl": 0,
+    "quiet": {
+     "30/21": 361
+    },
+    "withPass": {}
+   },
+   "ctx-lost": {
+    "frames": 272,
+    "framesWithPass": 0,
+    "passesMain": 0,
+    "passesRefl": 0,
+    "quiet": {
+     "30/21": 2,
+     "25/2": 270
+    },
+    "withPass": {}
+   },
+   "ctx-restored": {
+    "frames": 572,
+    "framesWithPass": 1,
+    "passesMain": 1,
+    "passesRefl": 0,
+    "quiet": {
+     "25/2": 1,
+     "30/21": 570
+    },
+    "withPass": {
+     "162/34": 1
+    }
+   },
+   "idle-after-restore-2s": {
+    "frames": 361,
+    "framesWithPass": 0,
+    "passesMain": 0,
+    "passesRefl": 0,
+    "quiet": {
+     "30/21": 361
+    },
+    "withPass": {}
+   },
+   "end": {
+    "frames": 37,
+    "framesWithPass": 0,
+    "passesMain": 0,
+    "passesRefl": 0,
+    "quiet": {
+     "30/21": 37
+    },
+    "withPass": {}
+   }
+  },
+  "states": [
+   {
+    "enabled": true,
+    "type": 1,
+    "autoUpdate": false,
+    "needsUpdate": false,
+    "lost": false,
+    "shadowLights": [
+     {
+      "type": "PointLight",
+      "mapSize": [
+       2048,
+       2048
+      ],
+      "map": [
+       2048,
+       2048,
+       true
+      ]
+     },
+     {
+      "type": "SpotLight",
+      "mapSize": [
+       1024,
+       1024
+      ],
+      "map": [
+       1024,
+       1024,
+       false
+      ]
+     },
+     {
+      "type": "PointLight",
+      "mapSize": [
+       1024,
+       1024
+      ],
+      "map": [
+       1024,
+       1024,
+       true
+      ]
+     }
+    ],
+    "castShadowMeshes": 0,
+    "receiveShadowMeshes": 6,
+    "tag": "ch1"
+   },
+   {
+    "enabled": true,
+    "type": 1,
+    "autoUpdate": false,
+    "needsUpdate": false,
+    "lost": false,
+    "shadowLights": [
+     {
+      "type": "PointLight",
+      "mapSize": [
+       2048,
+       2048
+      ],
+      "map": [
+       2048,
+       2048,
+       true
+      ]
+     },
+     {
+      "type": "SpotLight",
+      "mapSize": [
+       1024,
+       1024
+      ],
+      "map": [
+       1024,
+       1024,
+       false
+      ]
+     },
+     {
+      "type": "PointLight",
+      "mapSize": [
+       1024,
+       1024
+      ],
+      "map": [
+       1024,
+       1024,
+       true
+      ]
+     }
+    ],
+    "castShadowMeshes": 0,
+    "receiveShadowMeshes": 6,
+    "tag": "ch7"
+   },
+   {
+    "enabled": true,
+    "type": 1,
+    "autoUpdate": false,
+    "needsUpdate": false,
+    "lost": false,
+    "shadowLights": [
+     {
+      "type": "PointLight",
+      "mapSize": [
+       2048,
+       2048
+      ],
+      "map": [
+       2048,
+       2048,
+       true
+      ]
+     },
+     {
+      "type": "SpotLight",
+      "mapSize": [
+       1024,
+       1024
+      ],
+      "map": [
+       1024,
+       1024,
+       false
+      ]
+     },
+     {
+      "type": "PointLight",
+      "mapSize": [
+       1024,
+       1024
+      ],
+      "map": [
+       1024,
+       1024,
+       true
+      ]
+     }
+    ],
+    "castShadowMeshes": 0,
+    "receiveShadowMeshes": 6,
+    "tag": "after-resize"
+   },
+   {
+    "enabled": true,
+    "type": 1,
+    "autoUpdate": false,
+    "needsUpdate": false,
+    "lost": false,
+    "shadowLights": [
+     {
+      "type": "PointLight",
+      "mapSize": [
+       2048,
+       2048
+      ],
+      "map": [
+       2048,
+       2048,
+       true
+      ]
+     },
+     {
+      "type": "SpotLight",
+      "mapSize": [
+       1024,
+       1024
+      ],
+      "map": [
+       1024,
+       1024,
+       false
+      ]
+     },
+     {
+      "type": "PointLight",
+      "mapSize": [
+       1024,
+       1024
+      ],
+      "map": [
+       1024,
+       1024,
+       true
+      ]
+     }
+    ],
+    "castShadowMeshes": 0,
+    "receiveShadowMeshes": 6,
+    "tag": "after-restore"
+   }
+  ]
+ }
+}

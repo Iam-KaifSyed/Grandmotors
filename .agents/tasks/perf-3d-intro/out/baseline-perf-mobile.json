@@ -1,0 +1,446 @@
+[
+ {
+  "vp": "mobile",
+  "cpu": 6,
+  "readyAtMs": 3446,
+  "nav": {
+   "dcl": 919,
+   "load": 2062,
+   "res": [
+    {
+     "n": "ExperienceRoot.BCyQxMWE.js",
+     "start": 224,
+     "end": 233,
+     "kb": 364
+    },
+    {
+     "n": "bay-environment.glb",
+     "start": 1309,
+     "end": 1381,
+     "kb": 9903
+    },
+    {
+     "n": "transparency_mercedes_amg_one.glb",
+     "start": 1312,
+     "end": 1579,
+     "kb": 18474
+    },
+    {
+     "n": "empty_warehouse_01_1k.hdr",
+     "start": 2813,
+     "end": 3094,
+     "kb": 0
+    }
+   ]
+  },
+  "scenarios": [
+   {
+    "label": "idle-ch1-5s",
+    "wallMs": 5005,
+    "frameMs": {
+     "n": 115,
+     "mean": 43.53,
+     "p50": 44.4,
+     "p95": 55.5,
+     "p99": 61.1,
+     "max": 61.2,
+     "over16_7": 115,
+     "over33": 112,
+     "over50": 13
+    },
+    "gpuMs": {
+     "n": 114,
+     "mean": 37.68,
+     "p50": 36.81,
+     "p95": 50.72,
+     "p99": 53.9,
+     "max": 59.11,
+     "over16_7": 108,
+     "over33": 99,
+     "over50": 6
+    },
+    "longTasks": {
+     "n": 12,
+     "totalMs": 656,
+     "max": 65
+    },
+    "loaf": {
+     "n": 13,
+     "blockingMs": 52,
+     "maxMs": 66,
+     "topScripts": [
+      "673ms FrameRequestCallback ny ExperienceRoot.BCyQxMWE.js:905464"
+     ]
+    },
+    "heapMB": 97,
+    "cdp": {
+     "ScriptDuration": 4.782,
+     "TaskDuration": 5.02,
+     "LayoutCount": 0,
+     "RecalcStyleCount": 116,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.038,
+     "JSHeapUsedMB": 35.6
+    },
+    "info": {
+     "calls": 476,
+     "triangles": 1067966,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 20,
+     "frame": 6547
+    }
+   },
+   {
+    "label": "slow-scroll-full (400px/s)",
+    "wallMs": 14042,
+    "frameMs": {
+     "n": 336,
+     "mean": 41.91,
+     "p50": 39,
+     "p95": 50,
+     "p99": 55.6,
+     "max": 61.2,
+     "over16_7": 335,
+     "over33": 332,
+     "over50": 12
+    },
+    "gpuMs": {
+     "n": 335,
+     "mean": 34.52,
+     "p50": 35.75,
+     "p95": 43.11,
+     "p99": 50.06,
+     "max": 55.01,
+     "over16_7": 303,
+     "over33": 270,
+     "over50": 4
+    },
+    "longTasks": {
+     "n": 12,
+     "totalMs": 637,
+     "max": 60
+    },
+    "loaf": {
+     "n": 11,
+     "blockingMs": 25,
+     "maxMs": 60,
+     "topScripts": [
+      "542ms FrameRequestCallback ny ExperienceRoot.BCyQxMWE.js:905464"
+     ]
+    },
+    "heapMB": 125,
+    "cdp": {
+     "ScriptDuration": 13.189,
+     "TaskDuration": 14.075,
+     "LayoutCount": 0,
+     "RecalcStyleCount": 337,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.115,
+     "JSHeapUsedMB": 63
+    },
+    "info": {
+     "calls": 476,
+     "triangles": 1067966,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 20,
+     "frame": 14635
+    }
+   },
+   {
+    "label": "fast-scroll-full (3000px/s)",
+    "wallMs": 1999,
+    "frameMs": {
+     "n": 71,
+     "mean": 28.56,
+     "p50": 27.8,
+     "p95": 33.4,
+     "p99": 38.9,
+     "max": 38.9,
+     "over16_7": 65,
+     "over33": 4,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 70,
+     "mean": 24.05,
+     "p50": 24.79,
+     "p95": 27.59,
+     "p99": 32.48,
+     "max": 32.48,
+     "over16_7": 31,
+     "over33": 0,
+     "over50": 0
+    },
+    "longTasks": {
+     "n": 0,
+     "totalMs": 0,
+     "max": 0
+    },
+    "loaf": {
+     "n": 0,
+     "blockingMs": 0,
+     "maxMs": 0,
+     "topScripts": []
+    },
+    "heapMB": 89,
+    "cdp": {
+     "ScriptDuration": 1.859,
+     "TaskDuration": 2.04,
+     "LayoutCount": 0,
+     "RecalcStyleCount": 72,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.024,
+     "JSHeapUsedMB": 27.3
+    },
+    "info": {
+     "calls": 476,
+     "triangles": 1067966,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 20,
+     "frame": 17995
+    }
+   },
+   {
+    "label": "repeat-full-scroll x3 (down/up 2500px/s)",
+    "wallMs": 14397,
+    "frameMs": {
+     "n": 505,
+     "mean": 28.56,
+     "p50": 27.8,
+     "p95": 33.4,
+     "p99": 38.9,
+     "max": 44.6,
+     "over16_7": 480,
+     "over33": 40,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 504,
+     "mean": 23.98,
+     "p50": 24.45,
+     "p95": 27.83,
+     "p99": 34.54,
+     "max": 44.94,
+     "over16_7": 170,
+     "over33": 8,
+     "over50": 0
+    },
+    "longTasks": {
+     "n": 0,
+     "totalMs": 0,
+     "max": 0
+    },
+    "loaf": {
+     "n": 0,
+     "blockingMs": 0,
+     "maxMs": 0,
+     "topScripts": []
+    },
+    "heapMB": 94,
+    "cdp": {
+     "ScriptDuration": 13.084,
+     "TaskDuration": 14.371,
+     "LayoutCount": 0,
+     "RecalcStyleCount": 506,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.175,
+     "JSHeapUsedMB": 32.7
+    },
+    "info": {
+     "calls": 476,
+     "triangles": 1067966,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 20,
+     "frame": 31027
+    }
+   },
+   {
+    "label": "idle-ch7-5s",
+    "wallMs": 5004,
+    "frameMs": {
+     "n": 260,
+     "mean": 19.23,
+     "p50": 16.7,
+     "p95": 22.3,
+     "p99": 22.3,
+     "max": 33.2,
+     "over16_7": 2,
+     "over33": 0,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 259,
+     "mean": 16.53,
+     "p50": 16.8,
+     "p95": 20.53,
+     "p99": 22.59,
+     "max": 31.73,
+     "over16_7": 1,
+     "over33": 0,
+     "over50": 0
+    },
+    "longTasks": {
+     "n": 0,
+     "totalMs": 0,
+     "max": 0
+    },
+    "loaf": {
+     "n": 0,
+     "blockingMs": 0,
+     "maxMs": 0,
+     "topScripts": []
+    },
+    "heapMB": 93,
+    "cdp": {
+     "ScriptDuration": 4.467,
+     "TaskDuration": 4.99,
+     "LayoutCount": 0,
+     "RecalcStyleCount": 261,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.093,
+     "JSHeapUsedMB": 31
+    },
+    "info": {
+     "calls": 238,
+     "triangles": 862353,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 20,
+     "frame": 40027
+    }
+   },
+   {
+    "label": "idle-site-content-below-hero-5s",
+    "wallMs": 5005,
+    "frameMs": {
+     "n": 200,
+     "mean": 25.17,
+     "p50": 22.3,
+     "p95": 27.9,
+     "p99": 33.4,
+     "max": 38.8,
+     "over16_7": 97,
+     "over33": 4,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 199,
+     "mean": 19.18,
+     "p50": 20.99,
+     "p95": 24.36,
+     "p99": 29.04,
+     "max": 40.83,
+     "over16_7": 7,
+     "over33": 1,
+     "over50": 0
+    },
+    "longTasks": {
+     "n": 0,
+     "totalMs": 0,
+     "max": 0
+    },
+    "loaf": {
+     "n": 0,
+     "blockingMs": 0,
+     "maxMs": 0,
+     "topScripts": []
+    },
+    "heapMB": 97,
+    "cdp": {
+     "ScriptDuration": 4.62,
+     "TaskDuration": 4.983,
+     "LayoutCount": 0,
+     "RecalcStyleCount": 201,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.069,
+     "JSHeapUsedMB": 34.7
+    },
+    "info": {
+     "calls": 395,
+     "triangles": 1036624,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 20,
+     "frame": 47203
+    }
+   }
+  ],
+  "sceneStats": {
+   "nodes": 654,
+   "meshes": 165,
+   "transparentMeshes": 67,
+   "castShadowMeshes": 0,
+   "receiveShadowMeshes": 6,
+   "lights": 12,
+   "shadowLights": [
+    {
+     "type": "PointLight",
+     "mapSize": [
+      2048,
+      2048
+     ],
+     "map": [
+      2048,
+      2048,
+      true
+     ]
+    },
+    {
+     "type": "SpotLight",
+     "mapSize": [
+      1024,
+      1024
+     ],
+     "map": [
+      1024,
+      1024,
+      false
+     ]
+    },
+    {
+     "type": "PointLight",
+     "mapSize": [
+      1024,
+      1024
+     ],
+     "map": [
+      1024,
+      1024,
+      true
+     ]
+    }
+   ],
+   "materials": 58,
+   "shadowMapType": 1,
+   "shadowAutoUpdate": false,
+   "pixelRatio": 1,
+   "drawingBuffer": [
+    393,
+    851
+   ],
+   "antialias": true,
+   "toneMapping": 0,
+   "exposure": 1,
+   "outputColorSpace": "srgb",
+   "environment": true,
+   "envIntensity": 0.05,
+   "maxSamples": 8
+  }
+ }
+]

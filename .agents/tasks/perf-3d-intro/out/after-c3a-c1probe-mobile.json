@@ -1,0 +1,68 @@
+{
+ "vp": "mobile",
+ "splitStats": {
+  "transparentMeshes": 67,
+  "split": 67,
+  "notSplitCount": 0,
+  "twoPassMeshesRemaining": 0,
+  "pairMaterials": 30,
+  "groupedViews": 67,
+  "notSplit": []
+ },
+ "windows": [
+  {
+   "label": "idle-ch1-3s",
+   "frames": 541,
+   "renderedFrames": 541,
+   "transparentVersionIncPerFrame": {
+    "mean": 0,
+    "max": 0,
+    "total": 0
+   },
+   "allVersionIncTotal": 0,
+   "maxDistinctTransparentMatsBumpedPerFrame": 0,
+   "drawsPerFrame": 476,
+   "splitDrawsPerFrame": 268,
+   "sceneRendersPerFrame": 24
+  },
+  {
+   "label": "scroll-full (800px/s)",
+   "frames": 1262,
+   "renderedFrames": 1262,
+   "transparentVersionIncPerFrame": {
+    "mean": 0,
+    "max": 0,
+    "total": 0
+   },
+   "allVersionIncTotal": 0,
+   "maxDistinctTransparentMatsBumpedPerFrame": 0,
+   "drawsPerFrame": 476,
+   "splitDrawsPerFrame": 268,
+   "sceneRendersPerFrame": 24
+  },
+  {
+   "label": "idle-ch7-3s",
+   "frames": 541,
+   "renderedFrames": 541,
+   "transparentVersionIncPerFrame": {
+    "mean": 0,
+    "max": 0,
+    "total": 0
+   },
+   "allVersionIncTotal": 0,
+   "maxDistinctTransparentMatsBumpedPerFrame": 0,
+   "drawsPerFrame": 238,
+   "splitDrawsPerFrame": 128,
+   "sceneRendersPerFrame": 24
+  }
+ ],
+ "splitStatsEnd": {
+  "transparentMeshes": 67,
+  "split": 67,
+  "notSplitCount": 0,
+  "twoPassMeshesRemaining": 0,
+  "pairMaterials": 30,
+  "groupedViews": 67,
+  "notSplit": []
+ }
+}

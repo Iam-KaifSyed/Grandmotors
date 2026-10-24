@@ -1,0 +1,842 @@
+[
+ {
+  "vp": "mobile",
+  "cpu": 1,
+  "rep": 0,
+  "longTasks0to6s": [
+   [
+    753,
+    2210
+   ],
+   [
+    2985,
+    447
+   ]
+  ],
+  "maxTaskOverlapping_nav0_5to3_0s": [
+   753,
+   2210
+  ],
+  "tasksOver250_nav0_5to3_0s": [
+   [
+    753,
+    2210
+   ],
+   [
+    2985,
+    447
+   ]
+  ],
+  "introMountMs": 295,
+  "maxTaskOverlapping_reveal": [
+   753,
+   2210
+  ],
+  "maxTaskOverlapping_mountTo_end": [
+   753,
+   2210
+  ],
+  "revealWindow": [
+   795,
+   1595
+  ],
+  "framesInReveal": 0,
+  "maxGapInRevealMs": 0,
+  "distinctIntermediateTitleOpacitiesInReveal": 0,
+  "framesInNav0_5to1_3": 45,
+  "maxGapNav0_5to1_3": 21.1,
+  "maxGapWholeIntroMs": 2213.2,
+  "titleFirstVisibleMs": 2985,
+  "titleFullMs": 2985,
+  "fadeStartMs": 2985,
+  "fadeEndMs": null,
+  "overlayRemovedMs": 3452,
+  "fadeStartRelMountS": 2.69,
+  "overlayRemovedRelMountS": 3.157,
+  "warm": null,
+  "firstReal3DFrame": {
+   "t": 755,
+   "dur": 2189,
+   "programsBefore": 13
+  },
+  "programsAfterFirstRealFrame": 14,
+  "programsFinal": 19,
+  "addedAfterWarm": null,
+  "addedAfterFirstFrame": [
+   "",
+   "LuminanceMaterial",
+   "DownsamplingMaterial",
+   "UpsamplingMaterial",
+   "EffectMaterial"
+  ],
+  "progTimeline": [
+   [
+    394,
+    0
+   ],
+   [
+    2967,
+    14
+   ],
+   [
+    3437,
+    19
+   ]
+  ],
+  "dprTimeline": [
+   [
+    394,
+    "1 393x851 aa=true"
+   ]
+  ],
+  "khrParallelShaderCompile": true
+ },
+ {
+  "vp": "mobile",
+  "cpu": 1,
+  "rep": 1,
+  "longTasks0to6s": [
+   [
+    699,
+    2536
+   ]
+  ],
+  "maxTaskOverlapping_nav0_5to3_0s": [
+   699,
+   2536
+  ],
+  "tasksOver250_nav0_5to3_0s": [
+   [
+    699,
+    2536
+   ]
+  ],
+  "introMountMs": 290,
+  "maxTaskOverlapping_reveal": [
+   699,
+   2536
+  ],
+  "maxTaskOverlapping_mountTo_end": [
+   699,
+   2536
+  ],
+  "revealWindow": [
+   790,
+   1590
+  ],
+  "framesInReveal": 0,
+  "maxGapInRevealMs": 0,
+  "distinctIntermediateTitleOpacitiesInReveal": 0,
+  "framesInNav0_5to1_3": 35,
+  "maxGapNav0_5to1_3": 21.5,
+  "maxGapWholeIntroMs": 2536.9,
+  "titleFirstVisibleMs": 3249,
+  "titleFullMs": 3249,
+  "fadeStartMs": 3249,
+  "fadeEndMs": 3249,
+  "overlayRemovedMs": 3342,
+  "fadeStartRelMountS": 2.959,
+  "overlayRemovedRelMountS": 3.052,
+  "warm": null,
+  "firstReal3DFrame": {
+   "t": 701,
+   "dur": 2132,
+   "programsBefore": 13
+  },
+  "programsAfterFirstRealFrame": 19,
+  "programsFinal": 19,
+  "addedAfterWarm": null,
+  "addedAfterFirstFrame": [],
+  "progTimeline": [
+   [
+    395,
+    0
+   ],
+   [
+    3236,
+    19
+   ]
+  ],
+  "dprTimeline": [
+   [
+    395,
+    "1 393x851 aa=true"
+   ]
+  ],
+  "khrParallelShaderCompile": true
+ },
+ {
+  "vp": "mobile",
+  "cpu": 4,
+  "rep": 0,
+  "longTasks0to6s": [
+   [
+    308,
+    199
+   ],
+   [
+    517,
+    61
+   ],
+   [
+    591,
+    108
+   ],
+   [
+    766,
+    204
+   ],
+   [
+    1174,
+    118
+   ],
+   [
+    1594,
+    109
+   ],
+   [
+    1710,
+    87
+   ],
+   [
+    1827,
+    60
+   ],
+   [
+    2232,
+    82
+   ],
+   [
+    2343,
+    2406
+   ],
+   [
+    4809,
+    252
+   ]
+  ],
+  "maxTaskOverlapping_nav0_5to3_0s": [
+   2343,
+   2406
+  ],
+  "tasksOver250_nav0_5to3_0s": [
+   [
+    2343,
+    2406
+   ]
+  ],
+  "introMountMs": 1396,
+  "maxTaskOverlapping_reveal": [
+   2343,
+   2406
+  ],
+  "maxTaskOverlapping_mountTo_end": [
+   2343,
+   2406
+  ],
+  "revealWindow": [
+   1896,
+   2696
+  ],
+  "framesInReveal": 53,
+  "maxGapInRevealMs": 97.9,
+  "distinctIntermediateTitleOpacitiesInReveal": 49,
+  "framesInNav0_5to1_3": 0,
+  "maxGapNav0_5to1_3": 0,
+  "maxGapWholeIntroMs": 2414.9,
+  "titleFirstVisibleMs": 1930,
+  "titleFullMs": 4809,
+  "fadeStartMs": 4809,
+  "fadeEndMs": 4809,
+  "overlayRemovedMs": 5071,
+  "fadeStartRelMountS": 3.413,
+  "overlayRemovedRelMountS": 3.675,
+  "warm": null,
+  "firstReal3DFrame": {
+   "t": 2352,
+   "dur": 2383,
+   "programsBefore": 13
+  },
+  "programsAfterFirstRealFrame": 14,
+  "programsFinal": 19,
+  "addedAfterWarm": null,
+  "addedAfterFirstFrame": [
+   "",
+   "LuminanceMaterial",
+   "DownsamplingMaterial",
+   "UpsamplingMaterial",
+   "EffectMaterial"
+  ],
+  "progTimeline": [
+   [
+    1889,
+    0
+   ],
+   [
+    4758,
+    14
+   ],
+   [
+    5071,
+    19
+   ]
+  ],
+  "dprTimeline": [
+   [
+    1889,
+    "1 393x851 aa=true"
+   ]
+  ],
+  "khrParallelShaderCompile": true
+ },
+ {
+  "vp": "mobile",
+  "cpu": 4,
+  "rep": 1,
+  "longTasks0to6s": [
+   [
+    218,
+    192
+   ],
+   [
+    420,
+    60
+   ],
+   [
+    534,
+    106
+   ],
+   [
+    659,
+    177
+   ],
+   [
+    1050,
+    114
+   ],
+   [
+    1456,
+    118
+   ],
+   [
+    1609,
+    93
+   ],
+   [
+    1719,
+    60
+   ],
+   [
+    1966,
+    85
+   ],
+   [
+    2099,
+    2416
+   ],
+   [
+    4577,
+    250
+   ]
+  ],
+  "maxTaskOverlapping_nav0_5to3_0s": [
+   2099,
+   2416
+  ],
+  "tasksOver250_nav0_5to3_0s": [
+   [
+    2099,
+    2416
+   ]
+  ],
+  "introMountMs": 1251,
+  "maxTaskOverlapping_reveal": [
+   2099,
+   2416
+  ],
+  "maxTaskOverlapping_mountTo_end": [
+   2099,
+   2416
+  ],
+  "revealWindow": [
+   1751,
+   2551
+  ],
+  "framesInReveal": 33,
+  "maxGapInRevealMs": 87.9,
+  "distinctIntermediateTitleOpacitiesInReveal": 31,
+  "framesInNav0_5to1_3": 1,
+  "maxGapNav0_5to1_3": 0,
+  "maxGapWholeIntroMs": 2425.7,
+  "titleFirstVisibleMs": 1793,
+  "titleFullMs": 4577,
+  "fadeStartMs": 4577,
+  "fadeEndMs": 4577,
+  "overlayRemovedMs": 4840,
+  "fadeStartRelMountS": 3.326,
+  "overlayRemovedRelMountS": 3.589,
+  "warm": null,
+  "firstReal3DFrame": {
+   "t": 2107,
+   "dur": 2395,
+   "programsBefore": 13
+  },
+  "programsAfterFirstRealFrame": 14,
+  "programsFinal": 19,
+  "addedAfterWarm": null,
+  "addedAfterFirstFrame": [
+   "",
+   "LuminanceMaterial",
+   "DownsamplingMaterial",
+   "UpsamplingMaterial",
+   "EffectMaterial"
+  ],
+  "progTimeline": [
+   [
+    1779,
+    0
+   ],
+   [
+    4525,
+    14
+   ],
+   [
+    4840,
+    19
+   ]
+  ],
+  "dprTimeline": [
+   [
+    1779,
+    "1 393x851 aa=true"
+   ]
+  ],
+  "khrParallelShaderCompile": true
+ },
+ {
+  "vp": "desktop",
+  "cpu": 1,
+  "rep": 0,
+  "longTasks0to6s": [
+   [
+    190,
+    53
+   ],
+   [
+    907,
+    2271
+   ]
+  ],
+  "maxTaskOverlapping_nav0_5to3_0s": [
+   907,
+   2271
+  ],
+  "tasksOver250_nav0_5to3_0s": [
+   [
+    907,
+    2271
+   ]
+  ],
+  "introMountMs": 308,
+  "maxTaskOverlapping_reveal": [
+   907,
+   2271
+  ],
+  "maxTaskOverlapping_mountTo_end": [
+   907,
+   2271
+  ],
+  "revealWindow": [
+   808,
+   1608
+  ],
+  "framesInReveal": 18,
+  "maxGapInRevealMs": 9.8,
+  "distinctIntermediateTitleOpacitiesInReveal": 17,
+  "framesInNav0_5to1_3": 68,
+  "maxGapNav0_5to1_3": 22.9,
+  "maxGapWholeIntroMs": 2272.2,
+  "titleFirstVisibleMs": 814,
+  "titleFullMs": 3187,
+  "fadeStartMs": 3187,
+  "fadeEndMs": 3239,
+  "overlayRemovedMs": 3295,
+  "fadeStartRelMountS": 2.879,
+  "overlayRemovedRelMountS": 2.987,
+  "warm": null,
+  "firstReal3DFrame": {
+   "t": 909,
+   "dur": 2029,
+   "programsBefore": 12
+  },
+  "programsAfterFirstRealFrame": 18,
+  "programsFinal": 18,
+  "addedAfterWarm": null,
+  "addedAfterFirstFrame": [],
+  "progTimeline": [
+   [
+    600,
+    0
+   ],
+   [
+    3179,
+    18
+   ]
+  ],
+  "dprTimeline": [
+   [
+    600,
+    "1 1440x900 aa=true"
+   ]
+  ],
+  "khrParallelShaderCompile": true
+ },
+ {
+  "vp": "desktop",
+  "cpu": 1,
+  "rep": 1,
+  "longTasks0to6s": [
+   [
+    196,
+    54
+   ],
+   [
+    993,
+    2061
+   ],
+   [
+    3068,
+    226
+   ]
+  ],
+  "maxTaskOverlapping_nav0_5to3_0s": [
+   993,
+   2061
+  ],
+  "tasksOver250_nav0_5to3_0s": [
+   [
+    993,
+    2061
+   ]
+  ],
+  "introMountMs": 314,
+  "maxTaskOverlapping_reveal": [
+   993,
+   2061
+  ],
+  "maxTaskOverlapping_mountTo_end": [
+   993,
+   2061
+  ],
+  "revealWindow": [
+   814,
+   1614
+  ],
+  "framesInReveal": 28,
+  "maxGapInRevealMs": 25.3,
+  "distinctIntermediateTitleOpacitiesInReveal": 27,
+  "framesInNav0_5to1_3": 81,
+  "maxGapNav0_5to1_3": 45.2,
+  "maxGapWholeIntroMs": 2063,
+  "titleFirstVisibleMs": 807,
+  "titleFullMs": 3068,
+  "fadeStartMs": 3068,
+  "fadeEndMs": 3300,
+  "overlayRemovedMs": 3306,
+  "fadeStartRelMountS": 2.754,
+  "overlayRemovedRelMountS": 2.992,
+  "warm": null,
+  "firstReal3DFrame": {
+   "t": 995,
+   "dur": 2049,
+   "programsBefore": 12
+  },
+  "programsAfterFirstRealFrame": 13,
+  "programsFinal": 18,
+  "addedAfterWarm": null,
+  "addedAfterFirstFrame": [
+   "",
+   "LuminanceMaterial",
+   "DownsamplingMaterial",
+   "UpsamplingMaterial",
+   "EffectMaterial"
+  ],
+  "progTimeline": [
+   [
+    613,
+    0
+   ],
+   [
+    3056,
+    13
+   ],
+   [
+    3295,
+    18
+   ]
+  ],
+  "dprTimeline": [
+   [
+    613,
+    "1 1440x900 aa=true"
+   ]
+  ],
+  "khrParallelShaderCompile": true
+ },
+ {
+  "vp": "desktop",
+  "cpu": 4,
+  "rep": 0,
+  "longTasks0to6s": [
+   [
+    225,
+    205
+   ],
+   [
+    441,
+    81
+   ],
+   [
+    582,
+    136
+   ],
+   [
+    737,
+    201
+   ],
+   [
+    1146,
+    120
+   ],
+   [
+    1455,
+    77
+   ],
+   [
+    1583,
+    123
+   ],
+   [
+    1764,
+    92
+   ],
+   [
+    2053,
+    64
+   ],
+   [
+    2307,
+    89
+   ],
+   [
+    2455,
+    2308
+   ],
+   [
+    4820,
+    254
+   ]
+  ],
+  "maxTaskOverlapping_nav0_5to3_0s": [
+   2455,
+   2308
+  ],
+  "tasksOver250_nav0_5to3_0s": [
+   [
+    2455,
+    2308
+   ]
+  ],
+  "introMountMs": 1390,
+  "maxTaskOverlapping_reveal": [
+   2455,
+   2308
+  ],
+  "maxTaskOverlapping_mountTo_end": [
+   2455,
+   2308
+  ],
+  "revealWindow": [
+   1890,
+   2690
+  ],
+  "framesInReveal": 62,
+  "maxGapInRevealMs": 92.5,
+  "distinctIntermediateTitleOpacitiesInReveal": 44,
+  "framesInNav0_5to1_3": 0,
+  "maxGapNav0_5to1_3": 0,
+  "maxGapWholeIntroMs": 2317.4,
+  "titleFirstVisibleMs": 2000,
+  "titleFullMs": 4820,
+  "fadeStartMs": 4820,
+  "fadeEndMs": 4820,
+  "overlayRemovedMs": 5084,
+  "fadeStartRelMountS": 3.43,
+  "overlayRemovedRelMountS": 3.694,
+  "warm": null,
+  "firstReal3DFrame": {
+   "t": 2465,
+   "dur": 2284,
+   "programsBefore": 12
+  },
+  "programsAfterFirstRealFrame": 13,
+  "programsFinal": 18,
+  "addedAfterWarm": null,
+  "addedAfterFirstFrame": [
+   "",
+   "LuminanceMaterial",
+   "DownsamplingMaterial",
+   "UpsamplingMaterial",
+   "EffectMaterial"
+  ],
+  "progTimeline": [
+   [
+    2118,
+    0
+   ],
+   [
+    4773,
+    13
+   ],
+   [
+    5084,
+    18
+   ]
+  ],
+  "dprTimeline": [
+   [
+    2118,
+    "1 1440x900 aa=true"
+   ]
+  ],
+  "khrParallelShaderCompile": true
+ },
+ {
+  "vp": "desktop",
+  "cpu": 4,
+  "rep": 1,
+  "longTasks0to6s": [
+   [
+    304,
+    221
+   ],
+   [
+    534,
+    69
+   ],
+   [
+    663,
+    119
+   ],
+   [
+    813,
+    201
+   ],
+   [
+    1235,
+    128
+   ],
+   [
+    1433,
+    81
+   ],
+   [
+    1613,
+    133
+   ],
+   [
+    1810,
+    91
+   ],
+   [
+    2086,
+    62
+   ],
+   [
+    2341,
+    82
+   ],
+   [
+    2471,
+    2296
+   ],
+   [
+    4820,
+    250
+   ]
+  ],
+  "maxTaskOverlapping_nav0_5to3_0s": [
+   2471,
+   2296
+  ],
+  "tasksOver250_nav0_5to3_0s": [
+   [
+    2471,
+    2296
+   ]
+  ],
+  "introMountMs": 1429,
+  "maxTaskOverlapping_reveal": [
+   2471,
+   2296
+  ],
+  "maxTaskOverlapping_mountTo_end": [
+   2471,
+   2296
+  ],
+  "revealWindow": [
+   1929,
+   2729
+  ],
+  "framesInReveal": 62,
+  "maxGapInRevealMs": 85.3,
+  "distinctIntermediateTitleOpacitiesInReveal": 53,
+  "framesInNav0_5to1_3": 0,
+  "maxGapNav0_5to1_3": 0,
+  "maxGapWholeIntroMs": 2304.8,
+  "titleFirstVisibleMs": 1961,
+  "titleFullMs": 4820,
+  "fadeStartMs": 4820,
+  "fadeEndMs": 4820,
+  "overlayRemovedMs": 5080,
+  "fadeStartRelMountS": 3.391,
+  "overlayRemovedRelMountS": 3.651,
+  "warm": null,
+  "firstReal3DFrame": {
+   "t": 2485,
+   "dur": 2270,
+   "programsBefore": 12
+  },
+  "programsAfterFirstRealFrame": 13,
+  "programsFinal": 18,
+  "addedAfterWarm": null,
+  "addedAfterFirstFrame": [
+   "",
+   "LuminanceMaterial",
+   "DownsamplingMaterial",
+   "UpsamplingMaterial",
+   "EffectMaterial"
+  ],
+  "progTimeline": [
+   [
+    2149,
+    0
+   ],
+   [
+    4776,
+    13
+   ],
+   [
+    5080,
+    18
+   ]
+  ],
+  "dprTimeline": [
+   [
+    2149,
+    "1 1440x900 aa=true"
+   ]
+  ],
+  "khrParallelShaderCompile": true
+ }
+]

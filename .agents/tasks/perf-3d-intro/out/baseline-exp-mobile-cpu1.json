@@ -1,0 +1,458 @@
+{
+ "vp": "mobile",
+ "cpu": 1,
+ "glCallsPerFrameAtCh7": {
+  "gl": {
+   "bindFramebuffer": 44,
+   "clear": 34,
+   "useProgram": 146,
+   "uniformMatrix4fv": 512,
+   "drawElements": 216,
+   "uniform1f": 143,
+   "drawArrays": 22,
+   "blitFramebuffer": 1
+  },
+  "info": {
+   "calls": 238,
+   "triangles": 862353,
+   "lines": 0,
+   "points": 0,
+   "geometries": 177,
+   "textures": 55,
+   "programs": 19,
+   "frame": 35169
+  }
+ },
+ "runs": [
+  {
+   "label": "baseline",
+   "idle": {
+    "frameMs": {
+     "n": 721,
+     "mean": 5.56,
+     "p50": 5.6,
+     "p95": 5.6,
+     "p99": 5.7,
+     "max": 5.7,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 720,
+     "mean": 4.48,
+     "p50": 4.98,
+     "p95": 5.59,
+     "p99": 5.87,
+     "max": 6.8,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "glPerFrame": {
+     "bindFramebuffer": 44,
+     "clear": 34,
+     "useProgram": 146,
+     "uniformMatrix4fv": 508,
+     "drawElements": 216,
+     "uniform1f": 132,
+     "drawArrays": 22,
+     "blitFramebuffer": 1
+    },
+    "info": {
+     "calls": 238,
+     "triangles": 862353,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 19,
+     "frame": 55953
+    }
+   },
+   "scroll": {
+    "frameMs": {
+     "n": 611,
+     "mean": 5.56,
+     "p50": 5.6,
+     "p95": 5.6,
+     "p99": 5.7,
+     "max": 5.8,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 610,
+     "mean": 5.21,
+     "p50": 5.31,
+     "p95": 5.59,
+     "p99": 5.74,
+     "max": 5.83,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "loaf": {
+     "n": 0,
+     "blockingMs": 0,
+     "maxMs": 0,
+     "topScripts": []
+    },
+    "cdp": {
+     "ScriptDuration": 2.293,
+     "TaskDuration": 2.531,
+     "LayoutCount": 1,
+     "RecalcStyleCount": 611,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.028,
+     "JSHeapUsedMB": 29.3
+    }
+   }
+  },
+  {
+   "label": "shadowMap.autoUpdate=false (frozen, maps already rendered)",
+   "idle": {
+    "frameMs": {
+     "n": 721,
+     "mean": 5.56,
+     "p50": 5.6,
+     "p95": 5.6,
+     "p99": 5.7,
+     "max": 5.7,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 720,
+     "mean": 3.58,
+     "p50": 3.27,
+     "p95": 6.28,
+     "p99": 6.55,
+     "max": 6.9,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "glPerFrame": {
+     "bindFramebuffer": 30,
+     "clear": 21,
+     "useProgram": 146,
+     "uniformMatrix4fv": 512,
+     "drawElements": 216,
+     "uniform1f": 143,
+     "drawArrays": 22,
+     "blitFramebuffer": 1
+    },
+    "info": {
+     "calls": 238,
+     "triangles": 862353,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 19,
+     "frame": 104433
+    }
+   },
+   "scroll": {
+    "frameMs": {
+     "n": 606,
+     "mean": 5.56,
+     "p50": 5.6,
+     "p95": 5.7,
+     "p99": 5.8,
+     "max": 5.8,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 605,
+     "mean": 5.35,
+     "p50": 5.38,
+     "p95": 5.69,
+     "p99": 5.82,
+     "max": 5.97,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "loaf": {
+     "n": 0,
+     "blockingMs": 0,
+     "maxMs": 0,
+     "topScripts": []
+    },
+    "cdp": {
+     "ScriptDuration": 2.089,
+     "TaskDuration": 2.301,
+     "LayoutCount": 1,
+     "RecalcStyleCount": 606,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.025,
+     "JSHeapUsedMB": 17.4
+    }
+   }
+  },
+  {
+   "label": "skip reflector FBO render + blur (2048^2)",
+   "idle": {
+    "frameMs": {
+     "n": 721,
+     "mean": 5.56,
+     "p50": 5.6,
+     "p95": 5.7,
+     "p99": 5.8,
+     "max": 5.8,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 720,
+     "mean": 2.83,
+     "p50": 2.77,
+     "p95": 3.8,
+     "p99": 4.82,
+     "max": 9.84,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "glPerFrame": {
+     "bindFramebuffer": 44,
+     "clear": 33,
+     "useProgram": 79,
+     "uniformMatrix4fv": 269,
+     "uniform1f": 81,
+     "drawElements": 115,
+     "blitFramebuffer": 1,
+     "drawArrays": 17
+    },
+    "info": {
+     "calls": 132,
+     "triangles": 435235,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 19,
+     "frame": 147603
+    }
+   },
+   "scroll": {
+    "frameMs": {
+     "n": 605,
+     "mean": 5.56,
+     "p50": 5.6,
+     "p95": 5.7,
+     "p99": 5.7,
+     "max": 5.8,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 604,
+     "mean": 2.94,
+     "p50": 2.88,
+     "p95": 3.56,
+     "p99": 4.01,
+     "max": 5.29,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "loaf": {
+     "n": 0,
+     "blockingMs": 0,
+     "maxMs": 0,
+     "topScripts": []
+    },
+    "cdp": {
+     "ScriptDuration": 1.291,
+     "TaskDuration": 1.482,
+     "LayoutCount": 1,
+     "RecalcStyleCount": 605,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.023,
+     "JSHeapUsedMB": 23.2
+    }
+   }
+  },
+  {
+   "label": "frozen shadows + skip reflector",
+   "idle": {
+    "frameMs": {
+     "n": 721,
+     "mean": 5.56,
+     "p50": 5.6,
+     "p95": 5.7,
+     "p99": 5.8,
+     "max": 5.8,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 720,
+     "mean": 3.28,
+     "p50": 3.21,
+     "p95": 4.17,
+     "p99": 5.58,
+     "max": 6.02,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "glPerFrame": {
+     "bindFramebuffer": 30,
+     "clear": 20,
+     "useProgram": 79,
+     "uniformMatrix4fv": 269,
+     "uniform1f": 81,
+     "drawElements": 115,
+     "blitFramebuffer": 1,
+     "drawArrays": 17
+    },
+    "info": {
+     "calls": 132,
+     "triangles": 435235,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 19,
+     "frame": 183837
+    }
+   },
+   "scroll": {
+    "frameMs": {
+     "n": 605,
+     "mean": 5.56,
+     "p50": 5.6,
+     "p95": 5.7,
+     "p99": 5.8,
+     "max": 5.8,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 604,
+     "mean": 3.68,
+     "p50": 3.11,
+     "p95": 6.26,
+     "p99": 6.7,
+     "max": 6.88,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "loaf": {
+     "n": 0,
+     "blockingMs": 0,
+     "maxMs": 0,
+     "topScripts": []
+    },
+    "cdp": {
+     "ScriptDuration": 1.195,
+     "TaskDuration": 1.375,
+     "LayoutCount": 1,
+     "RecalcStyleCount": 605,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.022,
+     "JSHeapUsedMB": 20.3
+    }
+   }
+  },
+  {
+   "label": "baseline again",
+   "idle": {
+    "frameMs": {
+     "n": 720,
+     "mean": 5.56,
+     "p50": 5.6,
+     "p95": 5.7,
+     "p99": 5.8,
+     "max": 5.8,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 719,
+     "mean": 4.08,
+     "p50": 3.7,
+     "p95": 5.54,
+     "p99": 5.73,
+     "max": 5.95,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "glPerFrame": {
+     "bindFramebuffer": 44,
+     "clear": 34,
+     "useProgram": 146,
+     "uniformMatrix4fv": 511,
+     "drawElements": 216,
+     "uniform1f": 143,
+     "drawArrays": 22,
+     "blitFramebuffer": 1
+    },
+    "info": {
+     "calls": 238,
+     "triangles": 862353,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 19,
+     "frame": 225231
+    }
+   },
+   "scroll": {
+    "frameMs": {
+     "n": 606,
+     "mean": 5.56,
+     "p50": 5.6,
+     "p95": 5.7,
+     "p99": 5.7,
+     "max": 5.8,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "gpuMs": {
+     "n": 605,
+     "mean": 5.38,
+     "p50": 5.39,
+     "p95": 5.65,
+     "p99": 5.75,
+     "max": 5.9,
+     "over16_7": 0,
+     "over33": 0,
+     "over50": 0
+    },
+    "loaf": {
+     "n": 0,
+     "blockingMs": 0,
+     "maxMs": 0,
+     "topScripts": []
+    },
+    "cdp": {
+     "ScriptDuration": 2.176,
+     "TaskDuration": 2.374,
+     "LayoutCount": 1,
+     "RecalcStyleCount": 606,
+     "LayoutDuration": 0,
+     "RecalcStyleDuration": 0.024,
+     "JSHeapUsedMB": 30.8
+    }
+   }
+  }
+ ]
+}

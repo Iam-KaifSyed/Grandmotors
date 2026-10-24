@@ -9,16 +9,25 @@ interface HUDProps {
   hideBottomCues?: boolean;
 }
 
+interface LastStyle {
+  opacity?: string;
+  transform?: string;
+  visibility?: string;
+  pointerEvents?: string;
+}
+
 export function HUD({ hideBottomCues = false }: HUDProps) {
   const containerRef = useRef<HTMLDivElement>(null);
   const chapterRefs = useRef<(HTMLDivElement | null)[]>([]);
 
   useEffect(() => {
-    let prevChapter = -1;
+    let lastFrame: any = null;
+    const lastStyles: LastStyle[] = CHAPTER_DATA.map(() => ({}));
 
     const tick = () => {
       const frame = getFrame();
-      if (!frame) return;
+      if (!frame || frame === lastFrame) return;
+      lastFrame = frame;
 
       const currentChapter = Math.max(0, Math.min(CHAPTER_DATA.length - 1, frame.chapter));
       const localProgress = frame.local;
@@ -36,10 +45,29 @@ export function HUD({ hideBottomCues = false }: HUDProps) {
           CHAPTER_DATA.length
         );
 
-        el.style.opacity = opacity.toFixed(3);
-        el.style.transform = transform;
-        el.style.visibility = isVisible ? 'visible' : 'hidden';
-        el.style.pointerEvents = isVisible ? 'auto' : 'none';
+        const last = lastStyles[idx]!;
+        const nextOpacity = opacity.toFixed(3);
+        if (nextOpacity !== last.opacity) {
+          last.opacity = nextOpacity;
+          el.style.opacity = nextOpacity;
+        }
+
+        if (transform !== last.transform) {
+          last.transform = transform;
+          el.style.transform = transform;
+        }
+
+        const nextVisibility = isVisible ? 'visible' : 'hidden';
+        if (nextVisibility !== last.visibility) {
+          last.visibility = nextVisibility;
+          el.style.visibility = nextVisibility;
+        }
+
+        const nextPointerEvents = isVisible ? 'auto' : 'none';
+        if (nextPointerEvents !== last.pointerEvents) {
+          last.pointerEvents = nextPointerEvents;
+          el.style.pointerEvents = nextPointerEvents;
+        }
       });
     };
 

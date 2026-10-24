@@ -1,0 +1,1 @@
+var e=document.getElementById(`admin-logout`);e?.addEventListener(`click`,async()=>{e.setAttribute(`disabled`,`true`);try{await fetch(`/api/admin/logout`,{method:`POST`})}catch{}window.location.href=`/admin/login`});

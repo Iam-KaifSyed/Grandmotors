@@ -1,0 +1,1079 @@
+{
+ "desktop": {
+  "overlayGoneAtStart": true,
+  "extraOverlayWaitMs": 0,
+  "readyAt": 1291,
+  "nav": {
+   "dcl": 271,
+   "load": 556,
+   "res": [
+    {
+     "n": "ExperienceRoot.D7FVL3JR.js",
+     "start": 216,
+     "end": 246,
+     "kb": 1442
+    },
+    {
+     "n": "bay-environment.glb",
+     "start": 314,
+     "end": 372,
+     "kb": 9903
+    },
+    {
+     "n": "transparency_mercedes_amg_one.glb",
+     "start": 315,
+     "end": 462,
+     "kb": 18474
+    },
+    {
+     "n": "d-nvidia.json",
+     "start": 405,
+     "end": 525,
+     "kb": 0
+    },
+    {
+     "n": "empty_warehouse_01_1k.hdr",
+     "start": 640,
+     "end": 924,
+     "kb": 0
+    }
+   ]
+  },
+  "sceneStats": {
+   "nodes": 654,
+   "meshes": 165,
+   "transparentMeshes": 67,
+   "castShadowMeshes": 0,
+   "receiveShadowMeshes": 6,
+   "lights": 12,
+   "shadowLights": [
+    {
+     "type": "PointLight",
+     "mapSize": [
+      2048,
+      2048
+     ],
+     "map": [
+      2048,
+      2048,
+      true
+     ]
+    },
+    {
+     "type": "SpotLight",
+     "mapSize": [
+      1024,
+      1024
+     ],
+     "map": [
+      1024,
+      1024,
+      false
+     ]
+    },
+    {
+     "type": "PointLight",
+     "mapSize": [
+      1024,
+      1024
+     ],
+     "map": [
+      1024,
+      1024,
+      true
+     ]
+    }
+   ],
+   "materials": 58,
+   "shadowMapType": 1,
+   "shadowAutoUpdate": false,
+   "pixelRatio": 1,
+   "drawingBuffer": [
+    1440,
+    900
+   ],
+   "antialias": true,
+   "toneMapping": 0,
+   "exposure": 1,
+   "outputColorSpace": "srgb",
+   "environment": true,
+   "envIntensity": 1,
+   "maxSamples": 8
+  },
+  "sceneStatsAtStart": {
+   "nodes": 654,
+   "meshes": 165,
+   "transparentMeshes": 67,
+   "castShadowMeshes": 0,
+   "receiveShadowMeshes": 6,
+   "lights": 12,
+   "shadowLights": [
+    {
+     "type": "PointLight",
+     "mapSize": [
+      2048,
+      2048
+     ],
+     "map": [
+      2048,
+      2048,
+      true
+     ]
+    },
+    {
+     "type": "SpotLight",
+     "mapSize": [
+      1024,
+      1024
+     ],
+     "map": [
+      1024,
+      1024,
+      false
+     ]
+    },
+    {
+     "type": "PointLight",
+     "mapSize": [
+      1024,
+      1024
+     ],
+     "map": [
+      1024,
+      1024,
+      true
+     ]
+    }
+   ],
+   "materials": 58,
+   "shadowMapType": 1,
+   "shadowAutoUpdate": false,
+   "pixelRatio": 1,
+   "drawingBuffer": [
+    1440,
+    900
+   ],
+   "antialias": true,
+   "toneMapping": 0,
+   "exposure": 1,
+   "outputColorSpace": "srgb",
+   "environment": true,
+   "envIntensity": 1,
+   "maxSamples": 8
+  },
+  "shots": [
+   {
+    "name": "ch1-mid",
+    "p": 0.030303030303030304,
+    "scrollY": 175,
+    "requestedY": 175,
+    "maxScroll": 5783,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 171,
+     "textures": 55,
+     "programs": 20,
+     "frame": 8691
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch2-mid",
+    "p": 0.12121212121212122,
+    "scrollY": 701,
+    "requestedY": 701,
+    "maxScroll": 5783,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 18627
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch3-mid",
+    "p": 0.21212121212121213,
+    "scrollY": 1227,
+    "requestedY": 1227,
+    "maxScroll": 5783,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 28635
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch4-mid",
+    "p": 0.2727272727272727,
+    "scrollY": 1577,
+    "requestedY": 1577,
+    "maxScroll": 5783,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 38283
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch5-mid",
+    "p": 0.33333333333333337,
+    "scrollY": 1928,
+    "requestedY": 1928,
+    "maxScroll": 5783,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 47931
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch6-mid",
+    "p": 0.3939393939393939,
+    "scrollY": 2278,
+    "requestedY": 2278,
+    "maxScroll": 5783,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 57579
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch7-mid",
+    "p": 0.5303030303030303,
+    "scrollY": 3067,
+    "requestedY": 3067,
+    "maxScroll": 5783,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 67923
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch8-mid",
+    "p": 0.7272727272727273,
+    "scrollY": 4206,
+    "requestedY": 4206,
+    "maxScroll": 5783,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 78579
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch9-mid",
+    "p": 0.9090909090909092,
+    "scrollY": 5257,
+    "requestedY": 5257,
+    "maxScroll": 5783,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 89187
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch1-early",
+    "p": 0.00909090909090909,
+    "scrollY": 53,
+    "requestedY": 53,
+    "maxScroll": 5783,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 101163
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch9-late",
+    "p": 0.9818181818181818,
+    "scrollY": 5678,
+    "requestedY": 5678,
+    "maxScroll": 5783,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 113211
+    },
+    "overlayPresent": false
+   }
+  ]
+ },
+ "mobile": {
+  "overlayGoneAtStart": true,
+  "extraOverlayWaitMs": 0,
+  "readyAt": 1058,
+  "nav": {
+   "dcl": 232,
+   "load": 489,
+   "res": [
+    {
+     "n": "ExperienceRoot.D7FVL3JR.js",
+     "start": 181,
+     "end": 188,
+     "kb": 1442
+    },
+    {
+     "n": "bay-environment.glb",
+     "start": 285,
+     "end": 348,
+     "kb": 9903
+    },
+    {
+     "n": "transparency_mercedes_amg_one.glb",
+     "start": 285,
+     "end": 396,
+     "kb": 18474
+    },
+    {
+     "n": "empty_warehouse_01_1k.hdr",
+     "start": 415,
+     "end": 697,
+     "kb": 0
+    }
+   ]
+  },
+  "sceneStats": {
+   "nodes": 654,
+   "meshes": 165,
+   "transparentMeshes": 67,
+   "castShadowMeshes": 0,
+   "receiveShadowMeshes": 6,
+   "lights": 12,
+   "shadowLights": [
+    {
+     "type": "PointLight",
+     "mapSize": [
+      2048,
+      2048
+     ],
+     "map": [
+      2048,
+      2048,
+      true
+     ]
+    },
+    {
+     "type": "SpotLight",
+     "mapSize": [
+      1024,
+      1024
+     ],
+     "map": [
+      1024,
+      1024,
+      false
+     ]
+    },
+    {
+     "type": "PointLight",
+     "mapSize": [
+      1024,
+      1024
+     ],
+     "map": [
+      1024,
+      1024,
+      true
+     ]
+    }
+   ],
+   "materials": 58,
+   "shadowMapType": 1,
+   "shadowAutoUpdate": false,
+   "pixelRatio": 1,
+   "drawingBuffer": [
+    393,
+    851
+   ],
+   "antialias": true,
+   "toneMapping": 0,
+   "exposure": 1,
+   "outputColorSpace": "srgb",
+   "environment": true,
+   "envIntensity": 1,
+   "maxSamples": 8
+  },
+  "sceneStatsAtStart": {
+   "nodes": 654,
+   "meshes": 165,
+   "transparentMeshes": 67,
+   "castShadowMeshes": 0,
+   "receiveShadowMeshes": 6,
+   "lights": 12,
+   "shadowLights": [
+    {
+     "type": "PointLight",
+     "mapSize": [
+      2048,
+      2048
+     ],
+     "map": [
+      2048,
+      2048,
+      true
+     ]
+    },
+    {
+     "type": "SpotLight",
+     "mapSize": [
+      1024,
+      1024
+     ],
+     "map": [
+      1024,
+      1024,
+      false
+     ]
+    },
+    {
+     "type": "PointLight",
+     "mapSize": [
+      1024,
+      1024
+     ],
+     "map": [
+      1024,
+      1024,
+      true
+     ]
+    }
+   ],
+   "materials": 58,
+   "shadowMapType": 1,
+   "shadowAutoUpdate": false,
+   "pixelRatio": 1,
+   "drawingBuffer": [
+    393,
+    851
+   ],
+   "antialias": true,
+   "toneMapping": 0,
+   "exposure": 1,
+   "outputColorSpace": "srgb",
+   "environment": true,
+   "envIntensity": 1,
+   "maxSamples": 8
+  },
+  "shots": [
+   {
+    "name": "ch1-mid",
+    "p": 0.030303030303030304,
+    "scrollY": 166,
+    "requestedY": 166,
+    "maxScroll": 5468,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 177,
+     "textures": 55,
+     "programs": 20,
+     "frame": 8898
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch2-mid",
+    "p": 0.12121212121212122,
+    "scrollY": 663,
+    "requestedY": 663,
+    "maxScroll": 5468,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 18906
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch3-mid",
+    "p": 0.21212121212121213,
+    "scrollY": 1160,
+    "requestedY": 1160,
+    "maxScroll": 5468,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 28914
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch4-mid",
+    "p": 0.2727272727272727,
+    "scrollY": 1491,
+    "requestedY": 1491,
+    "maxScroll": 5468,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 38562
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch5-mid",
+    "p": 0.33333333333333337,
+    "scrollY": 1823,
+    "requestedY": 1823,
+    "maxScroll": 5468,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 48210
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch6-mid",
+    "p": 0.3939393939393939,
+    "scrollY": 2154,
+    "requestedY": 2154,
+    "maxScroll": 5468,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 57858
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch7-mid",
+    "p": 0.5303030303030303,
+    "scrollY": 2900,
+    "requestedY": 2900,
+    "maxScroll": 5468,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 68202
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch8-mid",
+    "p": 0.7272727272727273,
+    "scrollY": 3977,
+    "requestedY": 3977,
+    "maxScroll": 5468,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 78858
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch9-mid",
+    "p": 0.9090909090909092,
+    "scrollY": 4971,
+    "requestedY": 4971,
+    "maxScroll": 5468,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 89466
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch1-early",
+    "p": 0.00909090909090909,
+    "scrollY": 50,
+    "requestedY": 50,
+    "maxScroll": 5468,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 101442
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch9-late",
+    "p": 0.9818181818181818,
+    "scrollY": 5369,
+    "requestedY": 5369,
+    "maxScroll": 5468,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 113490
+    },
+    "overlayPresent": false
+   }
+  ]
+ },
+ "landscape": {
+  "overlayGoneAtStart": true,
+  "extraOverlayWaitMs": 0,
+  "readyAt": 1093,
+  "nav": {
+   "dcl": 246,
+   "load": 403,
+   "res": [
+    {
+     "n": "ExperienceRoot.D7FVL3JR.js",
+     "start": 191,
+     "end": 197,
+     "kb": 1442
+    },
+    {
+     "n": "bay-environment.glb",
+     "start": 292,
+     "end": 373,
+     "kb": 9903
+    },
+    {
+     "n": "transparency_mercedes_amg_one.glb",
+     "start": 292,
+     "end": 443,
+     "kb": 18474
+    },
+    {
+     "n": "empty_warehouse_01_1k.hdr",
+     "start": 455,
+     "end": 730,
+     "kb": 0
+    }
+   ]
+  },
+  "sceneStats": {
+   "nodes": 654,
+   "meshes": 165,
+   "transparentMeshes": 67,
+   "castShadowMeshes": 0,
+   "receiveShadowMeshes": 6,
+   "lights": 12,
+   "shadowLights": [
+    {
+     "type": "PointLight",
+     "mapSize": [
+      2048,
+      2048
+     ],
+     "map": [
+      2048,
+      2048,
+      true
+     ]
+    },
+    {
+     "type": "SpotLight",
+     "mapSize": [
+      1024,
+      1024
+     ],
+     "map": [
+      1024,
+      1024,
+      false
+     ]
+    },
+    {
+     "type": "PointLight",
+     "mapSize": [
+      1024,
+      1024
+     ],
+     "map": [
+      1024,
+      1024,
+      true
+     ]
+    }
+   ],
+   "materials": 58,
+   "shadowMapType": 1,
+   "shadowAutoUpdate": false,
+   "pixelRatio": 1,
+   "drawingBuffer": [
+    851,
+    393
+   ],
+   "antialias": true,
+   "toneMapping": 0,
+   "exposure": 1,
+   "outputColorSpace": "srgb",
+   "environment": true,
+   "envIntensity": 1,
+   "maxSamples": 8
+  },
+  "sceneStatsAtStart": {
+   "nodes": 654,
+   "meshes": 165,
+   "transparentMeshes": 67,
+   "castShadowMeshes": 0,
+   "receiveShadowMeshes": 6,
+   "lights": 12,
+   "shadowLights": [
+    {
+     "type": "PointLight",
+     "mapSize": [
+      2048,
+      2048
+     ],
+     "map": [
+      2048,
+      2048,
+      true
+     ]
+    },
+    {
+     "type": "SpotLight",
+     "mapSize": [
+      1024,
+      1024
+     ],
+     "map": [
+      1024,
+      1024,
+      false
+     ]
+    },
+    {
+     "type": "PointLight",
+     "mapSize": [
+      1024,
+      1024
+     ],
+     "map": [
+      1024,
+      1024,
+      true
+     ]
+    }
+   ],
+   "materials": 58,
+   "shadowMapType": 1,
+   "shadowAutoUpdate": false,
+   "pixelRatio": 1,
+   "drawingBuffer": [
+    851,
+    393
+   ],
+   "antialias": true,
+   "toneMapping": 0,
+   "exposure": 1,
+   "outputColorSpace": "srgb",
+   "environment": true,
+   "envIntensity": 1,
+   "maxSamples": 8
+  },
+  "shots": [
+   {
+    "name": "ch1-mid",
+    "p": 0.030303030303030304,
+    "scrollY": 77,
+    "requestedY": 77,
+    "maxScroll": 2525,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 171,
+     "textures": 55,
+     "programs": 20,
+     "frame": 8708
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch2-mid",
+    "p": 0.12121212121212122,
+    "scrollY": 306,
+    "requestedY": 306,
+    "maxScroll": 2525,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 18692
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch3-mid",
+    "p": 0.21212121212121213,
+    "scrollY": 536,
+    "requestedY": 536,
+    "maxScroll": 2525,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 28700
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch4-mid",
+    "p": 0.2727272727272727,
+    "scrollY": 689,
+    "requestedY": 689,
+    "maxScroll": 2525,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 38348
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch5-mid",
+    "p": 0.33333333333333337,
+    "scrollY": 842,
+    "requestedY": 842,
+    "maxScroll": 2525,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 47996
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch6-mid",
+    "p": 0.3939393939393939,
+    "scrollY": 995,
+    "requestedY": 995,
+    "maxScroll": 2525,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 57644
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch7-mid",
+    "p": 0.5303030303030303,
+    "scrollY": 1339,
+    "requestedY": 1339,
+    "maxScroll": 2525,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 67988
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch8-mid",
+    "p": 0.7272727272727273,
+    "scrollY": 1836,
+    "requestedY": 1836,
+    "maxScroll": 2525,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 78644
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch9-mid",
+    "p": 0.9090909090909092,
+    "scrollY": 2295,
+    "requestedY": 2295,
+    "maxScroll": 2525,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 89252
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch1-early",
+    "p": 0.00909090909090909,
+    "scrollY": 23,
+    "requestedY": 23,
+    "maxScroll": 2525,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 101228
+    },
+    "overlayPresent": false
+   },
+   {
+    "name": "ch9-late",
+    "p": 0.9818181818181818,
+    "scrollY": 2479,
+    "requestedY": 2479,
+    "maxScroll": 2525,
+    "info": {
+     "calls": 0,
+     "triangles": 0,
+     "lines": 0,
+     "points": 0,
+     "geometries": 178,
+     "textures": 55,
+     "programs": 20,
+     "frame": 113276
+    },
+    "overlayPresent": false
+   }
+  ]
+ }
+}

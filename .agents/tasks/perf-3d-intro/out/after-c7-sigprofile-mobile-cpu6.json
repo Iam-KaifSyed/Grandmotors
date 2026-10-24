@@ -1,0 +1,91 @@
+{
+ "vp": "mobile",
+ "cpu": 6,
+ "range": {
+  "L": 4717,
+  "C0": 13734,
+  "C1": 17667
+ },
+ "profiles": [
+  {
+   "label": "slow-scroll-full (400px/s)",
+   "totalMs": 14631.5,
+   "busyMs": 12491.9,
+   "sigInclusiveMs": 214.38,
+   "sigShareOfBusyPct": 1.72,
+   "sigTop": [
+    "196.81ms update:14608",
+    "5.34ms updateWorldMatrix:63502",
+    "4.21ms pushLight:15282",
+    "1.62ms updateMatrix:62850",
+    "1.60ms (anon):17585",
+    "1.60ms multiplyMatrices:48980",
+    "1.57ms pushArray:14131",
+    "1.08ms push:13965"
+   ],
+   "frameCounter": 20782
+  },
+  {
+   "label": "idle-ch7-5s",
+   "totalMs": 5271.6,
+   "busyMs": 4380,
+   "sigInclusiveMs": 93.89,
+   "sigShareOfBusyPct": 2.14,
+   "sigTop": [
+    "83.67ms update:14608",
+    "2.48ms updateWorldMatrix:63502",
+    "2.14ms push:13965",
+    "2.09ms updateMatrix:62850",
+    "1.57ms pushArray:14131",
+    "1.41ms pushLight:15282",
+    "0.53ms (anon):17585"
+   ],
+   "frameCounter": 32302,
+   "framesInWindow": 8016
+  }
+ ],
+ "ab": [
+  {
+   "label": "frozen (as shipped)",
+   "frameMs": 14.16,
+   "p95": 16.8,
+   "scriptMsPerFrame": 12.39,
+   "gpuMs": 12.79
+  },
+  {
+   "label": "autoUpdate=true (runtime unfreeze)",
+   "frameMs": 15.85,
+   "p95": 16.8,
+   "scriptMsPerFrame": 14.1,
+   "gpuMs": 15.14
+  },
+  {
+   "label": "frozen (as shipped)",
+   "frameMs": 14,
+   "p95": 16.7,
+   "scriptMsPerFrame": 12.2,
+   "gpuMs": 13.27
+  },
+  {
+   "label": "autoUpdate=true (runtime unfreeze)",
+   "frameMs": 15.39,
+   "p95": 16.8,
+   "scriptMsPerFrame": 13.57,
+   "gpuMs": 13.75
+  },
+  {
+   "label": "frozen (as shipped)",
+   "frameMs": 14.09,
+   "p95": 16.7,
+   "scriptMsPerFrame": 12.29,
+   "gpuMs": 12.04
+  },
+  {
+   "label": "autoUpdate=true (runtime unfreeze)",
+   "frameMs": 15.73,
+   "p95": 22.2,
+   "scriptMsPerFrame": 13.89,
+   "gpuMs": 13.66
+  }
+ ]
+}

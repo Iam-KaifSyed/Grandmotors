@@ -1,0 +1,1189 @@
+{
+ "mobile": {
+  "totals": {
+   "frames": 12166,
+   "passes": 5,
+   "framesWithPass": 4,
+   "depthDraws": 0
+  },
+  "passFrames": [
+   {
+    "i": 42,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "depthDraws": 0,
+    "smCalls": 1,
+    "main": 0,
+    "key": -1,
+    "ikey": -1,
+    "casters": 0,
+    "castersAll": 0,
+    "lights": 0,
+    "nodes": 0,
+    "autoUpdate": null,
+    "label": "load"
+   },
+   {
+    "i": 43,
+    "passes": 2,
+    "passesRefl": 1,
+    "passesMain": 1,
+    "depthDraws": 0,
+    "smCalls": 45,
+    "main": 1,
+    "key": 0,
+    "ikey": 0,
+    "casters": 0,
+    "castersAll": 0,
+    "lights": 3,
+    "nodes": 654,
+    "autoUpdate": false,
+    "label": "load"
+   },
+   {
+    "i": 44,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "depthDraws": 0,
+    "smCalls": 24,
+    "main": 1,
+    "key": 0,
+    "ikey": 0,
+    "casters": 0,
+    "castersAll": 0,
+    "lights": 3,
+    "nodes": 654,
+    "autoUpdate": false,
+    "label": "load"
+   },
+   {
+    "i": 10729,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "depthDraws": 0,
+    "smCalls": 24,
+    "main": 1,
+    "key": 0,
+    "ikey": 7002,
+    "casters": 0,
+    "castersAll": 0,
+    "lights": 3,
+    "nodes": 654,
+    "autoUpdate": false,
+    "label": "resize"
+   },
+   {
+    "i": 10730,
+    "passes": 1,
+    "passesRefl": 0,
+    "passesMain": 1,
+    "depthDraws": 0,
+    "smCalls": 24,
+    "main": 1,
+    "key": 0,
+    "ikey": 7003,
+    "casters": 0,
+    "castersAll": 0,
+    "lights": 3,
+    "nodes": 654,
+    "autoUpdate": false,
+    "label": "resize"
+   },
+   {
+    "i": 10731,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "depthDraws": 0,
+    "smCalls": 24,
+    "main": 1,
+    "key": 0,
+    "ikey": 7004,
+    "casters": 0,
+    "castersAll": 0,
+    "lights": 3,
+    "nodes": 654,
+    "autoUpdate": false,
+    "label": "resize"
+   },
+   {
+    "i": 10992,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "depthDraws": 0,
+    "smCalls": 24,
+    "main": 1,
+    "key": 0,
+    "ikey": 7265,
+    "casters": 0,
+    "castersAll": 0,
+    "lights": 3,
+    "nodes": 654,
+    "autoUpdate": false,
+    "label": "resize"
+   },
+   {
+    "i": 10993,
+    "passes": 1,
+    "passesRefl": 0,
+    "passesMain": 1,
+    "depthDraws": 0,
+    "smCalls": 24,
+    "main": 1,
+    "key": 0,
+    "ikey": 7266,
+    "casters": 0,
+    "castersAll": 0,
+    "lights": 3,
+    "nodes": 654,
+    "autoUpdate": false,
+    "label": "resize"
+   },
+   {
+    "i": 10994,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "depthDraws": 0,
+    "smCalls": 24,
+    "main": 1,
+    "key": 0,
+    "ikey": 7267,
+    "casters": 0,
+    "castersAll": 0,
+    "lights": 3,
+    "nodes": 654,
+    "autoUpdate": false,
+    "label": "resize"
+   },
+   {
+    "i": 11535,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "depthDraws": 0,
+    "smCalls": 0,
+    "main": 1,
+    "key": 0,
+    "ikey": 7808,
+    "casters": 0,
+    "castersAll": 0,
+    "lights": 3,
+    "nodes": 654,
+    "autoUpdate": false,
+    "label": "ctxRestored"
+   },
+   {
+    "i": 11536,
+    "passes": 1,
+    "passesRefl": 0,
+    "passesMain": 1,
+    "depthDraws": 0,
+    "smCalls": 45,
+    "main": 1,
+    "key": 0,
+    "ikey": 7809,
+    "casters": 0,
+    "castersAll": 0,
+    "lights": 3,
+    "nodes": 654,
+    "autoUpdate": false,
+    "label": "ctxRestored"
+   },
+   {
+    "i": 11537,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "depthDraws": 0,
+    "smCalls": 24,
+    "main": 1,
+    "key": 0,
+    "ikey": 7810,
+    "casters": 0,
+    "castersAll": 0,
+    "lights": 3,
+    "nodes": 654,
+    "autoUpdate": false,
+    "label": "ctxRestored"
+   }
+  ],
+  "distinctKeys": 1,
+  "keyChangesBetweenConsecutiveMainFrames": 0,
+  "distinctIntensityKeys": 8440,
+  "diffs": [],
+  "firstKey": {
+   "firstFrame": 43,
+   "label": "load",
+   "rec": {
+    "shadowMap": {
+     "enabled": true,
+     "type": 1
+    },
+    "camLayers": 1,
+    "lights": [
+     {
+      "name": "",
+      "type": "PointLight",
+      "id": 1258,
+      "visibleChain": true,
+      "visible": true,
+      "castShadow": true,
+      "layers": 1,
+      "mw": [
+       1,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0.5,
+       4.2,
+       1.2,
+       1
+      ],
+      "target": null,
+      "targetInScene": false,
+      "angle": null,
+      "penumbra": null,
+      "distance": 18,
+      "decay": 1.6,
+      "mapSize": [
+       2048,
+       2048
+      ],
+      "bias": -0.0004,
+      "normalBias": 0,
+      "radius": 1,
+      "focus": null,
+      "cam": {
+       "type": "PerspectiveCamera",
+       "near": 0.5,
+       "far": 18,
+       "fov": 90,
+       "aspect": 1,
+       "proj": [
+        1.0000000000000002,
+        0,
+        0,
+        0,
+        0,
+        1.0000000000000002,
+        0,
+        0,
+        0,
+        0,
+        -1.0571428571428572,
+        -1,
+        0,
+        0,
+        -1.0285714285714285,
+        0
+       ]
+      },
+      "mapAlloc": [
+       2048,
+       2048,
+       true
+      ]
+     },
+     {
+      "name": "",
+      "type": "SpotLight",
+      "id": 1262,
+      "visibleChain": true,
+      "visible": true,
+      "castShadow": true,
+      "layers": 1,
+      "mw": [
+       1,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       -0.8,
+       1.6,
+       4.2,
+       1
+      ],
+      "target": [
+       1,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       1
+      ],
+      "targetInScene": false,
+      "angle": 0.8267349088394192,
+      "penumbra": 1,
+      "distance": 12,
+      "decay": 2,
+      "mapSize": [
+       1024,
+       1024
+      ],
+      "bias": -0.0001,
+      "normalBias": 0,
+      "radius": 1,
+      "focus": 1,
+      "cam": {
+       "type": "PerspectiveCamera",
+       "near": 0.5,
+       "far": 12,
+       "fov": 94.73684210526316,
+       "aspect": 1,
+       "proj": [
+        0.9205648502113785,
+        0,
+        0,
+        0,
+        0,
+        0.9205648502113785,
+        0,
+        0,
+        0,
+        0,
+        -1.0869565217391304,
+        -1,
+        0,
+        0,
+        -1.0434782608695652,
+        0
+       ]
+      },
+      "mapAlloc": [
+       1024,
+       1024,
+       false
+      ]
+     },
+     {
+      "name": "",
+      "type": "PointLight",
+      "id": 1288,
+      "visibleChain": true,
+      "visible": true,
+      "castShadow": true,
+      "layers": 1,
+      "mw": [
+       1,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       0,
+       0,
+       1,
+       0,
+       0,
+       8.68,
+       0,
+       1
+      ],
+      "target": null,
+      "targetInScene": false,
+      "angle": null,
+      "penumbra": null,
+      "distance": 22,
+      "decay": 1.4,
+      "mapSize": [
+       1024,
+       1024
+      ],
+      "bias": -0.0005,
+      "normalBias": 0,
+      "radius": 1,
+      "focus": null,
+      "cam": {
+       "type": "PerspectiveCamera",
+       "near": 0.5,
+       "far": 22,
+       "fov": 90,
+       "aspect": 1,
+       "proj": [
+        1.0000000000000002,
+        0,
+        0,
+        0,
+        0,
+        1.0000000000000002,
+        0,
+        0,
+        0,
+        0,
+        -1.0465116279069768,
+        -1,
+        0,
+        0,
+        -1.0232558139534884,
+        0
+       ]
+      },
+      "mapAlloc": [
+       1024,
+       1024,
+       true
+      ]
+     }
+    ],
+    "casters": []
+   }
+  },
+  "segments": {
+   "load": {
+    "frames": 1035,
+    "mainFrames": 992,
+    "passes": 2,
+    "passesRefl": 1,
+    "passesMain": 1,
+    "framesWithPass": 1,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 1,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     0,
+     3
+    ],
+    "nodes": [
+     0,
+     654
+    ],
+    "autoUpdate": [
+     null,
+     false
+    ]
+   },
+   "settle:ch1-mid": {
+    "frames": 254,
+    "mainFrames": 254,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "framesWithPass": 0,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 254,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "idle:ch1-mid": {
+    "frames": 271,
+    "mainFrames": 271,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "framesWithPass": 0,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 271,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "settle:ch2-mid": {
+    "frames": 270,
+    "mainFrames": 270,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "framesWithPass": 0,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 263,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "idle:ch2-mid": {
+    "frames": 271,
+    "mainFrames": 271,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "framesWithPass": 0,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 271,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "settle:ch3-mid": {
+    "frames": 271,
+    "mainFrames": 271,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "framesWithPass": 0,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 271,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "idle:ch3-mid": {
+    "frames": 271,
+    "mainFrames": 271,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "framesWithPass": 0,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 271,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "settle:ch4-mid": {
+    "frames": 271,
+    "mainFrames": 271,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "framesWithPass": 0,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 26,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "idle:ch4-mid": {
+    "frames": 271,
+    "mainFrames": 271,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "framesWithPass": 0,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 1,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "settle:ch5-mid": {
+    "frames": 271,
+    "mainFrames": 271,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "framesWithPass": 0,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 1,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "idle:ch5-mid": {
+    "frames": 271,
+    "mainFrames": 271,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "framesWithPass": 0,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 1,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "settle:ch6-mid": {
+    "frames": 271,
+    "mainFrames": 271,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "framesWithPass": 0,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 1,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "idle:ch6-mid": {
+    "frames": 271,
+    "mainFrames": 271,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "framesWithPass": 0,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 1,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "settle:ch7-mid": {
+    "frames": 271,
+    "mainFrames": 271,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "framesWithPass": 0,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 262,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "idle:ch7-mid": {
+    "frames": 271,
+    "mainFrames": 271,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "framesWithPass": 0,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 271,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "settle:ch8-mid": {
+    "frames": 271,
+    "mainFrames": 271,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "framesWithPass": 0,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 271,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "idle:ch8-mid": {
+    "frames": 272,
+    "mainFrames": 272,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "framesWithPass": 0,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 272,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "settle:ch9-mid": {
+    "frames": 271,
+    "mainFrames": 271,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "framesWithPass": 0,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 26,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "idle:ch9-mid": {
+    "frames": 271,
+    "mainFrames": 271,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "framesWithPass": 0,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 1,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "settle:ch1-early": {
+    "frames": 271,
+    "mainFrames": 271,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "framesWithPass": 0,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 237,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "idle:ch1-early": {
+    "frames": 271,
+    "mainFrames": 271,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "framesWithPass": 0,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 271,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "settle:ch9-late": {
+    "frames": 271,
+    "mainFrames": 271,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "framesWithPass": 0,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 56,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "idle:ch9-late": {
+    "frames": 271,
+    "mainFrames": 271,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "framesWithPass": 0,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 1,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "settle:top": {
+    "frames": 357,
+    "mainFrames": 357,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "framesWithPass": 0,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 327,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "slowScrollDown400": {
+    "frames": 2767,
+    "mainFrames": 2767,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "framesWithPass": 0,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 2767,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "fastScrollUp3000": {
+    "frames": 624,
+    "mainFrames": 624,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "framesWithPass": 0,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 624,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "resize": {
+    "frames": 534,
+    "mainFrames": 534,
+    "passes": 2,
+    "passesRefl": 0,
+    "passesMain": 2,
+    "framesWithPass": 2,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 534,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "ctxLost": {
+    "frames": 273,
+    "mainFrames": 273,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "framesWithPass": 0,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 273,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "ctxRestored": {
+    "frames": 576,
+    "mainFrames": 576,
+    "passes": 1,
+    "passesRefl": 0,
+    "passesMain": 1,
+    "framesWithPass": 1,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 576,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   },
+   "end": {
+    "frames": 55,
+    "mainFrames": 55,
+    "passes": 0,
+    "passesRefl": 0,
+    "passesMain": 0,
+    "framesWithPass": 0,
+    "depthDraws": 0,
+    "keys": [
+     0
+    ],
+    "ikeys": 55,
+    "castersMax": 0,
+    "castersAllMax": 0,
+    "lights": [
+     3
+    ],
+    "nodes": [
+     654
+    ],
+    "autoUpdate": [
+     false
+    ]
+   }
+  }
+ }
+}
