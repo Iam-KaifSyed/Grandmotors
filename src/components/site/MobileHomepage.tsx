@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { SERVICES } from './servicesData';
-import { Footer } from './Footer';
 import { ThemeModeToggle, MobileThemeControls } from '../ui/ThemeControls';
+import { DeveloperWatermark } from './DeveloperWatermark';
 import {
   ArrowRightIcon,
   PhoneIcon,
@@ -217,34 +217,34 @@ export function MobileHomepage() {
 
       {/* Mobile Navigation Drawer Overlay */}
       {mobileMenuOpen && (
-        <div className="fixed inset-x-3 top-[57px] z-50 animate-in fade-in duration-200">
-          <div className="bg-[var(--gm-bg-surface)]/98 backdrop-blur-2xl border border-[var(--gm-border-medium)] rounded-2xl p-4 sm:p-5 shadow-2xl space-y-4 max-w-sm mx-auto max-h-[calc(100dvh-72px)] overflow-y-auto">
-            <div className="flex items-center justify-between pb-3 border-b border-[var(--gm-border-subtle)]">
-              <span className="text-xs font-semibold tracking-[0.2em] uppercase text-[var(--gm-text-muted)]">
-                Navigation & Theme
+        <div className="fixed inset-x-3 top-[52px] z-50 animate-in fade-in duration-200">
+          <div className="bg-[var(--gm-bg-modal)]/95 backdrop-blur-xl border border-[var(--gm-border-medium)] rounded-2xl p-4 shadow-2xl space-y-3 max-w-sm mx-auto max-h-[calc(100dvh-64px)] overflow-y-auto transform scale-[0.95] origin-top">
+            <div className="flex items-center justify-between pb-1.5 border-b border-[var(--gm-border-subtle)] md:hidden">
+              <span className="text-[10px] font-semibold tracking-[0.2em] uppercase text-[var(--gm-text-muted)]">
+                Navigation
               </span>
               <button
                 type="button"
                 onClick={() => setMobileMenuOpen(false)}
-                className="grid place-items-center w-7 h-7 rounded-full bg-[var(--gm-bg-card)] border border-[var(--gm-border-subtle)] text-[var(--gm-text-primary)] hover:text-[var(--gm-accent-primary)] transition-colors"
+                className="grid place-items-center w-6 h-6 rounded-full bg-[var(--gm-bg-card)] border border-[var(--gm-border-subtle)] text-[var(--gm-text-primary)] hover:text-[var(--gm-accent-primary)] transition-colors text-xs"
                 aria-label="Close menu"
               >
                 ✕
               </button>
             </div>
 
-            <nav className="flex flex-col gap-1">
+            <nav className="flex flex-col gap-0.5">
               {NAV_LINKS.map((link) => (
                 <a
                   key={link.label}
                   href={link.href}
                   onClick={() => setMobileMenuOpen(false)}
-                  className="flex items-center justify-between px-3.5 py-2.5 text-xs font-bold tracking-[0.12em] uppercase text-[var(--gm-text-secondary)] hover:text-[var(--gm-accent-primary)] hover:bg-[var(--gm-bg-card-hover)] rounded-xl transition-all"
+                  className="flex items-center justify-between px-3.5 py-1.5 text-[11px] font-bold tracking-[0.14em] uppercase text-[var(--gm-text-secondary)] hover:text-[var(--gm-text-primary)] hover:bg-[var(--gm-bg-card-hover)] rounded-xl transition-all"
                 >
                   <div className="flex items-center gap-2">
                     <span>{link.label}</span>
                     {link.badge && (
-                      <span className="inline-flex items-center px-1.5 py-0.5 text-[9px] font-extrabold tracking-wider uppercase rounded-full bg-[var(--gm-accent-muted)] text-[var(--gm-accent-primary)] border border-[var(--gm-accent-border)] shadow-[0_0_8px_var(--gm-accent-glow)]">
+                      <span className="inline-flex items-center px-1.5 py-0.5 text-[8.5px] font-extrabold tracking-wider uppercase rounded-full bg-[var(--gm-accent-muted)] text-[var(--gm-accent-primary)] border border-[var(--gm-accent-border)] animate-accent-glow shadow-[0_0_8px_var(--gm-accent-glow)]">
                         {link.badge}
                       </span>
                     )}
@@ -257,18 +257,18 @@ export function MobileHomepage() {
             {/* Mobile Theme Controls inside the drawer */}
             <MobileThemeControls />
 
-            <div className="pt-3 border-t border-[var(--gm-border-subtle)] space-y-2.5">
+            <div className="pt-2 border-t border-[var(--gm-border-subtle)] space-y-2">
               <a
                 href="/book-service"
                 onClick={() => setMobileMenuOpen(false)}
-                className="flex items-center justify-center w-full px-4 py-3 text-xs font-bold tracking-[0.16em] uppercase text-[var(--gm-accent-foreground)] bg-[var(--gm-accent-primary)] hover:bg-[var(--gm-accent-hover)] rounded-xl transition-colors text-center shadow-lg shadow-[var(--gm-accent-primary)]/20"
+                className="flex items-center justify-center w-full px-4 py-2.5 text-[11px] font-bold tracking-[0.18em] uppercase text-[var(--gm-accent-foreground)] bg-[var(--gm-accent-primary)] hover:bg-[var(--gm-accent-hover)] rounded-xl transition-colors text-center shadow-lg shadow-[var(--gm-accent-primary)]/20"
               >
-                Book a Service
+                Book Service
               </a>
-              <div className="grid grid-cols-2 gap-2">
+              <div className="grid grid-cols-2 gap-2 pt-0.5">
                 <a
                   href={`tel:${PHONE_TEL}`}
-                  className="flex items-center justify-center gap-1.5 px-3 py-2.5 text-[11px] font-semibold tracking-wider uppercase text-[var(--gm-text-primary)] bg-[var(--gm-bg-card)] hover:bg-[var(--gm-bg-card-hover)] border border-[var(--gm-border-subtle)] rounded-xl transition-colors"
+                  className="flex items-center justify-center gap-1.5 px-3 py-1.5 text-[10.5px] font-semibold tracking-wider uppercase text-[var(--gm-text-primary)] bg-[var(--gm-bg-card)] hover:bg-[var(--gm-bg-card-hover)] border border-[var(--gm-border-subtle)] rounded-xl transition-colors"
                 >
                   <PhoneIcon className="w-3.5 h-3.5 text-[var(--gm-accent-primary)]" />
                   <span>Call</span>
@@ -277,12 +277,16 @@ export function MobileHomepage() {
                   href={WHATSAPP_URL}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="flex items-center justify-center gap-1.5 px-3 py-2.5 text-[11px] font-semibold tracking-wider uppercase text-[#25D366] bg-[#25D366]/10 hover:bg-[#25D366]/20 border border-[#25D366]/20 rounded-xl transition-colors"
+                  className="flex items-center justify-center gap-1.5 px-3 py-1.5 text-[10.5px] font-semibold tracking-wider uppercase text-[#25D366] bg-[#25D366]/10 hover:bg-[#25D366]/20 border border-[#25D366]/20 rounded-xl transition-colors"
                 >
                   <WhatsAppIcon className="w-3.5 h-3.5" />
                   <span>WhatsApp</span>
                 </a>
               </div>
+            </div>
+
+            <div className="pt-2.5 border-t border-[var(--gm-border-subtle)] flex justify-center">
+              <DeveloperWatermark />
             </div>
           </div>
         </div>
@@ -610,11 +614,6 @@ export function MobileHomepage() {
           </div>
         </div>
       </section>
-
-      {/* ============================================================ */}
-      {/* 7. REFINED FOOTER                                            */}
-      {/* ============================================================ */}
-      <Footer />
     </div>
   );
 }
